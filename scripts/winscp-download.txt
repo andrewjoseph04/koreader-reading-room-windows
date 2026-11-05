@@ -1,0 +1,5 @@
+option batch abort
+option confirm off
+open "Kindle"
+get "/mnt/us/koreader/settings/statistics.sqlite3*" R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+exit
