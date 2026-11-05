@@ -1,0 +1,34 @@
+# Reading Room — KOReader dashboard for Windows
+
+A small local dashboard for your Kindle 10th-generation Basic. It reads a **copied** `statistics.sqlite3` database and never writes to it. It uses Python's built-in SQLite and HTTP libraries; no packages or cloud account are needed. It binds only to `127.0.0.1` (this computer).
+
+## 1. Install Python
+
+Install Python 3.10 or newer from [python.org](https://www.python.org/downloads/windows/). In the installer, check **Add python.exe to PATH** (the Windows Python launcher `py` is also supported).
+
+## 2. Start the dashboard
+
+Unzip this folder somewhere convenient, then double-click `run-dashboard.bat`. Leave its black window open. Visit **http://localhost:8765** in Firefox. The page starts with a clear copy-the-database message; no reading data is included in this package.
+
+## 3. Copy statistics from Kindle over USB
+
+1. Safely eject the Kindle from the computer if it is currently connected, then reconnect it by USB and choose the Kindle's USB drive mode.
+2. In File Explorer, open the Kindle drive and locate `koreader\settings\statistics.sqlite3`. On some installations, the KOReader folder may be nested under another folder; search the Kindle drive for the exact filename if needed.
+3. Copy `statistics.sqlite3` (do not move it) into this project's `data` folder. Create `data` if it is missing. The final path must be `data\statistics.sqlite3` beside `app.py`.
+4. Safely eject the Kindle, then refresh the dashboard. For a current snapshot, close KOReader on the Kindle before connecting/copying when practical, because recent in-memory sessions may not yet be saved. Repeat the copy after reading to refresh the dashboard.
+
+Never point this dashboard at the Kindle's live drive file. Always copy it first. The program opens the copy with SQLite `mode=ro`, and uses read-only queries.
+
+## Firefox homepage and new tab
+
+**Homepage:** Firefox Settings → Home → Homepage and new windows → Custom URLs… → enter `http://localhost:8765`.
+
+**New tab:** Firefox does not provide a built-in setting for a custom new-tab URL. Install [New Tab Override from Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/new-tab-override/), open its settings, and set the new-tab URL to `http://localhost:8765`. Check its current compatibility and permissions on the add-on page before installing. You can also bookmark the local page and pin it to the toolbar without an extension.
+
+The dashboard appears only while `run-dashboard.bat` is running. To open it automatically at login, place a shortcut to `run-dashboard.bat` in the Windows Startup folder (Win+R → `shell:startup`).
+
+## What the figures mean
+
+The current KOReader upstream schema uses `book`, `page_stat_data` and a `page_stat` view; `page_stat` rescales page counts to the book's current pagination. This app sums valid positive session durations by local calendar day, and ranks books by recorded session time. “Books” counts books with sessions in the copied database. Read-day streaks are computed from recorded local dates; session time includes any durations KOReader recorded, not a live timer. The app accepts the current database layout and older layouts exposing the `page_stat` table. Unknown layouts produce a message instead of guessed stats. Page counts are not shown because changing pagination makes them unreliable as lifetime page totals.
+
+The browser refreshes the dashboard every minute, but the database itself changes only when you copy a fresh file. Stats are private to this PC and are not uploaded.
