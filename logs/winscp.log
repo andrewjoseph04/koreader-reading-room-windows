@@ -5094,3 +5094,2136 @@
 . 2026-11-06 08:28:52.761 Failed to connect to 192.168.0.148: Network error: Connection timed out
 . 2026-11-06 08:28:52.766 Using non-standard protocol or port, tunnel or proxy, will not knock FTP port.
 < 2026-11-06 08:28:52.768 Script: Network error: Connection to "192.168.0.148" timed out.
+. 2026-11-06 09:35:44.266 --------------------------------------------------------------------------
+. 2026-11-06 09:35:44.268 WinSCP Version 6.7 (Build 17845 2026-10-14) (OS 10.0.26300 – Windows 11 Home Single Language)
+. 2026-11-06 09:35:44.269 Configuration: HKCU\Software\Martin Prikryl\WinSCP 2\
+. 2026-11-06 09:35:44.269 Log level: Debug 1
+. 2026-11-06 09:35:44.269 Local account: DREW-GALAXYBOOK\andre
+. 2026-11-06 09:35:44.269 Working directory: C:\WINDOWS\system32
+. 2026-11-06 09:35:44.269 Process ID: 42164
+. 2026-11-06 09:35:44.295 Ancestor processes: WinSCP, powershell, ...
+. 2026-11-06 09:35:44.295 Command-line: "C:\Program Files (x86)\WinSCP\WinSCP.exe" /console=6.7.0 /consoleinstance=_8720_580 "/script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt" "/log=R:\Projects\koreader-reading-room-windows\logs\winscp.log" "/loglevel=1" 
+. 2026-11-06 09:35:44.295 Switch:    /console=6.7.0
+. 2026-11-06 09:35:44.295 Switch:    /consoleinstance=_8720_580
+. 2026-11-06 09:35:44.295 Switch:    /script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt
+. 2026-11-06 09:35:44.295 Switch:    /log=R:\Projects\koreader-reading-room-windows\logs\winscp.log
+. 2026-11-06 09:35:44.295 Switch:    /loglevel=1
+. 2026-11-06 09:35:44.295 Time zone: Current: GMT+5:30 (India Standard Time), No DST
+. 2026-11-06 09:35:44.295 Login time: 06 November 2026 09:35:44
+. 2026-11-06 09:35:44.295 --------------------------------------------------------------------------
+. 2026-11-06 09:35:44.295 Script: Retrospectively logging previous script records:
+> 2026-11-06 09:35:44.295 Script: option batch abort
+> 2026-11-06 09:35:44.295 Script: Parameter: batch
+> 2026-11-06 09:35:44.295 Script: Parameter: abort
+< 2026-11-06 09:35:44.295 Script: batch           abort     
+> 2026-11-06 09:35:44.295 Script: option confirm off
+> 2026-11-06 09:35:44.295 Script: Parameter: confirm
+> 2026-11-06 09:35:44.296 Script: Parameter: off
+< 2026-11-06 09:35:44.296 Script: confirm         off       
+> 2026-11-06 09:35:44.296 Script: open "Kindle"
+> 2026-11-06 09:35:44.296 Script: Parameter: Kindle
+< 2026-11-06 09:35:44.296 Script: In scripting you should not rely on saved sites, use this command instead:
+< 2026-11-06 09:35:44.296 Script: open sftp://root@192.168.0.148:2222/ -hostkey="ssh-ed25519 255 kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc" -privatekey="C:\Users\andre\.ssh\koreader.ppk"
+. 2026-11-06 09:35:44.296 --------------------------------------------------------------------------
+. 2026-11-06 09:35:44.296 Session name: Kindle (Site)
+. 2026-11-06 09:35:44.296 Hostname: 192.168.0.148 (Port: 2222)
+. 2026-11-06 09:35:44.296 Username: root (Password: No, Key file: Yes, Passphrase: No)
+. 2026-11-06 09:35:44.296 Tunnel: No
+. 2026-11-06 09:35:44.296 Transfer Protocol: SFTP (SCP)
+. 2026-11-06 09:35:44.296 Ping type: Off, Ping interval: 30 sec; Timeout: 15 sec
+. 2026-11-06 09:35:44.296 Disable Nagle: No
+. 2026-11-06 09:35:44.296 Proxy: None
+. 2026-11-06 09:35:44.296 Send buffer: 262144
+. 2026-11-06 09:35:44.296 Compression: No
+. 2026-11-06 09:35:44.296 Bypass authentication: No
+. 2026-11-06 09:35:44.296 Try agent: Yes; Agent forwarding: No; KI: Yes; GSSAPI: Yes
+. 2026-11-06 09:35:44.296 GSSAPI: KEX: No; Forwarding: No; Libs: gssapi32,sspi,custom; Custom: 
+. 2026-11-06 09:35:44.296 Ciphers: aes,chacha20,aesgcm,3des,WARN,des,blowfish,arcfour; Ssh2DES: No
+. 2026-11-06 09:35:44.296 KEX: ntru-curve25519,mlkem-curve25519,mlkem-nist,ecdh,dh-gex-sha1,dh-group18-sha512,dh-group17-sha512,dh-group16-sha512,dh-group15-sha512,dh-group14-sha1,rsa,WARN,dh-group1-sha1
+. 2026-11-06 09:35:44.296 SSH Bugs: Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto
+. 2026-11-06 09:35:44.296 Simple channel: Yes
+. 2026-11-06 09:35:44.296 Return code variable: Autodetect; Lookup user groups: Auto
+. 2026-11-06 09:35:44.296 Shell: default
+. 2026-11-06 09:35:44.296 EOL: LF, UTF: Auto
+. 2026-11-06 09:35:44.296 Clear aliases: Yes, Unset nat.vars: Yes, Resolve symlinks: Yes; Follow directory symlinks: No
+. 2026-11-06 09:35:44.296 LS: ls -la, Ign LS warn: Yes, Scp1 Comp: No; Exit code 1 is error: No
+. 2026-11-06 09:35:44.296 SFTP Bugs: Auto,Auto
+. 2026-11-06 09:35:44.296 SFTP Server: default
+. 2026-11-06 09:35:44.296 Local directory: R:\Projects\koreader-reading-room-windows\data, Remote directory: /mnt/base-us/koreader/settings, Update: Yes, Cache: Yes
+. 2026-11-06 09:35:44.296 Cache directory changes: Yes, Permanent: Yes
+. 2026-11-06 09:35:44.296 Recycle bin: Delete to: No, Overwritten to: No, Bin path: 
+. 2026-11-06 09:35:44.296 DST mode: Unix
+. 2026-11-06 09:35:44.296 --------------------------------------------------------------------------
+< 2026-11-06 09:35:44.296 Script: Searching for host...
+. 2026-11-06 09:35:44.297 Looking up host "192.168.0.148" for SSH connection
+. 2026-11-06 09:35:44.299 Connecting to 192.168.0.148 port 2222
+. 2026-11-06 09:36:05.346 Failed to connect to 192.168.0.148: Network error: Connection timed out
+. 2026-11-06 09:36:05.350 Using non-standard protocol or port, tunnel or proxy, will not knock FTP port.
+< 2026-11-06 09:36:05.352 Script: Network error: Connection to "192.168.0.148" timed out.
+. 2026-11-06 10:00:03.265 --------------------------------------------------------------------------
+. 2026-11-06 10:00:03.284 WinSCP Version 6.7 (Build 17845 2026-10-14) (OS 10.0.26300 – Windows 11 Home Single Language)
+. 2026-11-06 10:00:03.284 Configuration: HKCU\Software\Martin Prikryl\WinSCP 2\
+. 2026-11-06 10:00:03.284 Log level: Debug 1
+. 2026-11-06 10:00:03.284 Local account: DREW-GALAXYBOOK\andre
+. 2026-11-06 10:00:03.284 Working directory: C:\WINDOWS\system32
+. 2026-11-06 10:00:03.284 Process ID: 64956
+. 2026-11-06 10:00:03.316 Ancestor processes: WinSCP, powershell, ...
+. 2026-11-06 10:00:03.316 Command-line: "C:\Program Files (x86)\WinSCP\WinSCP.exe" /console=6.7.0 /consoleinstance=_54480_982 "/script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt" "/log=R:\Projects\koreader-reading-room-windows\logs\winscp.log" "/loglevel=1" 
+. 2026-11-06 10:00:03.316 Switch:    /console=6.7.0
+. 2026-11-06 10:00:03.316 Switch:    /consoleinstance=_54480_982
+. 2026-11-06 10:00:03.316 Switch:    /script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt
+. 2026-11-06 10:00:03.316 Switch:    /log=R:\Projects\koreader-reading-room-windows\logs\winscp.log
+. 2026-11-06 10:00:03.316 Switch:    /loglevel=1
+. 2026-11-06 10:00:03.316 Time zone: Current: GMT+5:30 (India Standard Time), No DST
+. 2026-11-06 10:00:03.316 Login time: 06 November 2026 10:00:03
+. 2026-11-06 10:00:03.316 --------------------------------------------------------------------------
+. 2026-11-06 10:00:03.316 Script: Retrospectively logging previous script records:
+> 2026-11-06 10:00:03.316 Script: option batch abort
+> 2026-11-06 10:00:03.316 Script: Parameter: batch
+> 2026-11-06 10:00:03.316 Script: Parameter: abort
+< 2026-11-06 10:00:03.316 Script: batch           abort     
+> 2026-11-06 10:00:03.316 Script: option confirm off
+> 2026-11-06 10:00:03.316 Script: Parameter: confirm
+> 2026-11-06 10:00:03.316 Script: Parameter: off
+< 2026-11-06 10:00:03.316 Script: confirm         off       
+> 2026-11-06 10:00:03.316 Script: open "Kindle"
+> 2026-11-06 10:00:03.316 Script: Parameter: Kindle
+< 2026-11-06 10:00:03.318 Script: In scripting you should not rely on saved sites, use this command instead:
+< 2026-11-06 10:00:03.318 Script: open sftp://root@192.168.0.148:2222/ -hostkey="ssh-ed25519 255 kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc" -privatekey="C:\Users\andre\.ssh\koreader.ppk"
+. 2026-11-06 10:00:03.318 --------------------------------------------------------------------------
+. 2026-11-06 10:00:03.318 Session name: Kindle (Site)
+. 2026-11-06 10:00:03.318 Hostname: 192.168.0.148 (Port: 2222)
+. 2026-11-06 10:00:03.318 Username: root (Password: No, Key file: Yes, Passphrase: No)
+. 2026-11-06 10:00:03.318 Tunnel: No
+. 2026-11-06 10:00:03.318 Transfer Protocol: SFTP (SCP)
+. 2026-11-06 10:00:03.318 Ping type: Off, Ping interval: 30 sec; Timeout: 15 sec
+. 2026-11-06 10:00:03.318 Disable Nagle: No
+. 2026-11-06 10:00:03.318 Proxy: None
+. 2026-11-06 10:00:03.318 Send buffer: 262144
+. 2026-11-06 10:00:03.318 Compression: No
+. 2026-11-06 10:00:03.318 Bypass authentication: No
+. 2026-11-06 10:00:03.318 Try agent: Yes; Agent forwarding: No; KI: Yes; GSSAPI: Yes
+. 2026-11-06 10:00:03.318 GSSAPI: KEX: No; Forwarding: No; Libs: gssapi32,sspi,custom; Custom: 
+. 2026-11-06 10:00:03.318 Ciphers: aes,chacha20,aesgcm,3des,WARN,des,blowfish,arcfour; Ssh2DES: No
+. 2026-11-06 10:00:03.318 KEX: ntru-curve25519,mlkem-curve25519,mlkem-nist,ecdh,dh-gex-sha1,dh-group18-sha512,dh-group17-sha512,dh-group16-sha512,dh-group15-sha512,dh-group14-sha1,rsa,WARN,dh-group1-sha1
+. 2026-11-06 10:00:03.318 SSH Bugs: Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto
+. 2026-11-06 10:00:03.318 Simple channel: Yes
+. 2026-11-06 10:00:03.318 Return code variable: Autodetect; Lookup user groups: Auto
+. 2026-11-06 10:00:03.318 Shell: default
+. 2026-11-06 10:00:03.318 EOL: LF, UTF: Auto
+. 2026-11-06 10:00:03.318 Clear aliases: Yes, Unset nat.vars: Yes, Resolve symlinks: Yes; Follow directory symlinks: No
+. 2026-11-06 10:00:03.318 LS: ls -la, Ign LS warn: Yes, Scp1 Comp: No; Exit code 1 is error: No
+. 2026-11-06 10:00:03.318 SFTP Bugs: Auto,Auto
+. 2026-11-06 10:00:03.318 SFTP Server: default
+. 2026-11-06 10:00:03.318 Local directory: R:\Projects\koreader-reading-room-windows\data, Remote directory: /mnt/base-us/koreader/settings, Update: Yes, Cache: Yes
+. 2026-11-06 10:00:03.318 Cache directory changes: Yes, Permanent: Yes
+. 2026-11-06 10:00:03.318 Recycle bin: Delete to: No, Overwritten to: No, Bin path: 
+. 2026-11-06 10:00:03.318 DST mode: Unix
+. 2026-11-06 10:00:03.318 --------------------------------------------------------------------------
+< 2026-11-06 10:00:03.318 Script: Searching for host...
+. 2026-11-06 10:00:03.529 Looking up host "192.168.0.148" for SSH connection
+. 2026-11-06 10:00:03.533 Connecting to 192.168.0.148 port 2222
+. 2026-11-06 10:00:03.572 Connected to 192.168.0.148 (from 192.168.0.178:58189)
+< 2026-11-06 10:00:03.573 Script: Connecting to host...
+. 2026-11-06 10:00:03.573 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:03.573 We claim version: SSH-2.0-WinSCP_release_6.7
+. 2026-11-06 10:00:03.573 Detected network event
+. 2026-11-06 10:00:03.573 Connected to 192.168.0.148 (from 192.168.0.178:58189)
+. 2026-11-06 10:00:03.646 Detected network event
+. 2026-11-06 10:00:03.647 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:03.647 Remote version: SSH-2.0-dropbear_2026.92 (KOReader)
+. 2026-11-06 10:00:03.647 Using SSH protocol version 2
+. 2026-11-06 10:00:03.672 Have a known host key of type ssh-ed25519
+. 2026-11-06 10:00:03.673 Enabling strict key exchange semantics
+. 2026-11-06 10:00:03.718 Doing NTRU Prime / Curve25519 hybrid key exchange, using hash SHA-512 (unaccelerated)
+. 2026-11-06 10:00:04.151 Detected network event
+. 2026-11-06 10:00:04.151 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:04.166 Server also has ecdsa-sha2-nistp256/rsa-sha2-256 host keys, but we don't know any of them
+. 2026-11-06 10:00:04.166 Host key fingerprint is:
+. 2026-11-06 10:00:04.166 ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc
+. 2026-11-06 10:00:04.166 Verifying host key ssh-ed25519 0x1fc77baf8e7f4dbe 0c08f91d48c30424 197227e3bf05d7a5 49f64b39070a35e1 ,0x633f0016242b2c91 2e56c2ac154f6959 e8443a417ea82b33 b6f147dab6279f45  with fingerprints ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc, ssh-ed25519 255 b8:10:c0:48:22:dc:e1:93:37:b4:77:b2:70:3e:09:d1
+< 2026-11-06 10:00:04.166 Script: Authenticating...
+. 2026-11-06 10:00:04.166 Host key matches cached key
+. 2026-11-06 10:00:04.168 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] outbound encryption
+. 2026-11-06 10:00:04.168 Initialised HMAC-SHA-256 outbound MAC algorithm
+. 2026-11-06 10:00:04.168 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] inbound encryption
+. 2026-11-06 10:00:04.168 Initialised HMAC-SHA-256 inbound MAC algorithm
+. 2026-11-06 10:00:04.168 Detected network event
+. 2026-11-06 10:00:04.168 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:04.176 Detected network event
+. 2026-11-06 10:00:04.176 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:04.176 Reading key file "C:\Users\andre\.ssh\koreader.ppk"
+! 2026-11-06 10:00:04.202 Using username "root".
+< 2026-11-06 10:00:04.202 Script: Using username "root".
+. 2026-11-06 10:00:04.231 Detected network event
+. 2026-11-06 10:00:04.231 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:04.231 Server offered these authentication methods: publickey,password
+. 2026-11-06 10:00:04.231 Offered public key
+. 2026-11-06 10:00:04.240 Detected network event
+. 2026-11-06 10:00:04.240 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:04.240 Offer of public key accepted
+! 2026-11-06 10:00:04.240 Authenticating with public key "andre@Drew-GalaxyBook4"
+< 2026-11-06 10:00:04.240 Script: Authenticating with public key "andre@Drew-GalaxyBook4".
+. 2026-11-06 10:00:04.245 Sent public key signature
+. 2026-11-06 10:00:04.540 Detected network event
+. 2026-11-06 10:00:04.540 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:04.540 Access granted
+. 2026-11-06 10:00:04.540 Opening main session channel
+. 2026-11-06 10:00:04.543 Detected network event
+. 2026-11-06 10:00:04.543 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:04.543 Opened main channel
+. 2026-11-06 10:00:04.547 Detected network event
+. 2026-11-06 10:00:04.547 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:04.547 Started a shell/command
+< 2026-11-06 10:00:04.547 Script: Authenticated.
+. 2026-11-06 10:00:04.547 --------------------------------------------------------------------------
+. 2026-11-06 10:00:04.571 Using SFTP protocol.
+. 2026-11-06 10:00:04.571 Doing startup conversation with host.
+< 2026-11-06 10:00:04.571 Script: Starting the session...
+. 2026-11-06 10:00:04.571 Not well known server, limiting to safe SFTP version 3.
+> 2026-11-06 10:00:04.572 Type: SSH_FXP_INIT, Size: 5, Number: -1
+. 2026-11-06 10:00:04.572 Sent 9 bytes
+. 2026-11-06 10:00:04.572 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.572 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.585 Detected network event
+. 2026-11-06 10:00:04.585 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.585 Received 322 bytes
+. 2026-11-06 10:00:04.585 Read 4 bytes (318 pending)
+. 2026-11-06 10:00:04.585 Read 318 bytes (0 pending)
+< 2026-11-06 10:00:04.585 Type: SSH_FXP_VERSION, Size: 318, Number: -1
+. 2026-11-06 10:00:04.585 SFTP version 3 negotiated.
+. 2026-11-06 10:00:04.585 Supports extension posix-rename@openssh.com="1"
+. 2026-11-06 10:00:04.585 Supports statvfs@openssh.com extension version 2
+. 2026-11-06 10:00:04.585 Unknown server extension fstatvfs@openssh.com="2"
+. 2026-11-06 10:00:04.585 Supports hardlink@openssh.com extension version 1
+. 2026-11-06 10:00:04.585 Unknown server extension fsync@openssh.com="1"
+. 2026-11-06 10:00:04.585 Unknown server extension lsetstat@openssh.com="1"
+. 2026-11-06 10:00:04.585 Supports limits@openssh.com extension version 1
+. 2026-11-06 10:00:04.585 Unknown server extension expand-path@openssh.com="1"
+. 2026-11-06 10:00:04.585 Supports extension copy-data="1"
+. 2026-11-06 10:00:04.585 Unknown server extension home-directory="1"
+. 2026-11-06 10:00:04.585 Unknown server extension users-groups-by-id@openssh.com="1"
+. 2026-11-06 10:00:04.585 We believe the server has signed timestamps bug
+. 2026-11-06 10:00:04.585 We will use UTF-8 strings until server sends an invalid UTF-8 string as with SFTP version 3 and older UTF-8 strings are not mandatory
+> 2026-11-06 10:00:04.585 Type: SSH_FXP_EXTENDED, Size: 27, Number: 200
+. 2026-11-06 10:00:04.585 Sent 31 bytes
+. 2026-11-06 10:00:04.585 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.585 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.592 Detected network event
+. 2026-11-06 10:00:04.592 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.592 Received 41 bytes
+. 2026-11-06 10:00:04.592 Read 4 bytes (37 pending)
+. 2026-11-06 10:00:04.592 Read 37 bytes (0 pending)
+< 2026-11-06 10:00:04.592 Type: SSH_FXP_EXTENDED_REPLY, Size: 37, Number: 200
+. 2026-11-06 10:00:04.592 Limiting packet size to server's limit of 262144 + 4 bytes
+. 2026-11-06 10:00:04.594 Changing directory to "/mnt/base-us/koreader/settings".
+. 2026-11-06 10:00:04.594 Getting real path for '/mnt/base-us/koreader/settings'
+> 2026-11-06 10:00:04.594 Type: SSH_FXP_REALPATH, Size: 39, Number: 272
+. 2026-11-06 10:00:04.594 Sent 43 bytes
+. 2026-11-06 10:00:04.594 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.594 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.598 Detected network event
+. 2026-11-06 10:00:04.598 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.598 Received 85 bytes
+. 2026-11-06 10:00:04.598 Read 4 bytes (81 pending)
+. 2026-11-06 10:00:04.598 Read 81 bytes (0 pending)
+< 2026-11-06 10:00:04.598 Type: SSH_FXP_NAME, Size: 81, Number: 272
+. 2026-11-06 10:00:04.598 Real path is '/mnt/base-us/koreader/settings'
+. 2026-11-06 10:00:04.598 Trying to open directory "/mnt/base-us/koreader/settings".
+> 2026-11-06 10:00:04.598 Type: SSH_FXP_LSTAT, Size: 39, Number: 519
+. 2026-11-06 10:00:04.598 Sent 43 bytes
+. 2026-11-06 10:00:04.598 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.598 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.602 Detected network event
+. 2026-11-06 10:00:04.602 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.602 Received 41 bytes
+. 2026-11-06 10:00:04.602 Read 4 bytes (37 pending)
+. 2026-11-06 10:00:04.602 Read 37 bytes (0 pending)
+< 2026-11-06 10:00:04.602 Type: SSH_FXP_ATTRS, Size: 37, Number: 519
+. 2026-11-06 10:00:04.602 Getting current directory name.
+. 2026-11-06 10:00:04.602 Startup conversation with host finished.
+< 2026-11-06 10:00:04.602 Script: Session started.
+< 2026-11-06 10:00:04.602 Script: Active session: [1] Kindle
+. 2026-11-06 10:00:04.603 Session upkeep
+> 2026-11-06 10:00:04.603 Script: get "/mnt/us/koreader/settings/statistics.sqlite3*" R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+> 2026-11-06 10:00:04.603 Script: Parameter: /mnt/us/koreader/settings/statistics.sqlite3*
+> 2026-11-06 10:00:04.603 Script: Parameter: R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+. 2026-11-06 10:00:04.617 Listing directory "/mnt/us/koreader/settings".
+> 2026-11-06 10:00:04.617 Type: SSH_FXP_OPENDIR, Size: 34, Number: 779
+. 2026-11-06 10:00:04.617 Sent 38 bytes
+. 2026-11-06 10:00:04.617 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.617 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.623 Detected network event
+. 2026-11-06 10:00:04.623 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.623 Received 17 bytes
+. 2026-11-06 10:00:04.623 Read 4 bytes (13 pending)
+. 2026-11-06 10:00:04.623 Read 13 bytes (0 pending)
+< 2026-11-06 10:00:04.623 Type: SSH_FXP_HANDLE, Size: 13, Number: 779
+> 2026-11-06 10:00:04.623 Type: SSH_FXP_READDIR, Size: 13, Number: 1036
+. 2026-11-06 10:00:04.623 Sent 17 bytes
+. 2026-11-06 10:00:04.623 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.623 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.641 Detected network event
+. 2026-11-06 10:00:04.641 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.641 Detected network event
+. 2026-11-06 10:00:04.641 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.641 Received 2773 bytes
+. 2026-11-06 10:00:04.641 Read 4 bytes (2769 pending)
+. 2026-11-06 10:00:04.641 Read 2769 bytes (0 pending)
+< 2026-11-06 10:00:04.641 Type: SSH_FXP_NAME, Size: 2769, Number: 1036
+> 2026-11-06 10:00:04.641 Type: SSH_FXP_READDIR, Size: 13, Number: 1292
+. 2026-11-06 10:00:04.641 Sent 17 bytes
+. 2026-11-06 10:00:04.641 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.642 Read file '.' from listing
+. 2026-11-06 10:00:04.642 Read file '..' from listing
+. 2026-11-06 10:00:04.642 Read file 'vocabulary_builder.sqlite3' from listing
+. 2026-11-06 10:00:04.642 Read file 'bookinfo_cache.sqlite3' from listing
+. 2026-11-06 10:00:04.642 Read file 'statistics.sqlite3' from listing
+. 2026-11-06 10:00:04.642 Read file 'lookup_history.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'battery_stats.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'bookshortcuts.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'cloudstorage.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'gestures.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'profiles.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'wallabag.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'battery_stats.lua.old' from listing
+. 2026-11-06 10:00:04.642 Read file 'collection.lua.old' from listing
+. 2026-11-06 10:00:04.642 Read file 'collection.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'profiles.lua.old' from listing
+. 2026-11-06 10:00:04.642 Read file 'gestures.lua.old' from listing
+. 2026-11-06 10:00:04.642 Read file 'wikipedia_history.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'opds.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'SSH' from listing
+. 2026-11-06 10:00:04.642 Read file 'text_editor.lua' from listing
+. 2026-11-06 10:00:04.642 Read file 'text_editor.lua.old' from listing
+. 2026-11-06 10:00:04.642 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.649 Detected network event
+. 2026-11-06 10:00:04.649 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.649 Received 32 bytes
+. 2026-11-06 10:00:04.649 Read 4 bytes (28 pending)
+. 2026-11-06 10:00:04.649 Read 28 bytes (0 pending)
+< 2026-11-06 10:00:04.649 Type: SSH_FXP_STATUS, Size: 28, Number: 1292
+< 2026-11-06 10:00:04.650 Status code: 1
+> 2026-11-06 10:00:04.650 Type: SSH_FXP_CLOSE, Size: 13, Number: 1540
+. 2026-11-06 10:00:04.650 Sent 17 bytes
+. 2026-11-06 10:00:04.650 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.650 .;d;0;2026-11-06T04:28:04.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 ..;d;0;2026-11-06T04:16:27.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 vocabulary_builder.sqlite3;-;32768;2026-11-06T03:57:37.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 bookinfo_cache.sqlite3;-;745472;2026-10-29T19:31:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 statistics.sqlite3;-;77824;2026-11-06T04:16:27.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 lookup_history.lua;-;22266;2026-11-06T04:28:38.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 battery_stats.lua;-;589;2026-11-06T04:16:27.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 bookshortcuts.lua;-;108;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 cloudstorage.lua;-;67;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 gestures.lua;-;6024;2026-10-27T03:47:08.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 profiles.lua;-;37;2026-11-05T01:38:20.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 wallabag.lua;-;903;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 battery_stats.lua.old;-;589;2026-11-06T04:01:21.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 collection.lua.old;-;531;2026-10-24T15:21:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 collection.lua;-;563;2026-10-24T15:52:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 profiles.lua.old;-;37;2026-11-04T18:54:28.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 gestures.lua.old;-;6253;2026-10-27T03:25:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 wikipedia_history.lua;-;1207;2026-11-05T12:55:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 opds.lua;-;931;2026-10-24T16:36:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 SSH;d;0;2026-11-05T01:43:36.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 text_editor.lua;-;342;2026-10-28T12:39:10.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.650 text_editor.lua.old;-;342;2026-10-28T12:30:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:04.651 Size of 1 remote files/folders calculated as 77824
+. 2026-11-06 10:00:04.651 Copying 1 files/directories to local directory "R:\Projects\koreader-reading-room-windows\data\.sync-staging\" - total size: 77,824
+. 2026-11-06 10:00:04.651   PrTime: Yes; PrRO: No; Rght: rw-r--r--; PrR: No (No); FnCs: N; RIC: 0001; Resume: S (102400); CalcS: No; Mask: 
+. 2026-11-06 10:00:04.651   TM: B; ClAr: No; RemEOF: No; RemBOM: No; CPS: 0; NewerOnly: No; EncryptNewFiles: Yes; ExcludeHiddenFiles: No; ExcludeEmptyDirectories: No; InclM: ; ResumeL: 0
+. 2026-11-06 10:00:04.651   AscM: *.*html; *.htm; *.txt; *.php; *.php3; *.cgi; *.c; *.cpp; *.h; *.pas; *.bas; *.tex; *.pl; *.js; .htaccess; *.xtml; *.css; *.cfg; *.ini; *.sh; *.xml
+. 2026-11-06 10:00:04.651 File: '/mnt/us/koreader/settings/statistics.sqlite3' [2026-11-06T04:16:27.000Z] [77824]
+. 2026-11-06 10:00:04.651 Copying "/mnt/us/koreader/settings/statistics.sqlite3" to local directory started.
+. 2026-11-06 10:00:04.651 Binary transfer mode selected.
+. 2026-11-06 10:00:04.651 Opening remote file.
+> 2026-11-06 10:00:04.651 Type: SSH_FXP_OPEN, Size: 61, Number: 1795
+. 2026-11-06 10:00:04.651 Sent 65 bytes
+. 2026-11-06 10:00:04.651 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.651 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.657 Detected network event
+. 2026-11-06 10:00:04.657 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.657 Received 45 bytes
+. 2026-11-06 10:00:04.657 Read 4 bytes (41 pending)
+. 2026-11-06 10:00:04.657 Read 24 bytes (17 pending)
+< 2026-11-06 10:00:04.657 Type: SSH_FXP_STATUS, Size: 24, Number: 1540
+. 2026-11-06 10:00:04.657 Discarding reserved response
+. 2026-11-06 10:00:04.657 Read 4 bytes (13 pending)
+. 2026-11-06 10:00:04.657 Read 13 bytes (0 pending)
+< 2026-11-06 10:00:04.657 Type: SSH_FXP_HANDLE, Size: 13, Number: 1795
+> 2026-11-06 10:00:04.657 Type: SSH_FXP_FSTAT, Size: 13, Number: 2056
+. 2026-11-06 10:00:04.657 Sent 17 bytes
+. 2026-11-06 10:00:04.657 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.657 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.661 Detected network event
+. 2026-11-06 10:00:04.661 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.661 Received 41 bytes
+. 2026-11-06 10:00:04.661 Read 4 bytes (37 pending)
+. 2026-11-06 10:00:04.661 Read 37 bytes (0 pending)
+< 2026-11-06 10:00:04.661 Type: SSH_FXP_ATTRS, Size: 37, Number: 2056
+. 2026-11-06 10:00:04.662 Queue len: 1
+> 2026-11-06 10:00:04.662 Type: SSH_FXP_READ, Size: 25, Number: 2309
+. 2026-11-06 10:00:04.662 Sent 29 bytes
+. 2026-11-06 10:00:04.662 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.662 Queue len: 2
+> 2026-11-06 10:00:04.662 Type: SSH_FXP_READ, Size: 25, Number: 2565
+. 2026-11-06 10:00:04.662 Sent 29 bytes
+. 2026-11-06 10:00:04.662 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.662 Queue len: 3
+> 2026-11-06 10:00:04.662 Type: SSH_FXP_READ, Size: 25, Number: 2821
+. 2026-11-06 10:00:04.662 Sent 29 bytes
+. 2026-11-06 10:00:04.662 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.662 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.674 Detected network event
+. 2026-11-06 10:00:04.674 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.675 Detected network event
+. 2026-11-06 10:00:04.675 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.678 Detected network event
+. 2026-11-06 10:00:04.678 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.682 Detected network event
+. 2026-11-06 10:00:04.682 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.682 Received 16375 bytes
+. 2026-11-06 10:00:04.682 Read 4 bytes (16371 pending)
+. 2026-11-06 10:00:04.682 Waiting for another 16374 bytes
+. 2026-11-06 10:00:04.690 Detected network event
+. 2026-11-06 10:00:04.690 Waiting for another 16374 bytes
+. 2026-11-06 10:00:04.691 Detected network event
+. 2026-11-06 10:00:04.691 Waiting for another 16374 bytes
+. 2026-11-06 10:00:04.694 Detected network event
+. 2026-11-06 10:00:04.694 Waiting for another 16374 bytes
+. 2026-11-06 10:00:04.694 Detected network event
+. 2026-11-06 10:00:04.694 Waiting for another 16374 bytes
+. 2026-11-06 10:00:04.695 Received 16375 bytes
+. 2026-11-06 10:00:04.695 Read 32745 bytes (1 pending)
+< 2026-11-06 10:00:04.695 Type: SSH_FXP_DATA, Size: 32745, Number: 2309
+. 2026-11-06 10:00:04.695 Queue len: 3
+> 2026-11-06 10:00:04.695 Type: SSH_FXP_READ, Size: 25, Number: 3077
+. 2026-11-06 10:00:04.695 Sent 29 bytes
+. 2026-11-06 10:00:04.695 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.695 Waiting for another 3 bytes
+. 2026-11-06 10:00:04.701 Detected network event
+. 2026-11-06 10:00:04.701 Waiting for another 3 bytes
+. 2026-11-06 10:00:04.716 Detected network event
+. 2026-11-06 10:00:04.716 Waiting for another 3 bytes
+. 2026-11-06 10:00:04.720 Detected network event
+. 2026-11-06 10:00:04.720 Waiting for another 3 bytes
+. 2026-11-06 10:00:04.720 Received 16375 bytes
+. 2026-11-06 10:00:04.720 Read 4 bytes (16372 pending)
+. 2026-11-06 10:00:04.720 Waiting for another 16373 bytes
+. 2026-11-06 10:00:04.721 Detected network event
+. 2026-11-06 10:00:04.721 Waiting for another 16373 bytes
+. 2026-11-06 10:00:04.722 Detected network event
+. 2026-11-06 10:00:04.722 Waiting for another 16373 bytes
+. 2026-11-06 10:00:04.722 Received 16375 bytes
+. 2026-11-06 10:00:04.722 Read 32745 bytes (2 pending)
+< 2026-11-06 10:00:04.722 Type: SSH_FXP_DATA, Size: 32745, Number: 2565
+. 2026-11-06 10:00:04.722 Queue len: 3
+> 2026-11-06 10:00:04.722 Type: SSH_FXP_READ, Size: 25, Number: 3333
+. 2026-11-06 10:00:04.722 Sent 29 bytes
+. 2026-11-06 10:00:04.722 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.722 Waiting for another 2 bytes
+. 2026-11-06 10:00:04.725 Detected network event
+. 2026-11-06 10:00:04.725 Waiting for another 2 bytes
+. 2026-11-06 10:00:04.725 Detected network event
+. 2026-11-06 10:00:04.725 Waiting for another 2 bytes
+. 2026-11-06 10:00:04.731 Detected network event
+. 2026-11-06 10:00:04.731 Waiting for another 2 bytes
+. 2026-11-06 10:00:04.732 Detected network event
+. 2026-11-06 10:00:04.732 Waiting for another 2 bytes
+. 2026-11-06 10:00:04.732 Detected network event
+. 2026-11-06 10:00:04.732 Waiting for another 2 bytes
+. 2026-11-06 10:00:04.732 Received 12395 bytes
+. 2026-11-06 10:00:04.732 Read 4 bytes (12393 pending)
+. 2026-11-06 10:00:04.732 Read 12361 bytes (32 pending)
+< 2026-11-06 10:00:04.732 Type: SSH_FXP_DATA, Size: 12361, Number: 2821
+. 2026-11-06 10:00:04.732 Queue len: 3
+> 2026-11-06 10:00:04.732 Type: SSH_FXP_READ, Size: 25, Number: 3589
+. 2026-11-06 10:00:04.732 Sent 29 bytes
+. 2026-11-06 10:00:04.732 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.733 Read 4 bytes (28 pending)
+. 2026-11-06 10:00:04.733 Read 28 bytes (0 pending)
+< 2026-11-06 10:00:04.733 Type: SSH_FXP_STATUS, Size: 28, Number: 3077
+< 2026-11-06 10:00:04.733 Status code: 1
+> 2026-11-06 10:00:04.733 Type: SSH_FXP_CLOSE, Size: 13, Number: 3844
+. 2026-11-06 10:00:04.733 Sent 17 bytes
+. 2026-11-06 10:00:04.733 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:04.733 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.733 Received 32 bytes
+. 2026-11-06 10:00:04.733 Read 4 bytes (28 pending)
+. 2026-11-06 10:00:04.733 Read 28 bytes (0 pending)
+< 2026-11-06 10:00:04.733 Type: SSH_FXP_STATUS, Size: 28, Number: 3333
+. 2026-11-06 10:00:04.733 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.738 Detected network event
+. 2026-11-06 10:00:04.738 Waiting for another 4 bytes
+. 2026-11-06 10:00:04.738 Received 60 bytes
+. 2026-11-06 10:00:04.738 Read 4 bytes (56 pending)
+. 2026-11-06 10:00:04.738 Read 28 bytes (28 pending)
+< 2026-11-06 10:00:04.738 Type: SSH_FXP_STATUS, Size: 28, Number: 3589
+. 2026-11-06 10:00:04.738 Preserving timestamp [2026-11-06T04:16:27.000Z]
+. 2026-11-06 10:00:04.738 Transfer done: '/mnt/us/koreader/settings/statistics.sqlite3' => 'R:\Projects\koreader-reading-room-windows\data\.sync-staging\statistics.sqlite3' [77824]
+. 2026-11-06 10:00:04.738 Copying finished: Transferred: 77,824, Elapsed: 0:00:00, CPS: 894,528/s
+. 2026-11-06 10:00:04.738 Session upkeep
+> 2026-11-06 10:00:04.738 Script: exit
+. 2026-11-06 10:00:04.738 Session upkeep
+. 2026-11-06 10:00:04.738 Script: Exit code: 0
+. 2026-11-06 10:00:04.739 Script: Max roundtrip: 0
+. 2026-11-06 10:00:04.739 Closing connection.
+. 2026-11-06 10:00:04.739 Sending special code: 1
+. 2026-11-06 10:00:04.745 Detected network event
+. 2026-11-06 10:00:04.745 Session sent command exit status 0
+. 2026-11-06 10:00:04.745 Main session channel closed
+. 2026-11-06 10:00:04.745 All channels closed
+. 2026-11-06 10:00:43.732 --------------------------------------------------------------------------
+. 2026-11-06 10:00:43.757 WinSCP Version 6.7 (Build 17845 2026-10-14) (OS 10.0.26300 – Windows 11 Home Single Language)
+. 2026-11-06 10:00:43.757 Configuration: HKCU\Software\Martin Prikryl\WinSCP 2\
+. 2026-11-06 10:00:43.757 Log level: Debug 1
+. 2026-11-06 10:00:43.757 Local account: DREW-GALAXYBOOK\andre
+. 2026-11-06 10:00:43.757 Working directory: C:\WINDOWS\system32
+. 2026-11-06 10:00:43.757 Process ID: 68688
+. 2026-11-06 10:00:43.801 Ancestor processes: WinSCP, powershell, ...
+. 2026-11-06 10:00:43.801 Command-line: "C:\Program Files (x86)\WinSCP\WinSCP.exe" /console=6.7.0 /consoleinstance=_28864_9 "/script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt" "/log=R:\Projects\koreader-reading-room-windows\logs\winscp.log" "/loglevel=1" 
+. 2026-11-06 10:00:43.801 Switch:    /console=6.7.0
+. 2026-11-06 10:00:43.801 Switch:    /consoleinstance=_28864_9
+. 2026-11-06 10:00:43.801 Switch:    /script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt
+. 2026-11-06 10:00:43.801 Switch:    /log=R:\Projects\koreader-reading-room-windows\logs\winscp.log
+. 2026-11-06 10:00:43.801 Switch:    /loglevel=1
+. 2026-11-06 10:00:43.802 Time zone: Current: GMT+5:30 (India Standard Time), No DST
+. 2026-11-06 10:00:43.802 Login time: 06 November 2026 10:00:43
+. 2026-11-06 10:00:43.802 --------------------------------------------------------------------------
+. 2026-11-06 10:00:43.802 Script: Retrospectively logging previous script records:
+> 2026-11-06 10:00:43.802 Script: option batch abort
+> 2026-11-06 10:00:43.802 Script: Parameter: batch
+> 2026-11-06 10:00:43.802 Script: Parameter: abort
+< 2026-11-06 10:00:43.802 Script: batch           abort     
+> 2026-11-06 10:00:43.802 Script: option confirm off
+> 2026-11-06 10:00:43.802 Script: Parameter: confirm
+> 2026-11-06 10:00:43.802 Script: Parameter: off
+< 2026-11-06 10:00:43.802 Script: confirm         off       
+> 2026-11-06 10:00:43.802 Script: open "Kindle"
+> 2026-11-06 10:00:43.802 Script: Parameter: Kindle
+< 2026-11-06 10:00:43.802 Script: In scripting you should not rely on saved sites, use this command instead:
+< 2026-11-06 10:00:43.802 Script: open sftp://root@192.168.0.148:2222/ -hostkey="ssh-ed25519 255 kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc" -privatekey="C:\Users\andre\.ssh\koreader.ppk"
+. 2026-11-06 10:00:43.802 --------------------------------------------------------------------------
+. 2026-11-06 10:00:43.802 Session name: Kindle (Site)
+. 2026-11-06 10:00:43.802 Hostname: 192.168.0.148 (Port: 2222)
+. 2026-11-06 10:00:43.802 Username: root (Password: No, Key file: Yes, Passphrase: No)
+. 2026-11-06 10:00:43.802 Tunnel: No
+. 2026-11-06 10:00:43.803 Transfer Protocol: SFTP (SCP)
+. 2026-11-06 10:00:43.803 Ping type: Off, Ping interval: 30 sec; Timeout: 15 sec
+. 2026-11-06 10:00:43.803 Disable Nagle: No
+. 2026-11-06 10:00:43.803 Proxy: None
+. 2026-11-06 10:00:43.803 Send buffer: 262144
+. 2026-11-06 10:00:43.803 Compression: No
+. 2026-11-06 10:00:43.803 Bypass authentication: No
+. 2026-11-06 10:00:43.803 Try agent: Yes; Agent forwarding: No; KI: Yes; GSSAPI: Yes
+. 2026-11-06 10:00:43.803 GSSAPI: KEX: No; Forwarding: No; Libs: gssapi32,sspi,custom; Custom: 
+. 2026-11-06 10:00:43.803 Ciphers: aes,chacha20,aesgcm,3des,WARN,des,blowfish,arcfour; Ssh2DES: No
+. 2026-11-06 10:00:43.803 KEX: ntru-curve25519,mlkem-curve25519,mlkem-nist,ecdh,dh-gex-sha1,dh-group18-sha512,dh-group17-sha512,dh-group16-sha512,dh-group15-sha512,dh-group14-sha1,rsa,WARN,dh-group1-sha1
+. 2026-11-06 10:00:43.803 SSH Bugs: Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto
+. 2026-11-06 10:00:43.803 Simple channel: Yes
+. 2026-11-06 10:00:43.803 Return code variable: Autodetect; Lookup user groups: Auto
+. 2026-11-06 10:00:43.803 Shell: default
+. 2026-11-06 10:00:43.803 EOL: LF, UTF: Auto
+. 2026-11-06 10:00:43.803 Clear aliases: Yes, Unset nat.vars: Yes, Resolve symlinks: Yes; Follow directory symlinks: No
+. 2026-11-06 10:00:43.803 LS: ls -la, Ign LS warn: Yes, Scp1 Comp: No; Exit code 1 is error: No
+. 2026-11-06 10:00:43.803 SFTP Bugs: Auto,Auto
+. 2026-11-06 10:00:43.803 SFTP Server: default
+. 2026-11-06 10:00:43.803 Local directory: R:\Projects\koreader-reading-room-windows\data, Remote directory: /mnt/base-us/koreader/settings, Update: Yes, Cache: Yes
+. 2026-11-06 10:00:43.803 Cache directory changes: Yes, Permanent: Yes
+. 2026-11-06 10:00:43.803 Recycle bin: Delete to: No, Overwritten to: No, Bin path: 
+. 2026-11-06 10:00:43.803 DST mode: Unix
+. 2026-11-06 10:00:43.803 --------------------------------------------------------------------------
+< 2026-11-06 10:00:43.803 Script: Searching for host...
+. 2026-11-06 10:00:43.806 Looking up host "192.168.0.148" for SSH connection
+. 2026-11-06 10:00:43.831 Connecting to 192.168.0.148 port 2222
+. 2026-11-06 10:00:43.917 Connected to 192.168.0.148 (from 192.168.0.178:63237)
+< 2026-11-06 10:00:43.919 Script: Connecting to host...
+. 2026-11-06 10:00:43.919 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:43.920 We claim version: SSH-2.0-WinSCP_release_6.7
+. 2026-11-06 10:00:43.920 Detected network event
+. 2026-11-06 10:00:43.920 Connected to 192.168.0.148 (from 192.168.0.178:63237)
+. 2026-11-06 10:00:43.947 Detected network event
+. 2026-11-06 10:00:43.947 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:43.947 Remote version: SSH-2.0-dropbear_2026.92 (KOReader)
+. 2026-11-06 10:00:43.947 Using SSH protocol version 2
+. 2026-11-06 10:00:43.950 Have a known host key of type ssh-ed25519
+. 2026-11-06 10:00:43.952 Enabling strict key exchange semantics
+. 2026-11-06 10:00:43.952 Doing NTRU Prime / Curve25519 hybrid key exchange, using hash SHA-512 (unaccelerated)
+. 2026-11-06 10:00:44.106 Detected network event
+. 2026-11-06 10:00:44.106 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:44.130 Server also has ecdsa-sha2-nistp256/rsa-sha2-256 host keys, but we don't know any of them
+. 2026-11-06 10:00:44.130 Host key fingerprint is:
+. 2026-11-06 10:00:44.130 ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc
+. 2026-11-06 10:00:44.131 Verifying host key ssh-ed25519 0x1fc77baf8e7f4dbe 0c08f91d48c30424 197227e3bf05d7a5 49f64b39070a35e1 ,0x633f0016242b2c91 2e56c2ac154f6959 e8443a417ea82b33 b6f147dab6279f45  with fingerprints ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc, ssh-ed25519 255 b8:10:c0:48:22:dc:e1:93:37:b4:77:b2:70:3e:09:d1
+< 2026-11-06 10:00:44.131 Script: Authenticating...
+. 2026-11-06 10:00:44.131 Host key matches cached key
+. 2026-11-06 10:00:44.132 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] outbound encryption
+. 2026-11-06 10:00:44.132 Initialised HMAC-SHA-256 outbound MAC algorithm
+. 2026-11-06 10:00:44.132 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] inbound encryption
+. 2026-11-06 10:00:44.132 Initialised HMAC-SHA-256 inbound MAC algorithm
+. 2026-11-06 10:00:44.132 Detected network event
+. 2026-11-06 10:00:44.132 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:44.135 Detected network event
+. 2026-11-06 10:00:44.135 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:44.135 Reading key file "C:\Users\andre\.ssh\koreader.ppk"
+! 2026-11-06 10:00:44.141 Using username "root".
+< 2026-11-06 10:00:44.141 Script: Using username "root".
+. 2026-11-06 10:00:44.148 Detected network event
+. 2026-11-06 10:00:44.148 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:44.148 Server offered these authentication methods: publickey,password
+. 2026-11-06 10:00:44.148 Offered public key
+. 2026-11-06 10:00:44.153 Detected network event
+. 2026-11-06 10:00:44.153 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:44.153 Offer of public key accepted
+! 2026-11-06 10:00:44.153 Authenticating with public key "andre@Drew-GalaxyBook4"
+< 2026-11-06 10:00:44.153 Script: Authenticating with public key "andre@Drew-GalaxyBook4".
+. 2026-11-06 10:00:44.156 Sent public key signature
+. 2026-11-06 10:00:44.289 Detected network event
+. 2026-11-06 10:00:44.289 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:44.289 Access granted
+. 2026-11-06 10:00:44.289 Opening main session channel
+. 2026-11-06 10:00:44.293 Detected network event
+. 2026-11-06 10:00:44.293 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:44.293 Opened main channel
+. 2026-11-06 10:00:44.297 Detected network event
+. 2026-11-06 10:00:44.297 Waiting for the server to continue with the initialization
+. 2026-11-06 10:00:44.297 Started a shell/command
+< 2026-11-06 10:00:44.297 Script: Authenticated.
+. 2026-11-06 10:00:44.297 --------------------------------------------------------------------------
+. 2026-11-06 10:00:44.298 Using SFTP protocol.
+. 2026-11-06 10:00:44.298 Doing startup conversation with host.
+< 2026-11-06 10:00:44.298 Script: Starting the session...
+. 2026-11-06 10:00:44.299 Not well known server, limiting to safe SFTP version 3.
+> 2026-11-06 10:00:44.299 Type: SSH_FXP_INIT, Size: 5, Number: -1
+. 2026-11-06 10:00:44.299 Sent 9 bytes
+. 2026-11-06 10:00:44.299 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.299 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.322 Detected network event
+. 2026-11-06 10:00:44.322 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.322 Received 322 bytes
+. 2026-11-06 10:00:44.322 Read 4 bytes (318 pending)
+. 2026-11-06 10:00:44.322 Read 318 bytes (0 pending)
+< 2026-11-06 10:00:44.322 Type: SSH_FXP_VERSION, Size: 318, Number: -1
+. 2026-11-06 10:00:44.322 SFTP version 3 negotiated.
+. 2026-11-06 10:00:44.322 Supports extension posix-rename@openssh.com="1"
+. 2026-11-06 10:00:44.322 Supports statvfs@openssh.com extension version 2
+. 2026-11-06 10:00:44.322 Unknown server extension fstatvfs@openssh.com="2"
+. 2026-11-06 10:00:44.322 Supports hardlink@openssh.com extension version 1
+. 2026-11-06 10:00:44.322 Unknown server extension fsync@openssh.com="1"
+. 2026-11-06 10:00:44.322 Unknown server extension lsetstat@openssh.com="1"
+. 2026-11-06 10:00:44.322 Supports limits@openssh.com extension version 1
+. 2026-11-06 10:00:44.322 Unknown server extension expand-path@openssh.com="1"
+. 2026-11-06 10:00:44.322 Supports extension copy-data="1"
+. 2026-11-06 10:00:44.322 Unknown server extension home-directory="1"
+. 2026-11-06 10:00:44.322 Unknown server extension users-groups-by-id@openssh.com="1"
+. 2026-11-06 10:00:44.322 We believe the server has signed timestamps bug
+. 2026-11-06 10:00:44.322 We will use UTF-8 strings until server sends an invalid UTF-8 string as with SFTP version 3 and older UTF-8 strings are not mandatory
+> 2026-11-06 10:00:44.323 Type: SSH_FXP_EXTENDED, Size: 27, Number: 200
+. 2026-11-06 10:00:44.323 Sent 31 bytes
+. 2026-11-06 10:00:44.323 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.323 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.326 Detected network event
+. 2026-11-06 10:00:44.326 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.326 Received 41 bytes
+. 2026-11-06 10:00:44.326 Read 4 bytes (37 pending)
+. 2026-11-06 10:00:44.326 Read 37 bytes (0 pending)
+< 2026-11-06 10:00:44.326 Type: SSH_FXP_EXTENDED_REPLY, Size: 37, Number: 200
+. 2026-11-06 10:00:44.326 Limiting packet size to server's limit of 262144 + 4 bytes
+. 2026-11-06 10:00:44.326 Changing directory to "/mnt/base-us/koreader/settings".
+. 2026-11-06 10:00:44.326 Getting real path for '/mnt/base-us/koreader/settings'
+> 2026-11-06 10:00:44.327 Type: SSH_FXP_REALPATH, Size: 39, Number: 272
+. 2026-11-06 10:00:44.327 Sent 43 bytes
+. 2026-11-06 10:00:44.327 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.327 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.330 Detected network event
+. 2026-11-06 10:00:44.330 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.330 Received 85 bytes
+. 2026-11-06 10:00:44.330 Read 4 bytes (81 pending)
+. 2026-11-06 10:00:44.330 Read 81 bytes (0 pending)
+< 2026-11-06 10:00:44.330 Type: SSH_FXP_NAME, Size: 81, Number: 272
+. 2026-11-06 10:00:44.330 Real path is '/mnt/base-us/koreader/settings'
+. 2026-11-06 10:00:44.330 Trying to open directory "/mnt/base-us/koreader/settings".
+> 2026-11-06 10:00:44.330 Type: SSH_FXP_LSTAT, Size: 39, Number: 519
+. 2026-11-06 10:00:44.330 Sent 43 bytes
+. 2026-11-06 10:00:44.330 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.332 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.336 Detected network event
+. 2026-11-06 10:00:44.336 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.336 Received 41 bytes
+. 2026-11-06 10:00:44.336 Read 4 bytes (37 pending)
+. 2026-11-06 10:00:44.336 Read 37 bytes (0 pending)
+< 2026-11-06 10:00:44.336 Type: SSH_FXP_ATTRS, Size: 37, Number: 519
+. 2026-11-06 10:00:44.337 Getting current directory name.
+. 2026-11-06 10:00:44.337 Startup conversation with host finished.
+< 2026-11-06 10:00:44.337 Script: Session started.
+< 2026-11-06 10:00:44.338 Script: Active session: [1] Kindle
+. 2026-11-06 10:00:44.338 Session upkeep
+> 2026-11-06 10:00:44.338 Script: get "/mnt/us/koreader/settings/statistics.sqlite3*" R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+> 2026-11-06 10:00:44.338 Script: Parameter: /mnt/us/koreader/settings/statistics.sqlite3*
+> 2026-11-06 10:00:44.338 Script: Parameter: R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+. 2026-11-06 10:00:44.338 Listing directory "/mnt/us/koreader/settings".
+> 2026-11-06 10:00:44.338 Type: SSH_FXP_OPENDIR, Size: 34, Number: 779
+. 2026-11-06 10:00:44.338 Sent 38 bytes
+. 2026-11-06 10:00:44.338 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.338 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.343 Detected network event
+. 2026-11-06 10:00:44.343 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.343 Received 17 bytes
+. 2026-11-06 10:00:44.343 Read 4 bytes (13 pending)
+. 2026-11-06 10:00:44.343 Read 13 bytes (0 pending)
+< 2026-11-06 10:00:44.343 Type: SSH_FXP_HANDLE, Size: 13, Number: 779
+> 2026-11-06 10:00:44.343 Type: SSH_FXP_READDIR, Size: 13, Number: 1036
+. 2026-11-06 10:00:44.343 Sent 17 bytes
+. 2026-11-06 10:00:44.343 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.343 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.353 Detected network event
+. 2026-11-06 10:00:44.353 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.354 Detected network event
+. 2026-11-06 10:00:44.354 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.354 Received 2773 bytes
+. 2026-11-06 10:00:44.354 Read 4 bytes (2769 pending)
+. 2026-11-06 10:00:44.354 Read 2769 bytes (0 pending)
+< 2026-11-06 10:00:44.354 Type: SSH_FXP_NAME, Size: 2769, Number: 1036
+> 2026-11-06 10:00:44.354 Type: SSH_FXP_READDIR, Size: 13, Number: 1292
+. 2026-11-06 10:00:44.354 Sent 17 bytes
+. 2026-11-06 10:00:44.354 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.355 Read file '.' from listing
+. 2026-11-06 10:00:44.355 Read file '..' from listing
+. 2026-11-06 10:00:44.355 Read file 'vocabulary_builder.sqlite3' from listing
+. 2026-11-06 10:00:44.355 Read file 'bookinfo_cache.sqlite3' from listing
+. 2026-11-06 10:00:44.355 Read file 'statistics.sqlite3' from listing
+. 2026-11-06 10:00:44.355 Read file 'lookup_history.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'battery_stats.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'bookshortcuts.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'cloudstorage.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'gestures.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'profiles.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'wallabag.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'battery_stats.lua.old' from listing
+. 2026-11-06 10:00:44.355 Read file 'collection.lua.old' from listing
+. 2026-11-06 10:00:44.355 Read file 'collection.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'profiles.lua.old' from listing
+. 2026-11-06 10:00:44.355 Read file 'gestures.lua.old' from listing
+. 2026-11-06 10:00:44.355 Read file 'wikipedia_history.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'opds.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'SSH' from listing
+. 2026-11-06 10:00:44.355 Read file 'text_editor.lua' from listing
+. 2026-11-06 10:00:44.355 Read file 'text_editor.lua.old' from listing
+. 2026-11-06 10:00:44.355 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.358 Detected network event
+. 2026-11-06 10:00:44.358 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.358 Received 32 bytes
+. 2026-11-06 10:00:44.358 Read 4 bytes (28 pending)
+. 2026-11-06 10:00:44.358 Read 28 bytes (0 pending)
+< 2026-11-06 10:00:44.358 Type: SSH_FXP_STATUS, Size: 28, Number: 1292
+< 2026-11-06 10:00:44.359 Status code: 1
+> 2026-11-06 10:00:44.359 Type: SSH_FXP_CLOSE, Size: 13, Number: 1540
+. 2026-11-06 10:00:44.359 Sent 17 bytes
+. 2026-11-06 10:00:44.359 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.359 .;d;0;2026-11-06T04:28:04.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 ..;d;0;2026-11-06T04:16:27.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 vocabulary_builder.sqlite3;-;32768;2026-11-06T03:57:37.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 bookinfo_cache.sqlite3;-;745472;2026-10-29T19:31:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 statistics.sqlite3;-;77824;2026-11-06T04:16:27.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 lookup_history.lua;-;22266;2026-11-06T04:28:38.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 battery_stats.lua;-;589;2026-11-06T04:16:27.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 bookshortcuts.lua;-;108;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 cloudstorage.lua;-;67;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 gestures.lua;-;6024;2026-10-27T03:47:08.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 profiles.lua;-;37;2026-11-05T01:38:20.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 wallabag.lua;-;903;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 battery_stats.lua.old;-;589;2026-11-06T04:01:21.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 collection.lua.old;-;531;2026-10-24T15:21:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 collection.lua;-;563;2026-10-24T15:52:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 profiles.lua.old;-;37;2026-11-04T18:54:28.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 gestures.lua.old;-;6253;2026-10-27T03:25:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 wikipedia_history.lua;-;1207;2026-11-05T12:55:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 opds.lua;-;931;2026-10-24T16:36:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 SSH;d;0;2026-11-05T01:43:36.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 text_editor.lua;-;342;2026-10-28T12:39:10.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.359 text_editor.lua.old;-;342;2026-10-28T12:30:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:00:44.361 Size of 1 remote files/folders calculated as 77824
+. 2026-11-06 10:00:44.361 Copying 1 files/directories to local directory "R:\Projects\koreader-reading-room-windows\data\.sync-staging\" - total size: 77,824
+. 2026-11-06 10:00:44.361   PrTime: Yes; PrRO: No; Rght: rw-r--r--; PrR: No (No); FnCs: N; RIC: 0001; Resume: S (102400); CalcS: No; Mask: 
+. 2026-11-06 10:00:44.361   TM: B; ClAr: No; RemEOF: No; RemBOM: No; CPS: 0; NewerOnly: No; EncryptNewFiles: Yes; ExcludeHiddenFiles: No; ExcludeEmptyDirectories: No; InclM: ; ResumeL: 0
+. 2026-11-06 10:00:44.361   AscM: *.*html; *.htm; *.txt; *.php; *.php3; *.cgi; *.c; *.cpp; *.h; *.pas; *.bas; *.tex; *.pl; *.js; .htaccess; *.xtml; *.css; *.cfg; *.ini; *.sh; *.xml
+. 2026-11-06 10:00:44.361 File: '/mnt/us/koreader/settings/statistics.sqlite3' [2026-11-06T04:16:27.000Z] [77824]
+. 2026-11-06 10:00:44.361 Copying "/mnt/us/koreader/settings/statistics.sqlite3" to local directory started.
+. 2026-11-06 10:00:44.361 Binary transfer mode selected.
+. 2026-11-06 10:00:44.362 Opening remote file.
+> 2026-11-06 10:00:44.362 Type: SSH_FXP_OPEN, Size: 61, Number: 1795
+. 2026-11-06 10:00:44.362 Sent 65 bytes
+. 2026-11-06 10:00:44.362 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.362 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.370 Detected network event
+. 2026-11-06 10:00:44.371 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.371 Received 28 bytes
+. 2026-11-06 10:00:44.371 Read 4 bytes (24 pending)
+. 2026-11-06 10:00:44.371 Read 24 bytes (0 pending)
+< 2026-11-06 10:00:44.371 Type: SSH_FXP_STATUS, Size: 24, Number: 1540
+. 2026-11-06 10:00:44.371 Discarding reserved response
+. 2026-11-06 10:00:44.371 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.371 Detected network event
+. 2026-11-06 10:00:44.371 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.371 Received 17 bytes
+. 2026-11-06 10:00:44.371 Read 4 bytes (13 pending)
+. 2026-11-06 10:00:44.371 Read 13 bytes (0 pending)
+< 2026-11-06 10:00:44.371 Type: SSH_FXP_HANDLE, Size: 13, Number: 1795
+> 2026-11-06 10:00:44.371 Type: SSH_FXP_FSTAT, Size: 13, Number: 2056
+. 2026-11-06 10:00:44.371 Sent 17 bytes
+. 2026-11-06 10:00:44.371 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.371 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.375 Detected network event
+. 2026-11-06 10:00:44.375 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.375 Received 41 bytes
+. 2026-11-06 10:00:44.375 Read 4 bytes (37 pending)
+. 2026-11-06 10:00:44.375 Read 37 bytes (0 pending)
+< 2026-11-06 10:00:44.375 Type: SSH_FXP_ATTRS, Size: 37, Number: 2056
+. 2026-11-06 10:00:44.376 Queue len: 1
+> 2026-11-06 10:00:44.376 Type: SSH_FXP_READ, Size: 25, Number: 2309
+. 2026-11-06 10:00:44.376 Sent 29 bytes
+. 2026-11-06 10:00:44.376 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.376 Queue len: 2
+> 2026-11-06 10:00:44.376 Type: SSH_FXP_READ, Size: 25, Number: 2565
+. 2026-11-06 10:00:44.376 Sent 29 bytes
+. 2026-11-06 10:00:44.376 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.376 Queue len: 3
+> 2026-11-06 10:00:44.376 Type: SSH_FXP_READ, Size: 25, Number: 2821
+. 2026-11-06 10:00:44.376 Sent 29 bytes
+. 2026-11-06 10:00:44.376 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.376 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.383 Detected network event
+. 2026-11-06 10:00:44.383 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.384 Detected network event
+. 2026-11-06 10:00:44.384 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.391 Detected network event
+. 2026-11-06 10:00:44.392 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.393 Detected network event
+. 2026-11-06 10:00:44.393 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.397 Detected network event
+. 2026-11-06 10:00:44.397 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.397 Received 16375 bytes
+. 2026-11-06 10:00:44.397 Read 4 bytes (16371 pending)
+. 2026-11-06 10:00:44.397 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.397 Detected network event
+. 2026-11-06 10:00:44.397 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.402 Detected network event
+. 2026-11-06 10:00:44.402 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.404 Detected network event
+. 2026-11-06 10:00:44.404 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.404 Received 16374 bytes
+. 2026-11-06 10:00:44.405 Read 32745 bytes (0 pending)
+< 2026-11-06 10:00:44.405 Type: SSH_FXP_DATA, Size: 32745, Number: 2309
+. 2026-11-06 10:00:44.405 Queue len: 3
+> 2026-11-06 10:00:44.405 Type: SSH_FXP_READ, Size: 25, Number: 3077
+. 2026-11-06 10:00:44.405 Sent 29 bytes
+. 2026-11-06 10:00:44.405 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.405 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.412 Detected network event
+. 2026-11-06 10:00:44.412 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.412 Detected network event
+. 2026-11-06 10:00:44.412 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.413 Received 16375 bytes
+. 2026-11-06 10:00:44.413 Read 4 bytes (16371 pending)
+. 2026-11-06 10:00:44.413 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.421 Detected network event
+. 2026-11-06 10:00:44.421 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.421 Detected network event
+. 2026-11-06 10:00:44.421 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.423 Detected network event
+. 2026-11-06 10:00:44.423 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.423 Detected network event
+. 2026-11-06 10:00:44.423 Waiting for another 16374 bytes
+. 2026-11-06 10:00:44.424 Received 16374 bytes
+. 2026-11-06 10:00:44.424 Read 32745 bytes (0 pending)
+< 2026-11-06 10:00:44.424 Type: SSH_FXP_DATA, Size: 32745, Number: 2565
+. 2026-11-06 10:00:44.424 Queue len: 3
+> 2026-11-06 10:00:44.424 Type: SSH_FXP_READ, Size: 25, Number: 3333
+. 2026-11-06 10:00:44.424 Sent 29 bytes
+. 2026-11-06 10:00:44.424 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.424 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.424 Detected network event
+. 2026-11-06 10:00:44.424 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.426 Detected network event
+. 2026-11-06 10:00:44.426 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.427 Detected network event
+. 2026-11-06 10:00:44.427 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.427 Received 12365 bytes
+. 2026-11-06 10:00:44.427 Received 32 bytes
+. 2026-11-06 10:00:44.427 Read 4 bytes (12393 pending)
+. 2026-11-06 10:00:44.427 Read 12361 bytes (32 pending)
+< 2026-11-06 10:00:44.427 Type: SSH_FXP_DATA, Size: 12361, Number: 2821
+. 2026-11-06 10:00:44.427 Queue len: 3
+> 2026-11-06 10:00:44.427 Type: SSH_FXP_READ, Size: 25, Number: 3589
+. 2026-11-06 10:00:44.427 Sent 29 bytes
+. 2026-11-06 10:00:44.427 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.427 Read 4 bytes (28 pending)
+. 2026-11-06 10:00:44.427 Read 28 bytes (0 pending)
+< 2026-11-06 10:00:44.427 Type: SSH_FXP_STATUS, Size: 28, Number: 3077
+< 2026-11-06 10:00:44.427 Status code: 1
+> 2026-11-06 10:00:44.427 Type: SSH_FXP_CLOSE, Size: 13, Number: 3844
+. 2026-11-06 10:00:44.427 Sent 17 bytes
+. 2026-11-06 10:00:44.427 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:00:44.427 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.428 Detected network event
+. 2026-11-06 10:00:44.428 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.428 Received 32 bytes
+. 2026-11-06 10:00:44.428 Read 4 bytes (28 pending)
+. 2026-11-06 10:00:44.428 Read 28 bytes (0 pending)
+< 2026-11-06 10:00:44.428 Type: SSH_FXP_STATUS, Size: 28, Number: 3333
+. 2026-11-06 10:00:44.428 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.432 Detected network event
+. 2026-11-06 10:00:44.432 Waiting for another 4 bytes
+. 2026-11-06 10:00:44.432 Received 60 bytes
+. 2026-11-06 10:00:44.432 Read 4 bytes (56 pending)
+. 2026-11-06 10:00:44.432 Read 28 bytes (28 pending)
+< 2026-11-06 10:00:44.432 Type: SSH_FXP_STATUS, Size: 28, Number: 3589
+. 2026-11-06 10:00:44.432 Preserving timestamp [2026-11-06T04:16:27.000Z]
+. 2026-11-06 10:00:44.432 Transfer done: '/mnt/us/koreader/settings/statistics.sqlite3' => 'R:\Projects\koreader-reading-room-windows\data\.sync-staging\statistics.sqlite3' [77824]
+. 2026-11-06 10:00:44.433 Copying finished: Transferred: 77,824, Elapsed: 0:00:00, CPS: 1,080,888/s
+. 2026-11-06 10:00:44.433 Session upkeep
+> 2026-11-06 10:00:44.433 Script: exit
+. 2026-11-06 10:00:44.433 Session upkeep
+. 2026-11-06 10:00:44.433 Script: Exit code: 0
+. 2026-11-06 10:00:44.433 Script: Max roundtrip: 16
+. 2026-11-06 10:00:44.435 Closing connection.
+. 2026-11-06 10:00:44.435 Sending special code: 1
+. 2026-11-06 10:00:44.440 Detected network event
+. 2026-11-06 10:00:44.441 Session sent command exit status 0
+. 2026-11-06 10:00:44.441 Main session channel closed
+. 2026-11-06 10:00:44.441 All channels closed
+. 2026-11-06 10:27:33.282 --------------------------------------------------------------------------
+. 2026-11-06 10:27:33.288 WinSCP Version 6.7 (Build 17845 2026-10-14) (OS 10.0.26300 – Windows 11 Home Single Language)
+. 2026-11-06 10:27:33.288 Configuration: HKCU\Software\Martin Prikryl\WinSCP 2\
+. 2026-11-06 10:27:33.288 Log level: Debug 1
+. 2026-11-06 10:27:33.288 Local account: DREW-GALAXYBOOK\andre
+. 2026-11-06 10:27:33.288 Working directory: C:\WINDOWS\system32
+. 2026-11-06 10:27:33.288 Process ID: 41080
+. 2026-11-06 10:27:33.327 Ancestor processes: WinSCP, powershell, ...
+. 2026-11-06 10:27:33.327 Command-line: "C:\Program Files (x86)\WinSCP\WinSCP.exe" /console=6.7.0 /consoleinstance=_69100_535 "/script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt" "/log=R:\Projects\koreader-reading-room-windows\logs\winscp.log" "/loglevel=1" 
+. 2026-11-06 10:27:33.327 Switch:    /console=6.7.0
+. 2026-11-06 10:27:33.327 Switch:    /consoleinstance=_69100_535
+. 2026-11-06 10:27:33.327 Switch:    /script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt
+. 2026-11-06 10:27:33.327 Switch:    /log=R:\Projects\koreader-reading-room-windows\logs\winscp.log
+. 2026-11-06 10:27:33.327 Switch:    /loglevel=1
+. 2026-11-06 10:27:33.327 Time zone: Current: GMT+5:30 (India Standard Time), No DST
+. 2026-11-06 10:27:33.327 Login time: 06 November 2026 10:27:33
+. 2026-11-06 10:27:33.327 --------------------------------------------------------------------------
+. 2026-11-06 10:27:33.328 Script: Retrospectively logging previous script records:
+> 2026-11-06 10:27:33.328 Script: option batch abort
+> 2026-11-06 10:27:33.328 Script: Parameter: batch
+> 2026-11-06 10:27:33.328 Script: Parameter: abort
+< 2026-11-06 10:27:33.328 Script: batch           abort     
+> 2026-11-06 10:27:33.328 Script: option confirm off
+> 2026-11-06 10:27:33.328 Script: Parameter: confirm
+> 2026-11-06 10:27:33.328 Script: Parameter: off
+< 2026-11-06 10:27:33.328 Script: confirm         off       
+> 2026-11-06 10:27:33.328 Script: open "Kindle"
+> 2026-11-06 10:27:33.328 Script: Parameter: Kindle
+< 2026-11-06 10:27:33.328 Script: In scripting you should not rely on saved sites, use this command instead:
+< 2026-11-06 10:27:33.328 Script: open sftp://root@192.168.0.148:2222/ -hostkey="ssh-ed25519 255 kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc" -privatekey="C:\Users\andre\.ssh\koreader.ppk"
+. 2026-11-06 10:27:33.328 --------------------------------------------------------------------------
+. 2026-11-06 10:27:33.328 Session name: Kindle (Site)
+. 2026-11-06 10:27:33.328 Hostname: 192.168.0.148 (Port: 2222)
+. 2026-11-06 10:27:33.328 Username: root (Password: No, Key file: Yes, Passphrase: No)
+. 2026-11-06 10:27:33.328 Tunnel: No
+. 2026-11-06 10:27:33.328 Transfer Protocol: SFTP (SCP)
+. 2026-11-06 10:27:33.328 Ping type: Off, Ping interval: 30 sec; Timeout: 15 sec
+. 2026-11-06 10:27:33.328 Disable Nagle: No
+. 2026-11-06 10:27:33.328 Proxy: None
+. 2026-11-06 10:27:33.328 Send buffer: 262144
+. 2026-11-06 10:27:33.328 Compression: No
+. 2026-11-06 10:27:33.328 Bypass authentication: No
+. 2026-11-06 10:27:33.328 Try agent: Yes; Agent forwarding: No; KI: Yes; GSSAPI: Yes
+. 2026-11-06 10:27:33.328 GSSAPI: KEX: No; Forwarding: No; Libs: gssapi32,sspi,custom; Custom: 
+. 2026-11-06 10:27:33.328 Ciphers: aes,chacha20,aesgcm,3des,WARN,des,blowfish,arcfour; Ssh2DES: No
+. 2026-11-06 10:27:33.328 KEX: ntru-curve25519,mlkem-curve25519,mlkem-nist,ecdh,dh-gex-sha1,dh-group18-sha512,dh-group17-sha512,dh-group16-sha512,dh-group15-sha512,dh-group14-sha1,rsa,WARN,dh-group1-sha1
+. 2026-11-06 10:27:33.328 SSH Bugs: Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto
+. 2026-11-06 10:27:33.328 Simple channel: Yes
+. 2026-11-06 10:27:33.328 Return code variable: Autodetect; Lookup user groups: Auto
+. 2026-11-06 10:27:33.328 Shell: default
+. 2026-11-06 10:27:33.328 EOL: LF, UTF: Auto
+. 2026-11-06 10:27:33.328 Clear aliases: Yes, Unset nat.vars: Yes, Resolve symlinks: Yes; Follow directory symlinks: No
+. 2026-11-06 10:27:33.328 LS: ls -la, Ign LS warn: Yes, Scp1 Comp: No; Exit code 1 is error: No
+. 2026-11-06 10:27:33.328 SFTP Bugs: Auto,Auto
+. 2026-11-06 10:27:33.328 SFTP Server: default
+. 2026-11-06 10:27:33.328 Local directory: R:\Projects\koreader-reading-room-windows\data, Remote directory: /mnt/base-us/koreader/settings, Update: Yes, Cache: Yes
+. 2026-11-06 10:27:33.328 Cache directory changes: Yes, Permanent: Yes
+. 2026-11-06 10:27:33.328 Recycle bin: Delete to: No, Overwritten to: No, Bin path: 
+. 2026-11-06 10:27:33.328 DST mode: Unix
+. 2026-11-06 10:27:33.328 --------------------------------------------------------------------------
+< 2026-11-06 10:27:33.328 Script: Searching for host...
+. 2026-11-06 10:27:33.332 Looking up host "192.168.0.148" for SSH connection
+. 2026-11-06 10:27:33.335 Connecting to 192.168.0.148 port 2222
+. 2026-11-06 10:27:33.490 Connected to 192.168.0.148 (from 192.168.0.178:52276)
+< 2026-11-06 10:27:33.492 Script: Connecting to host...
+. 2026-11-06 10:27:33.493 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:33.493 We claim version: SSH-2.0-WinSCP_release_6.7
+. 2026-11-06 10:27:33.493 Detected network event
+. 2026-11-06 10:27:33.493 Connected to 192.168.0.148 (from 192.168.0.178:52276)
+. 2026-11-06 10:27:33.519 Detected network event
+. 2026-11-06 10:27:33.519 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:33.519 Remote version: SSH-2.0-dropbear_2026.92 (KOReader)
+. 2026-11-06 10:27:33.519 Using SSH protocol version 2
+. 2026-11-06 10:27:33.544 Have a known host key of type ssh-ed25519
+. 2026-11-06 10:27:33.547 Enabling strict key exchange semantics
+. 2026-11-06 10:27:33.548 Doing NTRU Prime / Curve25519 hybrid key exchange, using hash SHA-512 (unaccelerated)
+. 2026-11-06 10:27:34.097 Detected network event
+. 2026-11-06 10:27:34.098 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:34.120 Server also has ecdsa-sha2-nistp256/rsa-sha2-256 host keys, but we don't know any of them
+. 2026-11-06 10:27:34.120 Host key fingerprint is:
+. 2026-11-06 10:27:34.120 ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc
+. 2026-11-06 10:27:34.120 Verifying host key ssh-ed25519 0x1fc77baf8e7f4dbe 0c08f91d48c30424 197227e3bf05d7a5 49f64b39070a35e1 ,0x633f0016242b2c91 2e56c2ac154f6959 e8443a417ea82b33 b6f147dab6279f45  with fingerprints ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc, ssh-ed25519 255 b8:10:c0:48:22:dc:e1:93:37:b4:77:b2:70:3e:09:d1
+< 2026-11-06 10:27:34.120 Script: Authenticating...
+. 2026-11-06 10:27:34.121 Host key matches cached key
+. 2026-11-06 10:27:34.123 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] outbound encryption
+. 2026-11-06 10:27:34.123 Initialised HMAC-SHA-256 outbound MAC algorithm
+. 2026-11-06 10:27:34.123 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] inbound encryption
+. 2026-11-06 10:27:34.123 Initialised HMAC-SHA-256 inbound MAC algorithm
+. 2026-11-06 10:27:34.123 Detected network event
+. 2026-11-06 10:27:34.123 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:34.128 Detected network event
+. 2026-11-06 10:27:34.128 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:34.128 Reading key file "C:\Users\andre\.ssh\koreader.ppk"
+! 2026-11-06 10:27:34.148 Using username "root".
+< 2026-11-06 10:27:34.148 Script: Using username "root".
+. 2026-11-06 10:27:34.158 Detected network event
+. 2026-11-06 10:27:34.158 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:34.158 Server offered these authentication methods: publickey,password
+. 2026-11-06 10:27:34.158 Offered public key
+. 2026-11-06 10:27:34.168 Detected network event
+. 2026-11-06 10:27:34.168 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:34.168 Offer of public key accepted
+! 2026-11-06 10:27:34.168 Authenticating with public key "andre@Drew-GalaxyBook4"
+< 2026-11-06 10:27:34.168 Script: Authenticating with public key "andre@Drew-GalaxyBook4".
+. 2026-11-06 10:27:34.173 Sent public key signature
+. 2026-11-06 10:27:34.448 Detected network event
+. 2026-11-06 10:27:34.448 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:34.449 Access granted
+. 2026-11-06 10:27:34.449 Opening main session channel
+. 2026-11-06 10:27:34.452 Detected network event
+. 2026-11-06 10:27:34.452 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:34.452 Opened main channel
+. 2026-11-06 10:27:34.456 Detected network event
+. 2026-11-06 10:27:34.456 Waiting for the server to continue with the initialization
+. 2026-11-06 10:27:34.456 Started a shell/command
+< 2026-11-06 10:27:34.456 Script: Authenticated.
+. 2026-11-06 10:27:34.457 --------------------------------------------------------------------------
+. 2026-11-06 10:27:34.458 Using SFTP protocol.
+. 2026-11-06 10:27:34.458 Doing startup conversation with host.
+< 2026-11-06 10:27:34.458 Script: Starting the session...
+. 2026-11-06 10:27:34.459 Not well known server, limiting to safe SFTP version 3.
+> 2026-11-06 10:27:34.460 Type: SSH_FXP_INIT, Size: 5, Number: -1
+. 2026-11-06 10:27:34.460 Sent 9 bytes
+. 2026-11-06 10:27:34.460 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.460 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.481 Detected network event
+. 2026-11-06 10:27:34.481 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.481 Received 322 bytes
+. 2026-11-06 10:27:34.481 Read 4 bytes (318 pending)
+. 2026-11-06 10:27:34.483 Read 318 bytes (0 pending)
+< 2026-11-06 10:27:34.483 Type: SSH_FXP_VERSION, Size: 318, Number: -1
+. 2026-11-06 10:27:34.483 SFTP version 3 negotiated.
+. 2026-11-06 10:27:34.483 Supports extension posix-rename@openssh.com="1"
+. 2026-11-06 10:27:34.483 Supports statvfs@openssh.com extension version 2
+. 2026-11-06 10:27:34.483 Unknown server extension fstatvfs@openssh.com="2"
+. 2026-11-06 10:27:34.483 Supports hardlink@openssh.com extension version 1
+. 2026-11-06 10:27:34.483 Unknown server extension fsync@openssh.com="1"
+. 2026-11-06 10:27:34.483 Unknown server extension lsetstat@openssh.com="1"
+. 2026-11-06 10:27:34.483 Supports limits@openssh.com extension version 1
+. 2026-11-06 10:27:34.483 Unknown server extension expand-path@openssh.com="1"
+. 2026-11-06 10:27:34.483 Supports extension copy-data="1"
+. 2026-11-06 10:27:34.483 Unknown server extension home-directory="1"
+. 2026-11-06 10:27:34.483 Unknown server extension users-groups-by-id@openssh.com="1"
+. 2026-11-06 10:27:34.483 We believe the server has signed timestamps bug
+. 2026-11-06 10:27:34.483 We will use UTF-8 strings until server sends an invalid UTF-8 string as with SFTP version 3 and older UTF-8 strings are not mandatory
+> 2026-11-06 10:27:34.483 Type: SSH_FXP_EXTENDED, Size: 27, Number: 200
+. 2026-11-06 10:27:34.483 Sent 31 bytes
+. 2026-11-06 10:27:34.483 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.483 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.486 Detected network event
+. 2026-11-06 10:27:34.487 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.487 Received 41 bytes
+. 2026-11-06 10:27:34.487 Read 4 bytes (37 pending)
+. 2026-11-06 10:27:34.487 Read 37 bytes (0 pending)
+< 2026-11-06 10:27:34.487 Type: SSH_FXP_EXTENDED_REPLY, Size: 37, Number: 200
+. 2026-11-06 10:27:34.487 Limiting packet size to server's limit of 262144 + 4 bytes
+. 2026-11-06 10:27:34.487 Changing directory to "/mnt/base-us/koreader/settings".
+. 2026-11-06 10:27:34.488 Getting real path for '/mnt/base-us/koreader/settings'
+> 2026-11-06 10:27:34.488 Type: SSH_FXP_REALPATH, Size: 39, Number: 272
+. 2026-11-06 10:27:34.488 Sent 43 bytes
+. 2026-11-06 10:27:34.488 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.488 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.491 Detected network event
+. 2026-11-06 10:27:34.491 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.491 Received 85 bytes
+. 2026-11-06 10:27:34.491 Read 4 bytes (81 pending)
+. 2026-11-06 10:27:34.491 Read 81 bytes (0 pending)
+< 2026-11-06 10:27:34.491 Type: SSH_FXP_NAME, Size: 81, Number: 272
+. 2026-11-06 10:27:34.492 Real path is '/mnt/base-us/koreader/settings'
+. 2026-11-06 10:27:34.492 Trying to open directory "/mnt/base-us/koreader/settings".
+> 2026-11-06 10:27:34.492 Type: SSH_FXP_LSTAT, Size: 39, Number: 519
+. 2026-11-06 10:27:34.492 Sent 43 bytes
+. 2026-11-06 10:27:34.492 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.493 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.498 Detected network event
+. 2026-11-06 10:27:34.498 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.498 Received 41 bytes
+. 2026-11-06 10:27:34.498 Read 4 bytes (37 pending)
+. 2026-11-06 10:27:34.498 Read 37 bytes (0 pending)
+< 2026-11-06 10:27:34.498 Type: SSH_FXP_ATTRS, Size: 37, Number: 519
+. 2026-11-06 10:27:34.499 Getting current directory name.
+. 2026-11-06 10:27:34.499 Startup conversation with host finished.
+< 2026-11-06 10:27:34.499 Script: Session started.
+< 2026-11-06 10:27:34.500 Script: Active session: [1] Kindle
+. 2026-11-06 10:27:34.500 Session upkeep
+> 2026-11-06 10:27:34.501 Script: get "/mnt/us/koreader/settings/statistics.sqlite3*" R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+> 2026-11-06 10:27:34.501 Script: Parameter: /mnt/us/koreader/settings/statistics.sqlite3*
+> 2026-11-06 10:27:34.501 Script: Parameter: R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+. 2026-11-06 10:27:34.501 Listing directory "/mnt/us/koreader/settings".
+> 2026-11-06 10:27:34.502 Type: SSH_FXP_OPENDIR, Size: 34, Number: 779
+. 2026-11-06 10:27:34.502 Sent 38 bytes
+. 2026-11-06 10:27:34.502 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.502 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.509 Detected network event
+. 2026-11-06 10:27:34.509 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.509 Received 17 bytes
+. 2026-11-06 10:27:34.509 Read 4 bytes (13 pending)
+. 2026-11-06 10:27:34.509 Read 13 bytes (0 pending)
+< 2026-11-06 10:27:34.509 Type: SSH_FXP_HANDLE, Size: 13, Number: 779
+> 2026-11-06 10:27:34.510 Type: SSH_FXP_READDIR, Size: 13, Number: 1036
+. 2026-11-06 10:27:34.510 Sent 17 bytes
+. 2026-11-06 10:27:34.510 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.510 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.526 Detected network event
+. 2026-11-06 10:27:34.526 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.526 Received 2773 bytes
+. 2026-11-06 10:27:34.526 Read 4 bytes (2769 pending)
+. 2026-11-06 10:27:34.526 Read 2769 bytes (0 pending)
+< 2026-11-06 10:27:34.528 Type: SSH_FXP_NAME, Size: 2769, Number: 1036
+> 2026-11-06 10:27:34.528 Type: SSH_FXP_READDIR, Size: 13, Number: 1292
+. 2026-11-06 10:27:34.528 Sent 17 bytes
+. 2026-11-06 10:27:34.528 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.529 Read file '.' from listing
+. 2026-11-06 10:27:34.529 Read file '..' from listing
+. 2026-11-06 10:27:34.529 Read file 'vocabulary_builder.sqlite3' from listing
+. 2026-11-06 10:27:34.529 Read file 'bookinfo_cache.sqlite3' from listing
+. 2026-11-06 10:27:34.529 Read file 'statistics.sqlite3' from listing
+. 2026-11-06 10:27:34.529 Read file 'lookup_history.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'battery_stats.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'bookshortcuts.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'cloudstorage.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'gestures.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'profiles.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'wallabag.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'battery_stats.lua.old' from listing
+. 2026-11-06 10:27:34.529 Read file 'collection.lua.old' from listing
+. 2026-11-06 10:27:34.529 Read file 'collection.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'profiles.lua.old' from listing
+. 2026-11-06 10:27:34.529 Read file 'gestures.lua.old' from listing
+. 2026-11-06 10:27:34.529 Read file 'wikipedia_history.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'opds.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'SSH' from listing
+. 2026-11-06 10:27:34.529 Read file 'text_editor.lua' from listing
+. 2026-11-06 10:27:34.529 Read file 'text_editor.lua.old' from listing
+. 2026-11-06 10:27:34.529 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.534 Detected network event
+. 2026-11-06 10:27:34.534 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.534 Received 32 bytes
+. 2026-11-06 10:27:34.534 Read 4 bytes (28 pending)
+. 2026-11-06 10:27:34.534 Read 28 bytes (0 pending)
+< 2026-11-06 10:27:34.534 Type: SSH_FXP_STATUS, Size: 28, Number: 1292
+< 2026-11-06 10:27:34.534 Status code: 1
+> 2026-11-06 10:27:34.535 Type: SSH_FXP_CLOSE, Size: 13, Number: 1540
+. 2026-11-06 10:27:34.535 Sent 17 bytes
+. 2026-11-06 10:27:34.535 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.535 .;d;0;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 ..;d;0;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 vocabulary_builder.sqlite3;-;32768;2026-11-06T03:57:37.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 bookinfo_cache.sqlite3;-;745472;2026-10-29T19:31:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 statistics.sqlite3;-;77824;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 lookup_history.lua;-;22500;2026-11-06T04:31:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 battery_stats.lua;-;589;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 bookshortcuts.lua;-;108;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 cloudstorage.lua;-;67;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 gestures.lua;-;6024;2026-10-27T03:47:08.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 profiles.lua;-;37;2026-11-05T01:38:20.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 wallabag.lua;-;903;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 battery_stats.lua.old;-;589;2026-11-06T04:16:27.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 collection.lua.old;-;531;2026-10-24T15:21:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 collection.lua;-;563;2026-10-24T15:52:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 profiles.lua.old;-;37;2026-11-04T18:54:28.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 gestures.lua.old;-;6253;2026-10-27T03:25:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 wikipedia_history.lua;-;1207;2026-11-05T12:55:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 opds.lua;-;931;2026-10-24T16:36:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 SSH;d;0;2026-11-05T01:43:36.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 text_editor.lua;-;342;2026-10-28T12:39:10.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.535 text_editor.lua.old;-;342;2026-10-28T12:30:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:27:34.555 Size of 1 remote files/folders calculated as 77824
+. 2026-11-06 10:27:34.555 Copying 1 files/directories to local directory "R:\Projects\koreader-reading-room-windows\data\.sync-staging\" - total size: 77,824
+. 2026-11-06 10:27:34.555   PrTime: Yes; PrRO: No; Rght: rw-r--r--; PrR: No (No); FnCs: N; RIC: 0001; Resume: S (102400); CalcS: No; Mask: 
+. 2026-11-06 10:27:34.555   TM: B; ClAr: No; RemEOF: No; RemBOM: No; CPS: 0; NewerOnly: No; EncryptNewFiles: Yes; ExcludeHiddenFiles: No; ExcludeEmptyDirectories: No; InclM: ; ResumeL: 0
+. 2026-11-06 10:27:34.555   AscM: *.*html; *.htm; *.txt; *.php; *.php3; *.cgi; *.c; *.cpp; *.h; *.pas; *.bas; *.tex; *.pl; *.js; .htaccess; *.xtml; *.css; *.cfg; *.ini; *.sh; *.xml
+. 2026-11-06 10:27:34.556 File: '/mnt/us/koreader/settings/statistics.sqlite3' [2026-11-06T04:46:16.000Z] [77824]
+. 2026-11-06 10:27:34.556 Copying "/mnt/us/koreader/settings/statistics.sqlite3" to local directory started.
+. 2026-11-06 10:27:34.556 Binary transfer mode selected.
+. 2026-11-06 10:27:34.556 Opening remote file.
+> 2026-11-06 10:27:34.556 Type: SSH_FXP_OPEN, Size: 61, Number: 1795
+. 2026-11-06 10:27:34.556 Sent 65 bytes
+. 2026-11-06 10:27:34.556 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.556 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.561 Detected network event
+. 2026-11-06 10:27:34.562 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.562 Received 45 bytes
+. 2026-11-06 10:27:34.562 Read 4 bytes (41 pending)
+. 2026-11-06 10:27:34.562 Read 24 bytes (17 pending)
+< 2026-11-06 10:27:34.562 Type: SSH_FXP_STATUS, Size: 24, Number: 1540
+. 2026-11-06 10:27:34.562 Discarding reserved response
+. 2026-11-06 10:27:34.562 Read 4 bytes (13 pending)
+. 2026-11-06 10:27:34.562 Read 13 bytes (0 pending)
+< 2026-11-06 10:27:34.562 Type: SSH_FXP_HANDLE, Size: 13, Number: 1795
+> 2026-11-06 10:27:34.562 Type: SSH_FXP_FSTAT, Size: 13, Number: 2056
+. 2026-11-06 10:27:34.562 Sent 17 bytes
+. 2026-11-06 10:27:34.562 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.562 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.566 Detected network event
+. 2026-11-06 10:27:34.566 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.566 Received 41 bytes
+. 2026-11-06 10:27:34.567 Read 4 bytes (37 pending)
+. 2026-11-06 10:27:34.567 Read 37 bytes (0 pending)
+< 2026-11-06 10:27:34.567 Type: SSH_FXP_ATTRS, Size: 37, Number: 2056
+. 2026-11-06 10:27:34.568 Queue len: 1
+> 2026-11-06 10:27:34.568 Type: SSH_FXP_READ, Size: 25, Number: 2309
+. 2026-11-06 10:27:34.568 Sent 29 bytes
+. 2026-11-06 10:27:34.568 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.568 Queue len: 2
+> 2026-11-06 10:27:34.569 Type: SSH_FXP_READ, Size: 25, Number: 2565
+. 2026-11-06 10:27:34.569 Sent 29 bytes
+. 2026-11-06 10:27:34.569 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.569 Queue len: 3
+> 2026-11-06 10:27:34.569 Type: SSH_FXP_READ, Size: 25, Number: 2821
+. 2026-11-06 10:27:34.569 Sent 29 bytes
+. 2026-11-06 10:27:34.569 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.569 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.584 Detected network event
+. 2026-11-06 10:27:34.585 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.589 Detected network event
+. 2026-11-06 10:27:34.589 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.589 Detected network event
+. 2026-11-06 10:27:34.589 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.590 Detected network event
+. 2026-11-06 10:27:34.590 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.594 Detected network event
+. 2026-11-06 10:27:34.594 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.596 Detected network event
+. 2026-11-06 10:27:34.596 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.597 Detected network event
+. 2026-11-06 10:27:34.597 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.597 Received 16375 bytes
+. 2026-11-06 10:27:34.597 Read 4 bytes (16371 pending)
+. 2026-11-06 10:27:34.597 Waiting for another 16374 bytes
+. 2026-11-06 10:27:34.606 Detected network event
+. 2026-11-06 10:27:34.606 Waiting for another 16374 bytes
+. 2026-11-06 10:27:34.606 Detected network event
+. 2026-11-06 10:27:34.606 Waiting for another 16374 bytes
+. 2026-11-06 10:27:34.608 Detected network event
+. 2026-11-06 10:27:34.608 Waiting for another 16374 bytes
+. 2026-11-06 10:27:34.612 Detected network event
+. 2026-11-06 10:27:34.612 Waiting for another 16374 bytes
+. 2026-11-06 10:27:34.613 Detected network event
+. 2026-11-06 10:27:34.613 Waiting for another 16374 bytes
+. 2026-11-06 10:27:34.613 Received 16375 bytes
+. 2026-11-06 10:27:34.613 Read 32745 bytes (1 pending)
+< 2026-11-06 10:27:34.613 Type: SSH_FXP_DATA, Size: 32745, Number: 2309
+. 2026-11-06 10:27:34.613 Queue len: 3
+> 2026-11-06 10:27:34.613 Type: SSH_FXP_READ, Size: 25, Number: 3077
+. 2026-11-06 10:27:34.613 Sent 29 bytes
+. 2026-11-06 10:27:34.613 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.613 Waiting for another 3 bytes
+. 2026-11-06 10:27:34.616 Detected network event
+. 2026-11-06 10:27:34.616 Waiting for another 3 bytes
+. 2026-11-06 10:27:34.618 Detected network event
+. 2026-11-06 10:27:34.618 Waiting for another 3 bytes
+. 2026-11-06 10:27:34.623 Detected network event
+. 2026-11-06 10:27:34.623 Waiting for another 3 bytes
+. 2026-11-06 10:27:34.624 Detected network event
+. 2026-11-06 10:27:34.624 Waiting for another 3 bytes
+. 2026-11-06 10:27:34.625 Detected network event
+. 2026-11-06 10:27:34.625 Waiting for another 3 bytes
+. 2026-11-06 10:27:34.625 Received 16375 bytes
+. 2026-11-06 10:27:34.625 Read 4 bytes (16372 pending)
+. 2026-11-06 10:27:34.626 Waiting for another 16373 bytes
+. 2026-11-06 10:27:34.629 Detected network event
+. 2026-11-06 10:27:34.629 Waiting for another 16373 bytes
+. 2026-11-06 10:27:34.629 Detected network event
+. 2026-11-06 10:27:34.629 Waiting for another 16373 bytes
+. 2026-11-06 10:27:34.629 Received 16375 bytes
+. 2026-11-06 10:27:34.629 Read 32745 bytes (2 pending)
+< 2026-11-06 10:27:34.629 Type: SSH_FXP_DATA, Size: 32745, Number: 2565
+. 2026-11-06 10:27:34.629 Queue len: 3
+> 2026-11-06 10:27:34.629 Type: SSH_FXP_READ, Size: 25, Number: 3333
+. 2026-11-06 10:27:34.629 Sent 29 bytes
+. 2026-11-06 10:27:34.631 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.631 Waiting for another 2 bytes
+. 2026-11-06 10:27:34.637 Detected network event
+. 2026-11-06 10:27:34.637 Waiting for another 2 bytes
+. 2026-11-06 10:27:34.642 Detected network event
+. 2026-11-06 10:27:34.642 Waiting for another 2 bytes
+. 2026-11-06 10:27:34.642 Detected network event
+. 2026-11-06 10:27:34.642 Waiting for another 2 bytes
+. 2026-11-06 10:27:34.642 Received 12395 bytes
+. 2026-11-06 10:27:34.642 Read 4 bytes (12393 pending)
+. 2026-11-06 10:27:34.642 Read 12361 bytes (32 pending)
+< 2026-11-06 10:27:34.642 Type: SSH_FXP_DATA, Size: 12361, Number: 2821
+. 2026-11-06 10:27:34.642 Queue len: 3
+> 2026-11-06 10:27:34.642 Type: SSH_FXP_READ, Size: 25, Number: 3589
+. 2026-11-06 10:27:34.642 Sent 29 bytes
+. 2026-11-06 10:27:34.642 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.643 Read 4 bytes (28 pending)
+. 2026-11-06 10:27:34.643 Read 28 bytes (0 pending)
+< 2026-11-06 10:27:34.643 Type: SSH_FXP_STATUS, Size: 28, Number: 3077
+< 2026-11-06 10:27:34.643 Status code: 1
+> 2026-11-06 10:27:34.643 Type: SSH_FXP_CLOSE, Size: 13, Number: 3844
+. 2026-11-06 10:27:34.643 Sent 17 bytes
+. 2026-11-06 10:27:34.643 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:27:34.643 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.643 Detected network event
+. 2026-11-06 10:27:34.643 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.643 Received 32 bytes
+. 2026-11-06 10:27:34.643 Read 4 bytes (28 pending)
+. 2026-11-06 10:27:34.643 Read 28 bytes (0 pending)
+< 2026-11-06 10:27:34.643 Type: SSH_FXP_STATUS, Size: 28, Number: 3333
+. 2026-11-06 10:27:34.643 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.651 Detected network event
+. 2026-11-06 10:27:34.651 Waiting for another 4 bytes
+. 2026-11-06 10:27:34.651 Received 60 bytes
+. 2026-11-06 10:27:34.651 Read 4 bytes (56 pending)
+. 2026-11-06 10:27:34.651 Read 28 bytes (28 pending)
+< 2026-11-06 10:27:34.651 Type: SSH_FXP_STATUS, Size: 28, Number: 3589
+. 2026-11-06 10:27:34.651 Preserving timestamp [2026-11-06T04:46:16.000Z]
+. 2026-11-06 10:27:34.652 Transfer done: '/mnt/us/koreader/settings/statistics.sqlite3' => 'R:\Projects\koreader-reading-room-windows\data\.sync-staging\statistics.sqlite3' [77824]
+. 2026-11-06 10:27:34.653 Copying finished: Transferred: 77,824, Elapsed: 0:00:00, CPS: 794,122/s
+. 2026-11-06 10:27:34.653 Session upkeep
+> 2026-11-06 10:27:34.654 Script: exit
+. 2026-11-06 10:27:34.654 Session upkeep
+. 2026-11-06 10:27:34.654 Script: Exit code: 0
+. 2026-11-06 10:27:34.654 Script: Max roundtrip: 0
+. 2026-11-06 10:27:34.655 Closing connection.
+. 2026-11-06 10:27:34.655 Sending special code: 1
+. 2026-11-06 10:27:34.662 Detected network event
+. 2026-11-06 10:27:34.662 Session sent command exit status 0
+. 2026-11-06 10:27:34.662 Main session channel closed
+. 2026-11-06 10:27:34.663 All channels closed
+. 2026-11-06 10:30:03.366 --------------------------------------------------------------------------
+. 2026-11-06 10:30:03.371 WinSCP Version 6.7 (Build 17845 2026-10-14) (OS 10.0.26300 – Windows 11 Home Single Language)
+. 2026-11-06 10:30:03.371 Configuration: HKCU\Software\Martin Prikryl\WinSCP 2\
+. 2026-11-06 10:30:03.371 Log level: Debug 1
+. 2026-11-06 10:30:03.371 Local account: DREW-GALAXYBOOK\andre
+. 2026-11-06 10:30:03.371 Working directory: C:\WINDOWS\system32
+. 2026-11-06 10:30:03.371 Process ID: 60540
+. 2026-11-06 10:30:03.408 Ancestor processes: WinSCP, powershell, ...
+. 2026-11-06 10:30:03.408 Command-line: "C:\Program Files (x86)\WinSCP\WinSCP.exe" /console=6.7.0 /consoleinstance=_62284_183 "/script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt" "/log=R:\Projects\koreader-reading-room-windows\logs\winscp.log" "/loglevel=1" 
+. 2026-11-06 10:30:03.408 Switch:    /console=6.7.0
+. 2026-11-06 10:30:03.408 Switch:    /consoleinstance=_62284_183
+. 2026-11-06 10:30:03.408 Switch:    /script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt
+. 2026-11-06 10:30:03.408 Switch:    /log=R:\Projects\koreader-reading-room-windows\logs\winscp.log
+. 2026-11-06 10:30:03.408 Switch:    /loglevel=1
+. 2026-11-06 10:30:03.409 Time zone: Current: GMT+5:30 (India Standard Time), No DST
+. 2026-11-06 10:30:03.409 Login time: 06 November 2026 10:30:03
+. 2026-11-06 10:30:03.409 --------------------------------------------------------------------------
+. 2026-11-06 10:30:03.409 Script: Retrospectively logging previous script records:
+> 2026-11-06 10:30:03.409 Script: option batch abort
+> 2026-11-06 10:30:03.409 Script: Parameter: batch
+> 2026-11-06 10:30:03.409 Script: Parameter: abort
+< 2026-11-06 10:30:03.409 Script: batch           abort     
+> 2026-11-06 10:30:03.409 Script: option confirm off
+> 2026-11-06 10:30:03.409 Script: Parameter: confirm
+> 2026-11-06 10:30:03.409 Script: Parameter: off
+< 2026-11-06 10:30:03.409 Script: confirm         off       
+> 2026-11-06 10:30:03.409 Script: open "Kindle"
+> 2026-11-06 10:30:03.409 Script: Parameter: Kindle
+< 2026-11-06 10:30:03.409 Script: In scripting you should not rely on saved sites, use this command instead:
+< 2026-11-06 10:30:03.409 Script: open sftp://root@192.168.0.148:2222/ -hostkey="ssh-ed25519 255 kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc" -privatekey="C:\Users\andre\.ssh\koreader.ppk"
+. 2026-11-06 10:30:03.409 --------------------------------------------------------------------------
+. 2026-11-06 10:30:03.409 Session name: Kindle (Site)
+. 2026-11-06 10:30:03.409 Hostname: 192.168.0.148 (Port: 2222)
+. 2026-11-06 10:30:03.409 Username: root (Password: No, Key file: Yes, Passphrase: No)
+. 2026-11-06 10:30:03.409 Tunnel: No
+. 2026-11-06 10:30:03.409 Transfer Protocol: SFTP (SCP)
+. 2026-11-06 10:30:03.409 Ping type: Off, Ping interval: 30 sec; Timeout: 15 sec
+. 2026-11-06 10:30:03.409 Disable Nagle: No
+. 2026-11-06 10:30:03.409 Proxy: None
+. 2026-11-06 10:30:03.409 Send buffer: 262144
+. 2026-11-06 10:30:03.410 Compression: No
+. 2026-11-06 10:30:03.410 Bypass authentication: No
+. 2026-11-06 10:30:03.410 Try agent: Yes; Agent forwarding: No; KI: Yes; GSSAPI: Yes
+. 2026-11-06 10:30:03.410 GSSAPI: KEX: No; Forwarding: No; Libs: gssapi32,sspi,custom; Custom: 
+. 2026-11-06 10:30:03.410 Ciphers: aes,chacha20,aesgcm,3des,WARN,des,blowfish,arcfour; Ssh2DES: No
+. 2026-11-06 10:30:03.410 KEX: ntru-curve25519,mlkem-curve25519,mlkem-nist,ecdh,dh-gex-sha1,dh-group18-sha512,dh-group17-sha512,dh-group16-sha512,dh-group15-sha512,dh-group14-sha1,rsa,WARN,dh-group1-sha1
+. 2026-11-06 10:30:03.410 SSH Bugs: Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto
+. 2026-11-06 10:30:03.410 Simple channel: Yes
+. 2026-11-06 10:30:03.410 Return code variable: Autodetect; Lookup user groups: Auto
+. 2026-11-06 10:30:03.410 Shell: default
+. 2026-11-06 10:30:03.410 EOL: LF, UTF: Auto
+. 2026-11-06 10:30:03.410 Clear aliases: Yes, Unset nat.vars: Yes, Resolve symlinks: Yes; Follow directory symlinks: No
+. 2026-11-06 10:30:03.410 LS: ls -la, Ign LS warn: Yes, Scp1 Comp: No; Exit code 1 is error: No
+. 2026-11-06 10:30:03.410 SFTP Bugs: Auto,Auto
+. 2026-11-06 10:30:03.410 SFTP Server: default
+. 2026-11-06 10:30:03.410 Local directory: R:\Projects\koreader-reading-room-windows\data, Remote directory: /mnt/base-us/koreader/settings, Update: Yes, Cache: Yes
+. 2026-11-06 10:30:03.410 Cache directory changes: Yes, Permanent: Yes
+. 2026-11-06 10:30:03.410 Recycle bin: Delete to: No, Overwritten to: No, Bin path: 
+. 2026-11-06 10:30:03.410 DST mode: Unix
+. 2026-11-06 10:30:03.410 --------------------------------------------------------------------------
+< 2026-11-06 10:30:03.410 Script: Searching for host...
+. 2026-11-06 10:30:03.412 Looking up host "192.168.0.148" for SSH connection
+. 2026-11-06 10:30:03.420 Connecting to 192.168.0.148 port 2222
+. 2026-11-06 10:30:03.501 Connected to 192.168.0.148 (from 192.168.0.178:54793)
+< 2026-11-06 10:30:03.502 Script: Connecting to host...
+. 2026-11-06 10:30:03.502 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:03.503 We claim version: SSH-2.0-WinSCP_release_6.7
+. 2026-11-06 10:30:03.503 Detected network event
+. 2026-11-06 10:30:03.503 Connected to 192.168.0.148 (from 192.168.0.178:54793)
+. 2026-11-06 10:30:03.558 Detected network event
+. 2026-11-06 10:30:03.558 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:03.558 Remote version: SSH-2.0-dropbear_2026.92 (KOReader)
+. 2026-11-06 10:30:03.558 Using SSH protocol version 2
+. 2026-11-06 10:30:03.560 Have a known host key of type ssh-ed25519
+. 2026-11-06 10:30:03.562 Enabling strict key exchange semantics
+. 2026-11-06 10:30:03.563 Doing NTRU Prime / Curve25519 hybrid key exchange, using hash SHA-512 (unaccelerated)
+. 2026-11-06 10:30:04.216 Detected network event
+. 2026-11-06 10:30:04.216 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:04.255 Server also has ecdsa-sha2-nistp256/rsa-sha2-256 host keys, but we don't know any of them
+. 2026-11-06 10:30:04.255 Host key fingerprint is:
+. 2026-11-06 10:30:04.255 ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc
+. 2026-11-06 10:30:04.255 Verifying host key ssh-ed25519 0x1fc77baf8e7f4dbe 0c08f91d48c30424 197227e3bf05d7a5 49f64b39070a35e1 ,0x633f0016242b2c91 2e56c2ac154f6959 e8443a417ea82b33 b6f147dab6279f45  with fingerprints ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc, ssh-ed25519 255 b8:10:c0:48:22:dc:e1:93:37:b4:77:b2:70:3e:09:d1
+< 2026-11-06 10:30:04.255 Script: Authenticating...
+. 2026-11-06 10:30:04.256 Host key matches cached key
+. 2026-11-06 10:30:04.256 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] outbound encryption
+. 2026-11-06 10:30:04.256 Initialised HMAC-SHA-256 outbound MAC algorithm
+. 2026-11-06 10:30:04.256 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] inbound encryption
+. 2026-11-06 10:30:04.256 Initialised HMAC-SHA-256 inbound MAC algorithm
+. 2026-11-06 10:30:04.260 Detected network event
+. 2026-11-06 10:30:04.260 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:04.260 Reading key file "C:\Users\andre\.ssh\koreader.ppk"
+! 2026-11-06 10:30:04.273 Using username "root".
+< 2026-11-06 10:30:04.273 Script: Using username "root".
+. 2026-11-06 10:30:04.285 Detected network event
+. 2026-11-06 10:30:04.286 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:04.286 Server offered these authentication methods: publickey,password
+. 2026-11-06 10:30:04.286 Offered public key
+. 2026-11-06 10:30:04.292 Detected network event
+. 2026-11-06 10:30:04.292 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:04.292 Offer of public key accepted
+! 2026-11-06 10:30:04.292 Authenticating with public key "andre@Drew-GalaxyBook4"
+< 2026-11-06 10:30:04.292 Script: Authenticating with public key "andre@Drew-GalaxyBook4".
+. 2026-11-06 10:30:04.301 Sent public key signature
+. 2026-11-06 10:30:04.705 Detected network event
+. 2026-11-06 10:30:04.705 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:04.705 Access granted
+. 2026-11-06 10:30:04.706 Opening main session channel
+. 2026-11-06 10:30:04.711 Detected network event
+. 2026-11-06 10:30:04.711 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:04.711 Opened main channel
+. 2026-11-06 10:30:04.718 Detected network event
+. 2026-11-06 10:30:04.718 Waiting for the server to continue with the initialization
+. 2026-11-06 10:30:04.718 Started a shell/command
+< 2026-11-06 10:30:04.718 Script: Authenticated.
+. 2026-11-06 10:30:04.718 --------------------------------------------------------------------------
+. 2026-11-06 10:30:04.718 Using SFTP protocol.
+. 2026-11-06 10:30:04.720 Doing startup conversation with host.
+< 2026-11-06 10:30:04.720 Script: Starting the session...
+. 2026-11-06 10:30:04.720 Not well known server, limiting to safe SFTP version 3.
+> 2026-11-06 10:30:04.721 Type: SSH_FXP_INIT, Size: 5, Number: -1
+. 2026-11-06 10:30:04.721 Sent 9 bytes
+. 2026-11-06 10:30:04.721 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.721 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.757 Detected network event
+. 2026-11-06 10:30:04.757 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.757 Received 322 bytes
+. 2026-11-06 10:30:04.757 Read 4 bytes (318 pending)
+. 2026-11-06 10:30:04.757 Read 318 bytes (0 pending)
+< 2026-11-06 10:30:04.757 Type: SSH_FXP_VERSION, Size: 318, Number: -1
+. 2026-11-06 10:30:04.758 SFTP version 3 negotiated.
+. 2026-11-06 10:30:04.758 Supports extension posix-rename@openssh.com="1"
+. 2026-11-06 10:30:04.758 Supports statvfs@openssh.com extension version 2
+. 2026-11-06 10:30:04.758 Unknown server extension fstatvfs@openssh.com="2"
+. 2026-11-06 10:30:04.758 Supports hardlink@openssh.com extension version 1
+. 2026-11-06 10:30:04.758 Unknown server extension fsync@openssh.com="1"
+. 2026-11-06 10:30:04.758 Unknown server extension lsetstat@openssh.com="1"
+. 2026-11-06 10:30:04.758 Supports limits@openssh.com extension version 1
+. 2026-11-06 10:30:04.758 Unknown server extension expand-path@openssh.com="1"
+. 2026-11-06 10:30:04.758 Supports extension copy-data="1"
+. 2026-11-06 10:30:04.758 Unknown server extension home-directory="1"
+. 2026-11-06 10:30:04.758 Unknown server extension users-groups-by-id@openssh.com="1"
+. 2026-11-06 10:30:04.758 We believe the server has signed timestamps bug
+. 2026-11-06 10:30:04.758 We will use UTF-8 strings until server sends an invalid UTF-8 string as with SFTP version 3 and older UTF-8 strings are not mandatory
+> 2026-11-06 10:30:04.758 Type: SSH_FXP_EXTENDED, Size: 27, Number: 200
+. 2026-11-06 10:30:04.758 Sent 31 bytes
+. 2026-11-06 10:30:04.758 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.758 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.765 Detected network event
+. 2026-11-06 10:30:04.765 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.765 Received 41 bytes
+. 2026-11-06 10:30:04.765 Read 4 bytes (37 pending)
+. 2026-11-06 10:30:04.765 Read 37 bytes (0 pending)
+< 2026-11-06 10:30:04.765 Type: SSH_FXP_EXTENDED_REPLY, Size: 37, Number: 200
+. 2026-11-06 10:30:04.765 Limiting packet size to server's limit of 262144 + 4 bytes
+. 2026-11-06 10:30:04.766 Changing directory to "/mnt/base-us/koreader/settings".
+. 2026-11-06 10:30:04.767 Getting real path for '/mnt/base-us/koreader/settings'
+> 2026-11-06 10:30:04.767 Type: SSH_FXP_REALPATH, Size: 39, Number: 272
+. 2026-11-06 10:30:04.767 Sent 43 bytes
+. 2026-11-06 10:30:04.767 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.767 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.772 Detected network event
+. 2026-11-06 10:30:04.772 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.773 Received 85 bytes
+. 2026-11-06 10:30:04.773 Read 4 bytes (81 pending)
+. 2026-11-06 10:30:04.773 Read 81 bytes (0 pending)
+< 2026-11-06 10:30:04.773 Type: SSH_FXP_NAME, Size: 81, Number: 272
+. 2026-11-06 10:30:04.773 Real path is '/mnt/base-us/koreader/settings'
+. 2026-11-06 10:30:04.773 Trying to open directory "/mnt/base-us/koreader/settings".
+> 2026-11-06 10:30:04.773 Type: SSH_FXP_LSTAT, Size: 39, Number: 519
+. 2026-11-06 10:30:04.773 Sent 43 bytes
+. 2026-11-06 10:30:04.773 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.774 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.780 Detected network event
+. 2026-11-06 10:30:04.780 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.780 Received 41 bytes
+. 2026-11-06 10:30:04.780 Read 4 bytes (37 pending)
+. 2026-11-06 10:30:04.780 Read 37 bytes (0 pending)
+< 2026-11-06 10:30:04.780 Type: SSH_FXP_ATTRS, Size: 37, Number: 519
+. 2026-11-06 10:30:04.780 Getting current directory name.
+. 2026-11-06 10:30:04.780 Startup conversation with host finished.
+< 2026-11-06 10:30:04.780 Script: Session started.
+< 2026-11-06 10:30:04.781 Script: Active session: [1] Kindle
+. 2026-11-06 10:30:04.781 Session upkeep
+> 2026-11-06 10:30:04.783 Script: get "/mnt/us/koreader/settings/statistics.sqlite3*" R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+> 2026-11-06 10:30:04.783 Script: Parameter: /mnt/us/koreader/settings/statistics.sqlite3*
+> 2026-11-06 10:30:04.783 Script: Parameter: R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+. 2026-11-06 10:30:04.783 Listing directory "/mnt/us/koreader/settings".
+> 2026-11-06 10:30:04.783 Type: SSH_FXP_OPENDIR, Size: 34, Number: 779
+. 2026-11-06 10:30:04.783 Sent 38 bytes
+. 2026-11-06 10:30:04.783 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.783 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.789 Detected network event
+. 2026-11-06 10:30:04.789 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.789 Received 17 bytes
+. 2026-11-06 10:30:04.789 Read 4 bytes (13 pending)
+. 2026-11-06 10:30:04.789 Read 13 bytes (0 pending)
+< 2026-11-06 10:30:04.789 Type: SSH_FXP_HANDLE, Size: 13, Number: 779
+> 2026-11-06 10:30:04.789 Type: SSH_FXP_READDIR, Size: 13, Number: 1036
+. 2026-11-06 10:30:04.789 Sent 17 bytes
+. 2026-11-06 10:30:04.789 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.789 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.811 Detected network event
+. 2026-11-06 10:30:04.811 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.814 Detected network event
+. 2026-11-06 10:30:04.814 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.814 Received 2773 bytes
+. 2026-11-06 10:30:04.814 Read 4 bytes (2769 pending)
+. 2026-11-06 10:30:04.814 Read 2769 bytes (0 pending)
+< 2026-11-06 10:30:04.814 Type: SSH_FXP_NAME, Size: 2769, Number: 1036
+> 2026-11-06 10:30:04.814 Type: SSH_FXP_READDIR, Size: 13, Number: 1292
+. 2026-11-06 10:30:04.814 Sent 17 bytes
+. 2026-11-06 10:30:04.814 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.815 Read file '.' from listing
+. 2026-11-06 10:30:04.815 Read file '..' from listing
+. 2026-11-06 10:30:04.815 Read file 'vocabulary_builder.sqlite3' from listing
+. 2026-11-06 10:30:04.815 Read file 'bookinfo_cache.sqlite3' from listing
+. 2026-11-06 10:30:04.815 Read file 'statistics.sqlite3' from listing
+. 2026-11-06 10:30:04.815 Read file 'lookup_history.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'battery_stats.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'bookshortcuts.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'cloudstorage.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'gestures.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'profiles.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'wallabag.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'battery_stats.lua.old' from listing
+. 2026-11-06 10:30:04.815 Read file 'collection.lua.old' from listing
+. 2026-11-06 10:30:04.815 Read file 'collection.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'profiles.lua.old' from listing
+. 2026-11-06 10:30:04.815 Read file 'gestures.lua.old' from listing
+. 2026-11-06 10:30:04.815 Read file 'wikipedia_history.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'opds.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'SSH' from listing
+. 2026-11-06 10:30:04.815 Read file 'text_editor.lua' from listing
+. 2026-11-06 10:30:04.815 Read file 'text_editor.lua.old' from listing
+. 2026-11-06 10:30:04.815 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.820 Detected network event
+. 2026-11-06 10:30:04.820 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.820 Received 32 bytes
+. 2026-11-06 10:30:04.820 Read 4 bytes (28 pending)
+. 2026-11-06 10:30:04.820 Read 28 bytes (0 pending)
+< 2026-11-06 10:30:04.820 Type: SSH_FXP_STATUS, Size: 28, Number: 1292
+< 2026-11-06 10:30:04.820 Status code: 1
+> 2026-11-06 10:30:04.821 Type: SSH_FXP_CLOSE, Size: 13, Number: 1540
+. 2026-11-06 10:30:04.821 Sent 17 bytes
+. 2026-11-06 10:30:04.821 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.821 .;d;0;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 ..;d;0;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 vocabulary_builder.sqlite3;-;32768;2026-11-06T03:57:37.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 bookinfo_cache.sqlite3;-;745472;2026-10-29T19:31:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 statistics.sqlite3;-;77824;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 lookup_history.lua;-;22500;2026-11-06T04:31:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 battery_stats.lua;-;589;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 bookshortcuts.lua;-;108;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 cloudstorage.lua;-;67;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 gestures.lua;-;6024;2026-10-27T03:47:08.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 profiles.lua;-;37;2026-11-05T01:38:20.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 wallabag.lua;-;903;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 battery_stats.lua.old;-;589;2026-11-06T04:16:27.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 collection.lua.old;-;531;2026-10-24T15:21:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 collection.lua;-;563;2026-10-24T15:52:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 profiles.lua.old;-;37;2026-11-04T18:54:28.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 gestures.lua.old;-;6253;2026-10-27T03:25:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 wikipedia_history.lua;-;1207;2026-11-05T12:55:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 opds.lua;-;931;2026-10-24T16:36:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 SSH;d;0;2026-11-05T01:43:36.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 text_editor.lua;-;342;2026-10-28T12:39:10.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.821 text_editor.lua.old;-;342;2026-10-28T12:30:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:30:04.823 Size of 1 remote files/folders calculated as 77824
+. 2026-11-06 10:30:04.823 Copying 1 files/directories to local directory "R:\Projects\koreader-reading-room-windows\data\.sync-staging\" - total size: 77,824
+. 2026-11-06 10:30:04.823   PrTime: Yes; PrRO: No; Rght: rw-r--r--; PrR: No (No); FnCs: N; RIC: 0001; Resume: S (102400); CalcS: No; Mask: 
+. 2026-11-06 10:30:04.823   TM: B; ClAr: No; RemEOF: No; RemBOM: No; CPS: 0; NewerOnly: No; EncryptNewFiles: Yes; ExcludeHiddenFiles: No; ExcludeEmptyDirectories: No; InclM: ; ResumeL: 0
+. 2026-11-06 10:30:04.823   AscM: *.*html; *.htm; *.txt; *.php; *.php3; *.cgi; *.c; *.cpp; *.h; *.pas; *.bas; *.tex; *.pl; *.js; .htaccess; *.xtml; *.css; *.cfg; *.ini; *.sh; *.xml
+. 2026-11-06 10:30:04.823 File: '/mnt/us/koreader/settings/statistics.sqlite3' [2026-11-06T04:46:16.000Z] [77824]
+. 2026-11-06 10:30:04.823 Copying "/mnt/us/koreader/settings/statistics.sqlite3" to local directory started.
+. 2026-11-06 10:30:04.824 Binary transfer mode selected.
+. 2026-11-06 10:30:04.824 Opening remote file.
+> 2026-11-06 10:30:04.824 Type: SSH_FXP_OPEN, Size: 61, Number: 1795
+. 2026-11-06 10:30:04.824 Sent 65 bytes
+. 2026-11-06 10:30:04.824 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.824 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.829 Detected network event
+. 2026-11-06 10:30:04.830 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.830 Received 45 bytes
+. 2026-11-06 10:30:04.830 Read 4 bytes (41 pending)
+. 2026-11-06 10:30:04.830 Read 24 bytes (17 pending)
+< 2026-11-06 10:30:04.830 Type: SSH_FXP_STATUS, Size: 24, Number: 1540
+. 2026-11-06 10:30:04.830 Discarding reserved response
+. 2026-11-06 10:30:04.830 Read 4 bytes (13 pending)
+. 2026-11-06 10:30:04.830 Read 13 bytes (0 pending)
+< 2026-11-06 10:30:04.830 Type: SSH_FXP_HANDLE, Size: 13, Number: 1795
+> 2026-11-06 10:30:04.830 Type: SSH_FXP_FSTAT, Size: 13, Number: 2056
+. 2026-11-06 10:30:04.830 Sent 17 bytes
+. 2026-11-06 10:30:04.830 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.830 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.839 Detected network event
+. 2026-11-06 10:30:04.839 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.839 Received 41 bytes
+. 2026-11-06 10:30:04.839 Read 4 bytes (37 pending)
+. 2026-11-06 10:30:04.839 Read 37 bytes (0 pending)
+< 2026-11-06 10:30:04.839 Type: SSH_FXP_ATTRS, Size: 37, Number: 2056
+. 2026-11-06 10:30:04.842 Queue len: 1
+> 2026-11-06 10:30:04.842 Type: SSH_FXP_READ, Size: 25, Number: 2309
+. 2026-11-06 10:30:04.842 Sent 29 bytes
+. 2026-11-06 10:30:04.842 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.842 Queue len: 2
+> 2026-11-06 10:30:04.842 Type: SSH_FXP_READ, Size: 25, Number: 2565
+. 2026-11-06 10:30:04.842 Sent 29 bytes
+. 2026-11-06 10:30:04.842 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.842 Queue len: 3
+> 2026-11-06 10:30:04.842 Type: SSH_FXP_READ, Size: 25, Number: 2821
+. 2026-11-06 10:30:04.842 Sent 29 bytes
+. 2026-11-06 10:30:04.842 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.842 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.849 Detected network event
+. 2026-11-06 10:30:04.849 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.853 Detected network event
+. 2026-11-06 10:30:04.853 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.854 Detected network event
+. 2026-11-06 10:30:04.854 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.857 Detected network event
+. 2026-11-06 10:30:04.857 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.858 Detected network event
+. 2026-11-06 10:30:04.858 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.858 Received 16375 bytes
+. 2026-11-06 10:30:04.858 Read 4 bytes (16371 pending)
+. 2026-11-06 10:30:04.858 Waiting for another 16374 bytes
+. 2026-11-06 10:30:04.860 Detected network event
+. 2026-11-06 10:30:04.860 Waiting for another 16374 bytes
+. 2026-11-06 10:30:04.862 Detected network event
+. 2026-11-06 10:30:04.862 Waiting for another 16374 bytes
+. 2026-11-06 10:30:04.862 Detected network event
+. 2026-11-06 10:30:04.862 Waiting for another 16374 bytes
+. 2026-11-06 10:30:04.867 Detected network event
+. 2026-11-06 10:30:04.868 Waiting for another 16374 bytes
+. 2026-11-06 10:30:04.868 Received 16375 bytes
+. 2026-11-06 10:30:04.868 Read 32745 bytes (1 pending)
+< 2026-11-06 10:30:04.868 Type: SSH_FXP_DATA, Size: 32745, Number: 2309
+. 2026-11-06 10:30:04.868 Queue len: 3
+> 2026-11-06 10:30:04.868 Type: SSH_FXP_READ, Size: 25, Number: 3077
+. 2026-11-06 10:30:04.868 Sent 29 bytes
+. 2026-11-06 10:30:04.868 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.868 Waiting for another 3 bytes
+. 2026-11-06 10:30:04.869 Detected network event
+. 2026-11-06 10:30:04.869 Waiting for another 3 bytes
+. 2026-11-06 10:30:04.870 Detected network event
+. 2026-11-06 10:30:04.870 Waiting for another 3 bytes
+. 2026-11-06 10:30:04.870 Received 16375 bytes
+. 2026-11-06 10:30:04.870 Read 4 bytes (16372 pending)
+. 2026-11-06 10:30:04.870 Waiting for another 16373 bytes
+. 2026-11-06 10:30:04.875 Detected network event
+. 2026-11-06 10:30:04.875 Waiting for another 16373 bytes
+. 2026-11-06 10:30:04.878 Detected network event
+. 2026-11-06 10:30:04.878 Waiting for another 16373 bytes
+. 2026-11-06 10:30:04.878 Received 16373 bytes
+. 2026-11-06 10:30:04.878 Read 32745 bytes (0 pending)
+< 2026-11-06 10:30:04.878 Type: SSH_FXP_DATA, Size: 32745, Number: 2565
+. 2026-11-06 10:30:04.878 Queue len: 3
+> 2026-11-06 10:30:04.879 Type: SSH_FXP_READ, Size: 25, Number: 3333
+. 2026-11-06 10:30:04.879 Sent 29 bytes
+. 2026-11-06 10:30:04.879 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.879 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.889 Detected network event
+. 2026-11-06 10:30:04.889 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.889 Received 12397 bytes
+. 2026-11-06 10:30:04.889 Read 4 bytes (12393 pending)
+. 2026-11-06 10:30:04.889 Read 12361 bytes (32 pending)
+< 2026-11-06 10:30:04.889 Type: SSH_FXP_DATA, Size: 12361, Number: 2821
+. 2026-11-06 10:30:04.889 Queue len: 3
+> 2026-11-06 10:30:04.889 Type: SSH_FXP_READ, Size: 25, Number: 3589
+. 2026-11-06 10:30:04.889 Sent 29 bytes
+. 2026-11-06 10:30:04.889 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.891 Read 4 bytes (28 pending)
+. 2026-11-06 10:30:04.891 Read 28 bytes (0 pending)
+< 2026-11-06 10:30:04.891 Type: SSH_FXP_STATUS, Size: 28, Number: 3077
+< 2026-11-06 10:30:04.891 Status code: 1
+> 2026-11-06 10:30:04.891 Type: SSH_FXP_CLOSE, Size: 13, Number: 3844
+. 2026-11-06 10:30:04.891 Sent 17 bytes
+. 2026-11-06 10:30:04.891 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:30:04.891 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.905 Detected network event
+. 2026-11-06 10:30:04.905 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.905 Received 32 bytes
+. 2026-11-06 10:30:04.905 Read 4 bytes (28 pending)
+. 2026-11-06 10:30:04.905 Read 28 bytes (0 pending)
+< 2026-11-06 10:30:04.905 Type: SSH_FXP_STATUS, Size: 28, Number: 3333
+. 2026-11-06 10:30:04.905 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.910 Detected network event
+. 2026-11-06 10:30:04.910 Waiting for another 4 bytes
+. 2026-11-06 10:30:04.910 Received 60 bytes
+. 2026-11-06 10:30:04.910 Read 4 bytes (56 pending)
+. 2026-11-06 10:30:04.910 Read 28 bytes (28 pending)
+< 2026-11-06 10:30:04.910 Type: SSH_FXP_STATUS, Size: 28, Number: 3589
+. 2026-11-06 10:30:04.910 Preserving timestamp [2026-11-06T04:46:16.000Z]
+. 2026-11-06 10:30:04.911 Transfer done: '/mnt/us/koreader/settings/statistics.sqlite3' => 'R:\Projects\koreader-reading-room-windows\data\.sync-staging\statistics.sqlite3' [77824]
+. 2026-11-06 10:30:04.912 Copying finished: Transferred: 77,824, Elapsed: 0:00:00, CPS: 874,426/s
+. 2026-11-06 10:30:04.912 Session upkeep
+> 2026-11-06 10:30:04.912 Script: exit
+. 2026-11-06 10:30:04.912 Session upkeep
+. 2026-11-06 10:30:04.912 Script: Exit code: 0
+. 2026-11-06 10:30:04.912 Script: Max roundtrip: 0
+. 2026-11-06 10:30:04.913 Closing connection.
+. 2026-11-06 10:30:04.913 Sending special code: 1
+. 2026-11-06 10:30:04.917 Detected network event
+. 2026-11-06 10:30:04.917 Session sent command exit status 0
+. 2026-11-06 10:30:04.917 Main session channel closed
+. 2026-11-06 10:30:04.918 All channels closed
+. 2026-11-06 10:42:23.593 --------------------------------------------------------------------------
+. 2026-11-06 10:42:23.602 WinSCP Version 6.7 (Build 17845 2026-10-14) (OS 10.0.26300 – Windows 11 Home Single Language)
+. 2026-11-06 10:42:23.602 Configuration: HKCU\Software\Martin Prikryl\WinSCP 2\
+. 2026-11-06 10:42:23.602 Log level: Debug 1
+. 2026-11-06 10:42:23.602 Local account: DREW-GALAXYBOOK\andre
+. 2026-11-06 10:42:23.602 Working directory: C:\WINDOWS\system32
+. 2026-11-06 10:42:23.602 Process ID: 10752
+. 2026-11-06 10:42:23.625 Ancestor processes: WinSCP, powershell, ...
+. 2026-11-06 10:42:23.625 Command-line: "C:\Program Files (x86)\WinSCP\WinSCP.exe" /console=6.7.0 /consoleinstance=_6580_695 "/script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt" "/log=R:\Projects\koreader-reading-room-windows\logs\winscp.log" "/loglevel=1" 
+. 2026-11-06 10:42:23.625 Switch:    /console=6.7.0
+. 2026-11-06 10:42:23.625 Switch:    /consoleinstance=_6580_695
+. 2026-11-06 10:42:23.625 Switch:    /script=R:\Projects\koreader-reading-room-windows\scripts\winscp-download.txt
+. 2026-11-06 10:42:23.625 Switch:    /log=R:\Projects\koreader-reading-room-windows\logs\winscp.log
+. 2026-11-06 10:42:23.625 Switch:    /loglevel=1
+. 2026-11-06 10:42:23.627 Time zone: Current: GMT+5:30 (India Standard Time), No DST
+. 2026-11-06 10:42:23.627 Login time: 06 November 2026 10:42:23
+. 2026-11-06 10:42:23.627 --------------------------------------------------------------------------
+. 2026-11-06 10:42:23.627 Script: Retrospectively logging previous script records:
+> 2026-11-06 10:42:23.627 Script: option batch abort
+> 2026-11-06 10:42:23.627 Script: Parameter: batch
+> 2026-11-06 10:42:23.627 Script: Parameter: abort
+< 2026-11-06 10:42:23.627 Script: batch           abort     
+> 2026-11-06 10:42:23.627 Script: option confirm off
+> 2026-11-06 10:42:23.627 Script: Parameter: confirm
+> 2026-11-06 10:42:23.627 Script: Parameter: off
+< 2026-11-06 10:42:23.627 Script: confirm         off       
+> 2026-11-06 10:42:23.627 Script: open "Kindle"
+> 2026-11-06 10:42:23.627 Script: Parameter: Kindle
+< 2026-11-06 10:42:23.627 Script: In scripting you should not rely on saved sites, use this command instead:
+< 2026-11-06 10:42:23.627 Script: open sftp://root@192.168.0.148:2222/ -hostkey="ssh-ed25519 255 kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc" -privatekey="C:\Users\andre\.ssh\koreader.ppk"
+. 2026-11-06 10:42:23.627 --------------------------------------------------------------------------
+. 2026-11-06 10:42:23.627 Session name: Kindle (Site)
+. 2026-11-06 10:42:23.627 Hostname: 192.168.0.148 (Port: 2222)
+. 2026-11-06 10:42:23.627 Username: root (Password: No, Key file: Yes, Passphrase: No)
+. 2026-11-06 10:42:23.627 Tunnel: No
+. 2026-11-06 10:42:23.627 Transfer Protocol: SFTP (SCP)
+. 2026-11-06 10:42:23.627 Ping type: Off, Ping interval: 30 sec; Timeout: 15 sec
+. 2026-11-06 10:42:23.627 Disable Nagle: No
+. 2026-11-06 10:42:23.627 Proxy: None
+. 2026-11-06 10:42:23.627 Send buffer: 262144
+. 2026-11-06 10:42:23.627 Compression: No
+. 2026-11-06 10:42:23.627 Bypass authentication: No
+. 2026-11-06 10:42:23.627 Try agent: Yes; Agent forwarding: No; KI: Yes; GSSAPI: Yes
+. 2026-11-06 10:42:23.627 GSSAPI: KEX: No; Forwarding: No; Libs: gssapi32,sspi,custom; Custom: 
+. 2026-11-06 10:42:23.627 Ciphers: aes,chacha20,aesgcm,3des,WARN,des,blowfish,arcfour; Ssh2DES: No
+. 2026-11-06 10:42:23.627 KEX: ntru-curve25519,mlkem-curve25519,mlkem-nist,ecdh,dh-gex-sha1,dh-group18-sha512,dh-group17-sha512,dh-group16-sha512,dh-group15-sha512,dh-group14-sha1,rsa,WARN,dh-group1-sha1
+. 2026-11-06 10:42:23.627 SSH Bugs: Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto
+. 2026-11-06 10:42:23.627 Simple channel: Yes
+. 2026-11-06 10:42:23.627 Return code variable: Autodetect; Lookup user groups: Auto
+. 2026-11-06 10:42:23.627 Shell: default
+. 2026-11-06 10:42:23.627 EOL: LF, UTF: Auto
+. 2026-11-06 10:42:23.627 Clear aliases: Yes, Unset nat.vars: Yes, Resolve symlinks: Yes; Follow directory symlinks: No
+. 2026-11-06 10:42:23.627 LS: ls -la, Ign LS warn: Yes, Scp1 Comp: No; Exit code 1 is error: No
+. 2026-11-06 10:42:23.627 SFTP Bugs: Auto,Auto
+. 2026-11-06 10:42:23.627 SFTP Server: default
+. 2026-11-06 10:42:23.627 Local directory: R:\Projects\koreader-reading-room-windows\data, Remote directory: /mnt/base-us/koreader/settings, Update: Yes, Cache: Yes
+. 2026-11-06 10:42:23.627 Cache directory changes: Yes, Permanent: Yes
+. 2026-11-06 10:42:23.627 Recycle bin: Delete to: No, Overwritten to: No, Bin path: 
+. 2026-11-06 10:42:23.627 DST mode: Unix
+. 2026-11-06 10:42:23.627 --------------------------------------------------------------------------
+< 2026-11-06 10:42:23.628 Script: Searching for host...
+. 2026-11-06 10:42:23.631 Looking up host "192.168.0.148" for SSH connection
+. 2026-11-06 10:42:23.633 Connecting to 192.168.0.148 port 2222
+. 2026-11-06 10:42:25.812 Connected to 192.168.0.148 (from 192.168.0.178:52897)
+< 2026-11-06 10:42:25.863 Script: Connecting to host...
+. 2026-11-06 10:42:25.865 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:25.866 We claim version: SSH-2.0-WinSCP_release_6.7
+. 2026-11-06 10:42:25.866 Detected network event
+. 2026-11-06 10:42:25.866 Connected to 192.168.0.148 (from 192.168.0.178:52897)
+. 2026-11-06 10:42:26.070 Detected network event
+. 2026-11-06 10:42:26.070 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:26.070 Remote version: SSH-2.0-dropbear_2026.92 (KOReader)
+. 2026-11-06 10:42:26.984 Using SSH protocol version 2
+. 2026-11-06 10:42:27.218 Have a known host key of type ssh-ed25519
+. 2026-11-06 10:42:27.221 Enabling strict key exchange semantics
+. 2026-11-06 10:42:27.222 Doing NTRU Prime / Curve25519 hybrid key exchange, using hash SHA-512 (unaccelerated)
+. 2026-11-06 10:42:28.505 Detected network event
+. 2026-11-06 10:42:28.505 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:28.534 Server also has ecdsa-sha2-nistp256/rsa-sha2-256 host keys, but we don't know any of them
+. 2026-11-06 10:42:28.535 Host key fingerprint is:
+. 2026-11-06 10:42:28.535 ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc
+. 2026-11-06 10:42:28.536 Verifying host key ssh-ed25519 0x1fc77baf8e7f4dbe 0c08f91d48c30424 197227e3bf05d7a5 49f64b39070a35e1 ,0x633f0016242b2c91 2e56c2ac154f6959 e8443a417ea82b33 b6f147dab6279f45  with fingerprints ssh-ed25519 255 SHA256:kMfK091yGqhKqu7VrqcWZWcIHLRLnn4hVtvG0I4CBEc, ssh-ed25519 255 b8:10:c0:48:22:dc:e1:93:37:b4:77:b2:70:3e:09:d1
+< 2026-11-06 10:42:28.536 Script: Authenticating...
+. 2026-11-06 10:42:28.537 Host key matches cached key
+. 2026-11-06 10:42:28.539 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] outbound encryption
+. 2026-11-06 10:42:28.539 Initialised HMAC-SHA-256 outbound MAC algorithm
+. 2026-11-06 10:42:28.539 Initialised AES-256 SDCTR (AES-NI accelerated) [aes256-ctr] inbound encryption
+. 2026-11-06 10:42:28.539 Initialised HMAC-SHA-256 inbound MAC algorithm
+. 2026-11-06 10:42:28.539 Detected network event
+. 2026-11-06 10:42:28.539 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:28.714 Detected network event
+. 2026-11-06 10:42:28.714 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:28.715 Reading key file "C:\Users\andre\.ssh\koreader.ppk"
+! 2026-11-06 10:42:28.740 Using username "root".
+< 2026-11-06 10:42:28.740 Script: Using username "root".
+. 2026-11-06 10:42:29.071 Detected network event
+. 2026-11-06 10:42:29.071 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:29.071 Server offered these authentication methods: publickey,password
+. 2026-11-06 10:42:29.071 Offered public key
+. 2026-11-06 10:42:29.301 Detected network event
+. 2026-11-06 10:42:29.301 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:29.301 Offer of public key accepted
+! 2026-11-06 10:42:29.301 Authenticating with public key "andre@Drew-GalaxyBook4"
+< 2026-11-06 10:42:29.301 Script: Authenticating with public key "andre@Drew-GalaxyBook4".
+. 2026-11-06 10:42:29.309 Sent public key signature
+. 2026-11-06 10:42:29.951 Detected network event
+. 2026-11-06 10:42:29.951 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:29.952 Access granted
+. 2026-11-06 10:42:29.952 Opening main session channel
+. 2026-11-06 10:42:30.149 Detected network event
+. 2026-11-06 10:42:30.149 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:30.149 Opened main channel
+. 2026-11-06 10:42:30.381 Detected network event
+. 2026-11-06 10:42:30.382 Waiting for the server to continue with the initialization
+. 2026-11-06 10:42:30.382 Started a shell/command
+< 2026-11-06 10:42:30.382 Script: Authenticated.
+. 2026-11-06 10:42:30.382 --------------------------------------------------------------------------
+. 2026-11-06 10:42:30.383 Using SFTP protocol.
+. 2026-11-06 10:42:30.385 Doing startup conversation with host.
+< 2026-11-06 10:42:30.385 Script: Starting the session...
+. 2026-11-06 10:42:30.385 Not well known server, limiting to safe SFTP version 3.
+> 2026-11-06 10:42:30.386 Type: SSH_FXP_INIT, Size: 5, Number: -1
+. 2026-11-06 10:42:30.386 Sent 9 bytes
+. 2026-11-06 10:42:30.386 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:30.386 Waiting for another 4 bytes
+. 2026-11-06 10:42:30.706 Detected network event
+. 2026-11-06 10:42:30.707 Waiting for another 4 bytes
+. 2026-11-06 10:42:30.707 Received 322 bytes
+. 2026-11-06 10:42:30.707 Read 4 bytes (318 pending)
+. 2026-11-06 10:42:30.707 Read 318 bytes (0 pending)
+< 2026-11-06 10:42:30.707 Type: SSH_FXP_VERSION, Size: 318, Number: -1
+. 2026-11-06 10:42:30.708 SFTP version 3 negotiated.
+. 2026-11-06 10:42:30.708 Supports extension posix-rename@openssh.com="1"
+. 2026-11-06 10:42:30.708 Supports statvfs@openssh.com extension version 2
+. 2026-11-06 10:42:30.708 Unknown server extension fstatvfs@openssh.com="2"
+. 2026-11-06 10:42:30.708 Supports hardlink@openssh.com extension version 1
+. 2026-11-06 10:42:30.708 Unknown server extension fsync@openssh.com="1"
+. 2026-11-06 10:42:30.708 Unknown server extension lsetstat@openssh.com="1"
+. 2026-11-06 10:42:30.708 Supports limits@openssh.com extension version 1
+. 2026-11-06 10:42:30.708 Unknown server extension expand-path@openssh.com="1"
+. 2026-11-06 10:42:30.708 Supports extension copy-data="1"
+. 2026-11-06 10:42:30.708 Unknown server extension home-directory="1"
+. 2026-11-06 10:42:30.708 Unknown server extension users-groups-by-id@openssh.com="1"
+. 2026-11-06 10:42:30.708 We believe the server has signed timestamps bug
+. 2026-11-06 10:42:30.708 We will use UTF-8 strings until server sends an invalid UTF-8 string as with SFTP version 3 and older UTF-8 strings are not mandatory
+> 2026-11-06 10:42:30.708 Type: SSH_FXP_EXTENDED, Size: 27, Number: 200
+. 2026-11-06 10:42:30.708 Sent 31 bytes
+. 2026-11-06 10:42:30.708 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:30.708 Waiting for another 4 bytes
+. 2026-11-06 10:42:30.949 Detected network event
+. 2026-11-06 10:42:30.950 Waiting for another 4 bytes
+. 2026-11-06 10:42:30.950 Received 41 bytes
+. 2026-11-06 10:42:30.950 Read 4 bytes (37 pending)
+. 2026-11-06 10:42:30.950 Read 37 bytes (0 pending)
+< 2026-11-06 10:42:30.950 Type: SSH_FXP_EXTENDED_REPLY, Size: 37, Number: 200
+. 2026-11-06 10:42:30.950 Limiting packet size to server's limit of 262144 + 4 bytes
+. 2026-11-06 10:42:30.951 Changing directory to "/mnt/base-us/koreader/settings".
+. 2026-11-06 10:42:30.951 Getting real path for '/mnt/base-us/koreader/settings'
+> 2026-11-06 10:42:30.951 Type: SSH_FXP_REALPATH, Size: 39, Number: 272
+. 2026-11-06 10:42:30.951 Sent 43 bytes
+. 2026-11-06 10:42:30.951 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:30.951 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.122 Detected network event
+. 2026-11-06 10:42:31.122 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.122 Received 85 bytes
+. 2026-11-06 10:42:31.122 Read 4 bytes (81 pending)
+. 2026-11-06 10:42:31.122 Read 81 bytes (0 pending)
+< 2026-11-06 10:42:31.122 Type: SSH_FXP_NAME, Size: 81, Number: 272
+. 2026-11-06 10:42:31.122 Real path is '/mnt/base-us/koreader/settings'
+. 2026-11-06 10:42:31.122 Trying to open directory "/mnt/base-us/koreader/settings".
+> 2026-11-06 10:42:31.122 Type: SSH_FXP_LSTAT, Size: 39, Number: 519
+. 2026-11-06 10:42:31.122 Sent 43 bytes
+. 2026-11-06 10:42:31.122 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.182 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.351 Detected network event
+. 2026-11-06 10:42:31.351 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.351 Received 41 bytes
+. 2026-11-06 10:42:31.351 Read 4 bytes (37 pending)
+. 2026-11-06 10:42:31.351 Read 37 bytes (0 pending)
+< 2026-11-06 10:42:31.351 Type: SSH_FXP_ATTRS, Size: 37, Number: 519
+. 2026-11-06 10:42:31.352 Getting current directory name.
+. 2026-11-06 10:42:31.352 Startup conversation with host finished.
+< 2026-11-06 10:42:31.352 Script: Session started.
+< 2026-11-06 10:42:31.353 Script: Active session: [1] Kindle
+. 2026-11-06 10:42:31.354 Session upkeep
+> 2026-11-06 10:42:31.354 Script: get "/mnt/us/koreader/settings/statistics.sqlite3*" R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+> 2026-11-06 10:42:31.354 Script: Parameter: /mnt/us/koreader/settings/statistics.sqlite3*
+> 2026-11-06 10:42:31.354 Script: Parameter: R:\Projects\koreader-reading-room-windows\data\.sync-staging\
+. 2026-11-06 10:42:31.371 Listing directory "/mnt/us/koreader/settings".
+> 2026-11-06 10:42:31.371 Type: SSH_FXP_OPENDIR, Size: 34, Number: 779
+. 2026-11-06 10:42:31.371 Sent 38 bytes
+. 2026-11-06 10:42:31.371 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.371 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.390 Detected network event
+. 2026-11-06 10:42:31.390 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.390 Received 17 bytes
+. 2026-11-06 10:42:31.390 Read 4 bytes (13 pending)
+. 2026-11-06 10:42:31.390 Read 13 bytes (0 pending)
+< 2026-11-06 10:42:31.390 Type: SSH_FXP_HANDLE, Size: 13, Number: 779
+> 2026-11-06 10:42:31.390 Type: SSH_FXP_READDIR, Size: 13, Number: 1036
+. 2026-11-06 10:42:31.390 Sent 17 bytes
+. 2026-11-06 10:42:31.390 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.390 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.526 Detected network event
+. 2026-11-06 10:42:31.526 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.526 Received 2773 bytes
+. 2026-11-06 10:42:31.527 Read 4 bytes (2769 pending)
+. 2026-11-06 10:42:31.527 Read 2769 bytes (0 pending)
+< 2026-11-06 10:42:31.527 Type: SSH_FXP_NAME, Size: 2769, Number: 1036
+> 2026-11-06 10:42:31.527 Type: SSH_FXP_READDIR, Size: 13, Number: 1292
+. 2026-11-06 10:42:31.527 Sent 17 bytes
+. 2026-11-06 10:42:31.527 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.528 Read file '.' from listing
+. 2026-11-06 10:42:31.528 Read file '..' from listing
+. 2026-11-06 10:42:31.528 Read file 'vocabulary_builder.sqlite3' from listing
+. 2026-11-06 10:42:31.528 Read file 'bookinfo_cache.sqlite3' from listing
+. 2026-11-06 10:42:31.528 Read file 'statistics.sqlite3' from listing
+. 2026-11-06 10:42:31.528 Read file 'lookup_history.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'battery_stats.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'bookshortcuts.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'cloudstorage.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'gestures.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'profiles.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'wallabag.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'battery_stats.lua.old' from listing
+. 2026-11-06 10:42:31.528 Read file 'collection.lua.old' from listing
+. 2026-11-06 10:42:31.528 Read file 'collection.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'profiles.lua.old' from listing
+. 2026-11-06 10:42:31.528 Read file 'gestures.lua.old' from listing
+. 2026-11-06 10:42:31.528 Read file 'wikipedia_history.lua' from listing
+. 2026-11-06 10:42:31.528 Read file 'opds.lua' from listing
+. 2026-11-06 10:42:31.529 Read file 'SSH' from listing
+. 2026-11-06 10:42:31.529 Read file 'text_editor.lua' from listing
+. 2026-11-06 10:42:31.529 Read file 'text_editor.lua.old' from listing
+. 2026-11-06 10:42:31.529 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.546 Detected network event
+. 2026-11-06 10:42:31.546 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.546 Received 32 bytes
+. 2026-11-06 10:42:31.546 Read 4 bytes (28 pending)
+. 2026-11-06 10:42:31.546 Read 28 bytes (0 pending)
+< 2026-11-06 10:42:31.546 Type: SSH_FXP_STATUS, Size: 28, Number: 1292
+< 2026-11-06 10:42:31.546 Status code: 1
+> 2026-11-06 10:42:31.546 Type: SSH_FXP_CLOSE, Size: 13, Number: 1540
+. 2026-11-06 10:42:31.546 Sent 17 bytes
+. 2026-11-06 10:42:31.546 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.546 .;d;0;2026-11-06T05:03:41.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 ..;d;0;2026-11-06T05:03:41.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 vocabulary_builder.sqlite3;-;32768;2026-11-06T03:57:37.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 bookinfo_cache.sqlite3;-;745472;2026-10-29T19:31:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 statistics.sqlite3;-;77824;2026-11-06T05:03:41.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 lookup_history.lua;-;22500;2026-11-06T04:31:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 battery_stats.lua;-;589;2026-11-06T05:03:41.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 bookshortcuts.lua;-;108;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 cloudstorage.lua;-;67;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 gestures.lua;-;6024;2026-10-27T03:47:08.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 profiles.lua;-;37;2026-11-05T01:38:20.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.546 wallabag.lua;-;903;2026-10-24T14:09:58.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 battery_stats.lua.old;-;589;2026-11-06T04:46:16.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 collection.lua.old;-;531;2026-10-24T15:21:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 collection.lua;-;563;2026-10-24T15:52:44.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 profiles.lua.old;-;37;2026-11-04T18:54:28.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 gestures.lua.old;-;6253;2026-10-27T03:25:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 wikipedia_history.lua;-;1207;2026-11-05T12:55:50.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 opds.lua;-;931;2026-10-24T16:36:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 SSH;d;0;2026-11-05T01:43:36.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 text_editor.lua;-;342;2026-10-28T12:39:10.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.547 text_editor.lua.old;-;342;2026-10-28T12:30:14.000Z;4;"root" [0];"root" [0];rwxrwxrwx;1
+. 2026-11-06 10:42:31.549 Size of 1 remote files/folders calculated as 77824
+. 2026-11-06 10:42:31.549 Copying 1 files/directories to local directory "R:\Projects\koreader-reading-room-windows\data\.sync-staging\" - total size: 77,824
+. 2026-11-06 10:42:31.549   PrTime: Yes; PrRO: No; Rght: rw-r--r--; PrR: No (No); FnCs: N; RIC: 0001; Resume: S (102400); CalcS: No; Mask: 
+. 2026-11-06 10:42:31.549   TM: B; ClAr: No; RemEOF: No; RemBOM: No; CPS: 0; NewerOnly: No; EncryptNewFiles: Yes; ExcludeHiddenFiles: No; ExcludeEmptyDirectories: No; InclM: ; ResumeL: 0
+. 2026-11-06 10:42:31.549   AscM: *.*html; *.htm; *.txt; *.php; *.php3; *.cgi; *.c; *.cpp; *.h; *.pas; *.bas; *.tex; *.pl; *.js; .htaccess; *.xtml; *.css; *.cfg; *.ini; *.sh; *.xml
+. 2026-11-06 10:42:31.550 File: '/mnt/us/koreader/settings/statistics.sqlite3' [2026-11-06T05:03:41.000Z] [77824]
+. 2026-11-06 10:42:31.551 Copying "/mnt/us/koreader/settings/statistics.sqlite3" to local directory started.
+. 2026-11-06 10:42:31.551 Binary transfer mode selected.
+. 2026-11-06 10:42:31.552 Opening remote file.
+> 2026-11-06 10:42:31.552 Type: SSH_FXP_OPEN, Size: 61, Number: 1795
+. 2026-11-06 10:42:31.552 Sent 65 bytes
+. 2026-11-06 10:42:31.552 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.552 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.568 Detected network event
+. 2026-11-06 10:42:31.568 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.568 Received 45 bytes
+. 2026-11-06 10:42:31.568 Read 4 bytes (41 pending)
+. 2026-11-06 10:42:31.568 Read 24 bytes (17 pending)
+< 2026-11-06 10:42:31.568 Type: SSH_FXP_STATUS, Size: 24, Number: 1540
+. 2026-11-06 10:42:31.568 Discarding reserved response
+. 2026-11-06 10:42:31.568 Read 4 bytes (13 pending)
+. 2026-11-06 10:42:31.568 Read 13 bytes (0 pending)
+< 2026-11-06 10:42:31.568 Type: SSH_FXP_HANDLE, Size: 13, Number: 1795
+> 2026-11-06 10:42:31.568 Type: SSH_FXP_FSTAT, Size: 13, Number: 2056
+. 2026-11-06 10:42:31.569 Sent 17 bytes
+. 2026-11-06 10:42:31.569 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.569 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.582 Detected network event
+. 2026-11-06 10:42:31.582 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.582 Received 41 bytes
+. 2026-11-06 10:42:31.582 Read 4 bytes (37 pending)
+. 2026-11-06 10:42:31.583 Read 37 bytes (0 pending)
+< 2026-11-06 10:42:31.583 Type: SSH_FXP_ATTRS, Size: 37, Number: 2056
+. 2026-11-06 10:42:31.604 Queue len: 1
+> 2026-11-06 10:42:31.604 Type: SSH_FXP_READ, Size: 25, Number: 2309
+. 2026-11-06 10:42:31.604 Sent 29 bytes
+. 2026-11-06 10:42:31.604 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.604 Queue len: 2
+> 2026-11-06 10:42:31.604 Type: SSH_FXP_READ, Size: 25, Number: 2565
+. 2026-11-06 10:42:31.604 Sent 29 bytes
+. 2026-11-06 10:42:31.604 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.604 Queue len: 3
+> 2026-11-06 10:42:31.604 Type: SSH_FXP_READ, Size: 25, Number: 2821
+. 2026-11-06 10:42:31.604 Sent 29 bytes
+. 2026-11-06 10:42:31.604 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:31.604 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.929 Detected network event
+. 2026-11-06 10:42:31.929 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.931 Detected network event
+. 2026-11-06 10:42:31.931 Waiting for another 4 bytes
+. 2026-11-06 10:42:31.962 Detected network event
+. 2026-11-06 10:42:31.962 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.169 Detected network event
+. 2026-11-06 10:42:32.169 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.169 Received 16375 bytes
+. 2026-11-06 10:42:32.169 Read 4 bytes (16371 pending)
+. 2026-11-06 10:42:32.170 Waiting for another 16374 bytes
+. 2026-11-06 10:42:32.189 Detected network event
+. 2026-11-06 10:42:32.189 Waiting for another 16374 bytes
+. 2026-11-06 10:42:32.190 Detected network event
+. 2026-11-06 10:42:32.191 Waiting for another 16374 bytes
+. 2026-11-06 10:42:32.191 Received 16375 bytes
+. 2026-11-06 10:42:32.191 Read 32745 bytes (1 pending)
+< 2026-11-06 10:42:32.191 Type: SSH_FXP_DATA, Size: 32745, Number: 2309
+. 2026-11-06 10:42:32.191 Queue len: 3
+> 2026-11-06 10:42:32.191 Type: SSH_FXP_READ, Size: 25, Number: 3077
+. 2026-11-06 10:42:32.191 Sent 29 bytes
+. 2026-11-06 10:42:32.191 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:32.192 Waiting for another 3 bytes
+. 2026-11-06 10:42:32.194 Detected network event
+. 2026-11-06 10:42:32.194 Waiting for another 3 bytes
+. 2026-11-06 10:42:32.202 Detected network event
+. 2026-11-06 10:42:32.203 Waiting for another 3 bytes
+. 2026-11-06 10:42:32.203 Detected network event
+. 2026-11-06 10:42:32.203 Waiting for another 3 bytes
+. 2026-11-06 10:42:32.203 Detected network event
+. 2026-11-06 10:42:32.203 Waiting for another 3 bytes
+. 2026-11-06 10:42:32.203 Received 16375 bytes
+. 2026-11-06 10:42:32.203 Read 4 bytes (16372 pending)
+. 2026-11-06 10:42:32.203 Waiting for another 16373 bytes
+. 2026-11-06 10:42:32.218 Detected network event
+. 2026-11-06 10:42:32.218 Waiting for another 16373 bytes
+. 2026-11-06 10:42:32.219 Received 16373 bytes
+. 2026-11-06 10:42:32.219 Read 32745 bytes (0 pending)
+< 2026-11-06 10:42:32.219 Type: SSH_FXP_DATA, Size: 32745, Number: 2565
+. 2026-11-06 10:42:32.219 Queue len: 3
+> 2026-11-06 10:42:32.219 Type: SSH_FXP_READ, Size: 25, Number: 3333
+. 2026-11-06 10:42:32.219 Sent 29 bytes
+. 2026-11-06 10:42:32.219 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:32.219 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.353 Detected network event
+. 2026-11-06 10:42:32.353 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.357 Detected network event
+. 2026-11-06 10:42:32.357 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.357 Received 12365 bytes
+. 2026-11-06 10:42:32.357 Received 32 bytes
+. 2026-11-06 10:42:32.357 Read 4 bytes (12393 pending)
+. 2026-11-06 10:42:32.357 Read 12361 bytes (32 pending)
+< 2026-11-06 10:42:32.357 Type: SSH_FXP_DATA, Size: 12361, Number: 2821
+. 2026-11-06 10:42:32.357 Queue len: 3
+> 2026-11-06 10:42:32.357 Type: SSH_FXP_READ, Size: 25, Number: 3589
+. 2026-11-06 10:42:32.357 Sent 29 bytes
+. 2026-11-06 10:42:32.357 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:32.358 Read 4 bytes (28 pending)
+. 2026-11-06 10:42:32.359 Read 28 bytes (0 pending)
+< 2026-11-06 10:42:32.359 Type: SSH_FXP_STATUS, Size: 28, Number: 3077
+< 2026-11-06 10:42:32.359 Status code: 1
+> 2026-11-06 10:42:32.359 Type: SSH_FXP_CLOSE, Size: 13, Number: 3844
+. 2026-11-06 10:42:32.359 Sent 17 bytes
+. 2026-11-06 10:42:32.359 There are 0 bytes remaining in the send buffer
+. 2026-11-06 10:42:32.359 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.376 Detected network event
+. 2026-11-06 10:42:32.376 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.376 Received 32 bytes
+. 2026-11-06 10:42:32.376 Read 4 bytes (28 pending)
+. 2026-11-06 10:42:32.376 Read 28 bytes (0 pending)
+< 2026-11-06 10:42:32.376 Type: SSH_FXP_STATUS, Size: 28, Number: 3333
+. 2026-11-06 10:42:32.376 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.390 Detected network event
+. 2026-11-06 10:42:32.390 Waiting for another 4 bytes
+. 2026-11-06 10:42:32.390 Received 60 bytes
+. 2026-11-06 10:42:32.390 Read 4 bytes (56 pending)
+. 2026-11-06 10:42:32.390 Read 28 bytes (28 pending)
+< 2026-11-06 10:42:32.390 Type: SSH_FXP_STATUS, Size: 28, Number: 3589
+. 2026-11-06 10:42:32.390 Preserving timestamp [2026-11-06T05:03:41.000Z]
+. 2026-11-06 10:42:32.391 Transfer done: '/mnt/us/koreader/settings/statistics.sqlite3' => 'R:\Projects\koreader-reading-room-windows\data\.sync-staging\statistics.sqlite3' [77824]
+. 2026-11-06 10:42:32.391 Copying finished: Transferred: 77,824, Elapsed: 0:00:00, CPS: 92,427/s
+. 2026-11-06 10:42:32.391 Session upkeep
+> 2026-11-06 10:42:32.392 Script: exit
+. 2026-11-06 10:42:32.392 Session upkeep
+. 2026-11-06 10:42:32.392 Script: Exit code: 0
+. 2026-11-06 10:42:32.392 Script: Max roundtrip: 16
+. 2026-11-06 10:42:32.393 Closing connection.
+. 2026-11-06 10:42:32.393 Sending special code: 1
+. 2026-11-06 10:42:32.416 Detected network event
+. 2026-11-06 10:42:32.416 Detected network event
+. 2026-11-06 10:42:32.416 Session sent command exit status 0
+. 2026-11-06 10:42:32.416 Main session channel closed
+. 2026-11-06 10:42:32.417 All channels closed

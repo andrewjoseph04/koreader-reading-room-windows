@@ -48,3 +48,15 @@
 [2026-11-06T07:58:52] ERROR: WinSCP download failed (exit code 1)
 [2026-11-06T08:28:30] Starting KOReader sync
 [2026-11-06T08:28:53] ERROR: WinSCP download failed (exit code 1)
+[2026-11-06T09:35:41] Starting KOReader sync
+[2026-11-06T09:36:05] ERROR: WinSCP download failed (exit code 1)
+[2026-11-06T10:00:01] Starting KOReader sync
+[2026-11-06T10:00:05] ERROR: SQLite validation/install failed (exit code 1)
+[2026-11-06T10:00:42] Starting KOReader sync
+[2026-11-06T10:00:44] ERROR: SQLite validation/install failed (exit code 1)
+[2026-11-06T10:27:30] Starting KOReader sync
+[2026-11-06T10:27:35] ERROR: SQLite validation/install failed (exit code 1)
+[2026-11-06T10:30:01] Starting KOReader sync
+[2026-11-06T10:30:05] ERROR: SQLite validation/install failed (exit code 1)
+[2026-11-06T10:42:20] Starting KOReader sync
+[2026-11-06T10:42:33] Sync completed successfully
