@@ -2,6 +2,9 @@ $ErrorActionPreference = 'Stop'
 
 $Project = '<project root>'
 $Data = Join-Path $Project 'data'
+$ObservatoryProject = '<other local project path>\koreader-reading-room-windows\koreader-reading-room-windows'
+$ObservatoryDatabase = Join-Path $ObservatoryProject 'data\statistics.sqlite3'
+$ObservatoryBackups = Join-Path $ObservatoryProject 'data\backups'
 $Stage = Join-Path $Data '.sync-staging'
 $Backups = Join-Path $Data 'backups'
 $WinScp = 'C:\Program Files (x86)\WinSCP\WinSCP.com'
@@ -24,7 +27,7 @@ try {
     & $WinScp "/script=$WinScpScript" "/log=$LogDir\winscp.log" '/loglevel=1'
     if ($LASTEXITCODE -ne 0) { throw "WinSCP download failed (exit code $LASTEXITCODE)" }
 
-    & $Python $Validator --source (Join-Path $Stage 'statistics.sqlite3') --target (Join-Path $Data 'statistics.sqlite3') --backup-dir $Backups
+    & $Python $Validator --source (Join-Path $Stage 'statistics.sqlite3') --target (Join-Path $Data 'statistics.sqlite3') --backup-dir $Backups --mirror-target $ObservatoryDatabase --mirror-backup-dir $ObservatoryBackups
     if ($LASTEXITCODE -ne 0) { throw "SQLite validation/install failed (exit code $LASTEXITCODE)" }
     Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Sync completed successfully"
 }
