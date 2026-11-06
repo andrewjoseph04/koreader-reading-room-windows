@@ -68,13 +68,9 @@ def dashboard_data():
                 continue
             seconds = int(seconds)
             daily[day] = daily.get(day, 0) + seconds
-            item = by_book.setdefault(str(bid), {"id": int(bid), "title": title or "Untitled", "author": author or "", "seconds": 0, "days": set(), "pages": set()})
+            item = by_book.setdefault(str(bid), {"id": int(bid), "title": title or "Untitled", "author": author or "", "seconds": 0, "days": set()})
             item["seconds"] += seconds
             item["days"].add(day)
-            if page_expr:
-                page = row[5]
-                if page is not None:
-                    item["pages"].add(int(page))
 
         today = date.today()
         last30 = [(today - timedelta(days=i)).isoformat() for i in range(29, -1, -1)]
@@ -86,9 +82,14 @@ def dashboard_data():
             streak += 1
             cursor -= timedelta(days=1)
         books = sorted(({"id": v["id"], "title": v["title"], "author": v["author"], "seconds": v["seconds"], "days": len(v["days"])} for v in by_book.values()), key=lambda b: b["seconds"], reverse=True)
+        total_pages = 0
+        if "page" in cols:
+            total_pages = con.execute(
+                f"SELECT COUNT(*) FROM (SELECT id_book, page FROM {table} WHERE page IS NOT NULL GROUP BY id_book, page)"
+            ).fetchone()[0]
         return {
             "ready": True, "schema": version, "totalSeconds": sum(daily.values()),
-            "totalPages": sum(len(v["pages"]) for v in by_book.values()),
+            "totalPages": total_pages,
             "totalBooks": len(by_book), "activeDays": len(active_days), "streak": streak,
             "days": [{"date": d, "seconds": daily.get(d, 0)} for d in last30],
             "books": books[:8],

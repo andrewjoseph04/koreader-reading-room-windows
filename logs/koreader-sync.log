@@ -4,3 +4,47 @@
 [2026-11-05T07:55:21] Sync completed successfully
 [2026-11-05T07:58:28] Starting KOReader sync
 [2026-11-05T07:58:31] Sync completed successfully
+[2026-11-05T08:59:38] Starting KOReader sync
+[2026-11-05T09:00:04] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T09:28:28] Starting KOReader sync
+[2026-11-05T09:28:51] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T09:58:28] Starting KOReader sync
+[2026-11-05T09:58:50] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T10:28:29] Starting KOReader sync
+[2026-11-05T10:28:52] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T10:42:26] Starting KOReader sync
+[2026-11-05T10:42:48] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T10:42:51] Starting KOReader sync
+[2026-11-05T10:42:55] Sync completed successfully
+[2026-11-05T10:58:29] Starting KOReader sync
+[2026-11-05T10:58:51] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T11:28:29] Starting KOReader sync
+[2026-11-05T11:28:52] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T11:58:28] Starting KOReader sync
+[2026-11-05T11:58:50] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T14:45:08] Starting KOReader sync
+[2026-11-05T14:45:34] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T14:58:29] Starting KOReader sync
+[2026-11-05T14:58:32] Sync completed successfully
+[2026-11-05T15:28:28] Starting KOReader sync
+[2026-11-05T15:28:31] Sync completed successfully
+[2026-11-05T15:58:30] Starting KOReader sync
+[2026-11-05T15:58:35] Sync completed successfully
+[2026-11-05T16:28:29] Starting KOReader sync
+[2026-11-05T16:28:52] ERROR: WinSCP download failed (exit code 1)
+[2026-11-05T16:56:04] Starting KOReader sync
+[2026-11-05T16:56:09] Sync completed successfully
+[2026-11-05T16:58:29] Starting KOReader sync
+[2026-11-05T16:58:34] Sync completed successfully
+[2026-11-05T17:28:30] Starting KOReader sync
+[2026-11-05T17:28:34] ERROR: SQLite validation/install failed (exit code 1)
+[2026-11-06T07:20:23] Starting KOReader sync
+[2026-11-06T07:21:18] ERROR: WinSCP download failed (exit code 1)
+[2026-11-06T07:24:15] Starting KOReader sync
+[2026-11-06T07:24:38] ERROR: WinSCP download failed (exit code 1)
+[2026-11-06T07:28:28] Starting KOReader sync
+[2026-11-06T07:28:50] ERROR: WinSCP download failed (exit code 1)
+[2026-11-06T07:58:28] Starting KOReader sync
+[2026-11-06T07:58:52] ERROR: WinSCP download failed (exit code 1)
+[2026-11-06T08:28:30] Starting KOReader sync
+[2026-11-06T08:28:53] ERROR: WinSCP download failed (exit code 1)
