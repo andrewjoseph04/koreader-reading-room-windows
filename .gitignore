@@ -1,2 +1,4 @@
 /scripts/kindle-connection.local.json
 /logs/*.log
+/data/*
+!/data/.gitkeep
