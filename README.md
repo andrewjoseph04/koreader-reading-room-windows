@@ -25,7 +25,13 @@ Never point this dashboard at the Kindle's live drive file. Always copy it first
 
 **New tab:** Firefox does not provide a built-in setting for a custom new-tab URL. Install [New Tab Override from Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/new-tab-override/), open its settings, and set the new-tab URL to `http://localhost:8765`. Check its current compatibility and permissions on the add-on page before installing. You can also bookmark the local page and pin it to the toolbar without an extension.
 
-The dashboard appears only while `run-dashboard.bat` is running. To open it automatically at login, place a shortcut to `run-dashboard.bat` in the Windows Startup folder (Win+R → `shell:startup`).
+The dashboard can start automatically when you sign in to Windows. In PowerShell, run:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\Set-ReadingRoomStartup.ps1 -Action Install
+```
+
+This registers a per-user scheduled task that runs the dashboard quietly in the background. Set Firefox's homepage to `http://localhost:8765` to open it when you launch Firefox. The server stays available for your whole Windows sign-in session; it does not monitor Firefox windows. To remove automatic startup, run the same command with `-Action Uninstall`. You can still use `run-dashboard.bat` to start it manually.
 
 ## What the figures mean
 
