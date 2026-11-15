@@ -1,10 +1,13 @@
 $ErrorActionPreference = 'Stop'
 $ScriptPath = Join-Path $PSScriptRoot 'Sync-KOReaderStats.ps1'
 if (-not (Test-Path -LiteralPath $ScriptPath)) { throw "Sync script not found: $ScriptPath" }
+$WrapperPath = Join-Path $PSScriptRoot 'Run-Hidden.vbs'
+if (-not (Test-Path -LiteralPath $WrapperPath)) { throw "Hidden launcher not found: $WrapperPath" }
 
 $TaskName = 'KOReader Statistics Sync'
 $PrincipalUser = [Security.SecurityElement]::Escape("$env:USERDOMAIN\$env:USERNAME")
 $EscapedScriptPath = [Security.SecurityElement]::Escape($ScriptPath)
+$EscapedWrapperPath = [Security.SecurityElement]::Escape($WrapperPath)
 $StartBoundary = (Get-Date -Hour 0 -Minute 0 -Second 0).ToString('yyyy-MM-ddTHH:mm:sszzz')
 $TaskXml = @"
 <?xml version="1.0" encoding="UTF-16"?>
@@ -48,8 +51,8 @@ $TaskXml = @"
   </Triggers>
   <Actions Context="Author">
     <Exec>
-      <Command>powershell.exe</Command>
-      <Arguments>-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File &quot;$EscapedScriptPath&quot;</Arguments>
+      <Command>wscript.exe</Command>
+      <Arguments>//B //NoLogo &quot;$EscapedWrapperPath&quot; &quot;$EscapedScriptPath&quot;</Arguments>
     </Exec>
   </Actions>
 </Task>
