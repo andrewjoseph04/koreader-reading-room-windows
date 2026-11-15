@@ -32,3 +32,7 @@ The dashboard appears only while `run-dashboard.bat` is running. To open it auto
 The current KOReader upstream schema uses `book`, `page_stat_data` and a `page_stat` view; `page_stat` rescales page counts to the book's current pagination. This app sums valid positive session durations by local calendar day, and ranks books by recorded session time. “Books” counts books with sessions in the copied database. Read-day streaks are computed from recorded local dates; session time includes any durations KOReader recorded, not a live timer. The app accepts the current database layout and older layouts exposing the `page_stat` table. Unknown layouts produce a message instead of guessed stats. The dashboard also shows historical pages read as distinct book/page records in the saved statistics database. It counts the full available history, independent of session timestamp and duration checks. KOReader normalizes current page statistics to current book pagination.
 
 The browser refreshes the dashboard every minute, but the database itself changes only when you copy a fresh file. Stats are private to this PC and are not uploaded.
+
+## Track completed books
+
+Open a book from the dashboard and choose **Mark completed** to save its completion date. The finished-books section shows active reading days (your challenge score) and elapsed calendar days. Completion records are stored locally in `data\completed-books.json`, separate from KOReader's read-only statistics database. You can update or undo a completion from the book details.
