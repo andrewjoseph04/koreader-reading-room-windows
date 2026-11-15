@@ -49,7 +49,7 @@ $TaskXml = @"
   <Actions Context="Author">
     <Exec>
       <Command>powershell.exe</Command>
-      <Arguments>-NoProfile -ExecutionPolicy Bypass -File &quot;$EscapedScriptPath&quot;</Arguments>
+      <Arguments>-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File &quot;$EscapedScriptPath&quot;</Arguments>
     </Exec>
   </Actions>
 </Task>

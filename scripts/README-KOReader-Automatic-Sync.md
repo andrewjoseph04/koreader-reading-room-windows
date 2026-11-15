@@ -38,6 +38,6 @@ Then open PowerShell in the `scripts` folder and run:
  powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Install-KOReaderSyncTask.ps1
 ```
 
-This registers **KOReader Statistics Sync** in Task Scheduler. It runs every 30 minutes while you are signed in, so the mapped `R:` drive and WinSCP session are available. In Task Scheduler, use **Run** on the task once and check the project log for success.
+This registers **KOReader Statistics Sync** in Task Scheduler. It runs every 30 minutes while you are signed in, so the mapped `R:` drive and WinSCP session are available. The PowerShell window runs hidden so scheduled syncs do not interrupt foreground activity; progress and errors are recorded in the project log. If the task is already installed, rerun the installer above once to update its action. In Task Scheduler, use **Run** on the task once and check the project log for success.
 
 Keep the Kindle reachable on the network when a sync is due. If it is asleep or unreachable, the run logs an error and leaves the existing database untouched; a later run retries.
