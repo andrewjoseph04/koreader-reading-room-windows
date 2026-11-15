@@ -9,7 +9,9 @@ $Stage = Join-Path $Data '.sync-staging'
 $Backups = Join-Path $Data 'backups'
 $WinScp = 'C:\Program Files (x86)\WinSCP\WinSCP.com'
 $Python = 'C:\Users\andre\AppData\Local\Programs\Python\Python314\python.exe'
-$WinScpScript = Join-Path $PSScriptRoot 'winscp-download.txt'
+$WinScpTemplate = Join-Path $PSScriptRoot 'winscp-download.txt'
+$ConnectionConfig = Join-Path $PSScriptRoot 'kindle-connection.local.json'
+$WinScpScript = Join-Path $Stage 'winscp-download.txt'
 $Validator = Join-Path $PSScriptRoot 'validate-and-install.py'
 $LogDir = Join-Path $Project 'logs'
 $Log = Join-Path $LogDir 'koreader-sync.log'
@@ -20,10 +22,24 @@ Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Starting KOReader 
 try {
     if (-not (Test-Path -LiteralPath $WinScp)) { throw "WinSCP console not found: $WinScp" }
     if (-not (Test-Path -LiteralPath $Python)) { throw "Python not found: $Python" }
-    if (-not (Test-Path -LiteralPath $WinScpScript)) { throw "WinSCP script not found: $WinScpScript" }
+    if (-not (Test-Path -LiteralPath $WinScpTemplate)) { throw "WinSCP script template not found: $WinScpTemplate" }
+    if (-not (Test-Path -LiteralPath $ConnectionConfig)) {
+        throw "Local Kindle connection config not found: $ConnectionConfig. Copy kindle-connection.example.json to kindle-connection.local.json and configure it."
+    }
     if (-not (Test-Path -LiteralPath $Validator)) { throw "Validator not found: $Validator" }
 
+    $Connection = Get-Content -LiteralPath $ConnectionConfig -Raw | ConvertFrom-Json
+    $ParsedAddress = $null
+    if (-not [System.Net.IPAddress]::TryParse([string]$Connection.Host, [ref]$ParsedAddress) -or
+        $ParsedAddress.AddressFamily -ne [System.Net.Sockets.AddressFamily]::InterNetwork) {
+        throw "Invalid Kindle IPv4 address in $ConnectionConfig"
+    }
+
     Get-ChildItem -LiteralPath $Stage -Force -ErrorAction SilentlyContinue | Remove-Item -Force
+    $WinScpScriptContent = Get-Content -LiteralPath $WinScpTemplate -Raw
+    $WinScpScriptContent = $WinScpScriptContent.Replace('__HOST__', [string]$Connection.Host)
+    Set-Content -LiteralPath $WinScpScript -Value $WinScpScriptContent -Encoding UTF8
+
     & $WinScp "/script=$WinScpScript" "/log=$LogDir\winscp.log" '/loglevel=1'
     if ($LASTEXITCODE -ne 0) { throw "WinSCP download failed (exit code $LASTEXITCODE)" }
 
