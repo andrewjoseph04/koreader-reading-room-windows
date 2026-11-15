@@ -42,3 +42,9 @@ The browser refreshes the dashboard every minute, but the database itself change
 ## Track completed books
 
 Open a book from the dashboard and choose **Mark completed** to save its completion date. The finished-books section shows active reading days (your challenge score) and elapsed calendar days. Completion records are stored locally in `data\completed-books.json`, separate from KOReader's read-only statistics database. You can update or undo a completion from the book details.
+
+## Future idea: vocabulary shelf
+
+KOReader's `lookup_history.lua` records words looked up while reading. A future dashboard feature could use it for an optional, local-only vocabulary shelf: show recent lookups, allow searching and filtering by book or date, and group repeated lookups. A later review list could let you save words to revisit and mark them learned or hide them.
+
+Treat lookup counts as activity, not proof that a word was unfamiliar or learned. The history can include repeated taps, common words, phrases, or definition text, so avoid presenting vocabulary scores, reading difficulty estimates, or automatically generated quizzes as facts. Revisit this feature after the history can be imported and refreshed reliably.
