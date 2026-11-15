@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import sqlite3
 import subprocess
@@ -13,11 +14,13 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
 DB_PATH = ROOT / "data" / "statistics.sqlite3"
+COMPLETIONS_PATH = ROOT / "data" / "completed-books.json"
 SYNC_LOG = ROOT / "logs" / "koreader-sync.log"
 SYNC_TASK = "KOReader Statistics Sync"
 HOST, PORT = "127.0.0.1", 8765
 
 _sync_lock = threading.Lock()
+_completion_lock = threading.Lock()
 _sync_worker: threading.Thread | None = None
 _sync_request: dict = {"at": None, "log_line_count": 0, "error": None}
 
@@ -39,12 +42,52 @@ def supported_stats_table(con):
     return (table, cols), objects
 
 
+def load_completions():
+    if not COMPLETIONS_PATH.is_file():
+        return {}
+    try:
+        payload = json.loads(COMPLETIONS_PATH.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, UnicodeDecodeError) as e:
+        raise ValueError("Local completed-book data is not valid JSON.") from e
+    if not isinstance(payload, dict) or payload.get("version") != 1 or not isinstance(payload.get("books"), dict):
+        raise ValueError("Local completed-book data has an unsupported format.")
+    records = {}
+    for book_id, completed_date in payload["books"].items():
+        if not str(book_id).isdigit() or not isinstance(completed_date, str):
+            raise ValueError("Local completed-book data contains an invalid entry.")
+        try:
+            if date.fromisoformat(completed_date).isoformat() != completed_date:
+                raise ValueError
+        except ValueError as e:
+            raise ValueError("Local completed-book data contains an invalid date.") from e
+        records[str(book_id)] = completed_date
+    return records
+
+
+def save_completions(records):
+    COMPLETIONS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    temporary_path = COMPLETIONS_PATH.with_suffix(".json.tmp")
+    payload = {"version": 1, "books": records}
+    temporary_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    os.replace(temporary_path, COMPLETIONS_PATH)
+
+
+def completion_metrics(first_read_date, activity_days, completed_date):
+    if not first_read_date or not completed_date or completed_date < first_read_date:
+        return None, None
+    first = date.fromisoformat(first_read_date)
+    completed = date.fromisoformat(completed_date)
+    active_days = sum(first_read_date <= day <= completed_date for day in activity_days)
+    return active_days, (completed - first).days + 1
+
+
 def dashboard_data():
     con = connect_db()
     if con is None:
         return {"ready": False, "message": "Copy statistics.sqlite3 into the data folder to see your reading stats.", "sync": sync_summary()}
     try:
         con.execute("PRAGMA query_only=ON")
+        completions = load_completions()
         version = con.execute("PRAGMA user_version").fetchone()[0]
         layout, objects = supported_stats_table(con)
         if "book" not in objects or not layout:
@@ -81,7 +124,21 @@ def dashboard_data():
         while cursor.isoformat() in daily:
             streak += 1
             cursor -= timedelta(days=1)
-        books = sorted(({"id": v["id"], "title": v["title"], "author": v["author"], "seconds": v["seconds"], "days": len(v["days"])} for v in by_book.values()), key=lambda b: b["seconds"], reverse=True)
+        all_books = []
+        for item in by_book.values():
+            completed_date = completions.get(str(item["id"]))
+            first_read_date = min(item["days"])
+            active_days_to_complete, elapsed_days = completion_metrics(first_read_date, item["days"], completed_date)
+            all_books.append({
+                "id": item["id"], "title": item["title"], "author": item["author"],
+                "seconds": item["seconds"], "days": len(item["days"]),
+                "completionDate": completed_date, "activeDaysToComplete": active_days_to_complete,
+                "elapsedDaysToComplete": elapsed_days,
+            })
+        all_books.sort(key=lambda book: book["seconds"], reverse=True)
+        books = [book for book in all_books if not book["completionDate"]][:8]
+        completed_books = [book for book in all_books if book["completionDate"]]
+        completed_books.sort(key=lambda book: book["completionDate"], reverse=True)
         total_pages = 0
         if "page" in cols:
             total_pages = con.execute(
@@ -93,11 +150,14 @@ def dashboard_data():
             "totalBooks": len(by_book), "activeDays": len(active_days), "streak": streak,
             "days": [{"date": d, "seconds": daily.get(d, 0)} for d in last30],
             "books": books[:8],
+            "completedBooks": completed_books,
             "lastUpdated": datetime.fromtimestamp(DB_PATH.stat().st_mtime).astimezone().isoformat(timespec="minutes"),
             "sessionCount": len(rows), "sync": sync_summary(),
         }
     except sqlite3.DatabaseError as e:
         return {"ready": False, "message": f"Could not read this SQLite database: {e}. Re-copy it after KOReader saves the latest sessions.", "sync": sync_summary()}
+    except (OSError, ValueError) as e:
+        return {"ready": False, "message": f"Could not read local completed-book data: {e}", "sync": sync_summary()}
     finally:
         con.close()
 
@@ -134,7 +194,15 @@ def book_data(book_id: int):
             days.add(when.date().isoformat())
             if len(sessions) < 30:
                 sessions.append({"date": when.strftime("%b %d, %Y"), "time": when.strftime("%I:%M %p").lstrip("0"), "seconds": seconds})
-        return {"id": book_id, "title": book[0] or "Untitled", "author": book[1] or "", "seconds": total, "days": len(days), "sessionCount": len(rows), "sessions": sessions}
+        completion_date = load_completions().get(str(book_id))
+        first_read_date = min(days) if days else None
+        active_days, elapsed_days = completion_metrics(first_read_date, days, completion_date)
+        return {
+            "id": book_id, "title": book[0] or "Untitled", "author": book[1] or "",
+            "seconds": total, "days": len(days), "sessionCount": len(rows), "sessions": sessions,
+            "firstReadDate": first_read_date, "completionDate": completion_date,
+            "activeDaysToComplete": active_days, "elapsedDaysToComplete": elapsed_days,
+        }
     except sqlite3.DatabaseError:
         return None
     finally:
@@ -238,7 +306,10 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(sync_summary())
         match = re.fullmatch(r"/api/books/(\d+)", path)
         if match:
-            data = book_data(int(match.group(1)))
+            try:
+                data = book_data(int(match.group(1)))
+            except (OSError, ValueError) as e:
+                return self.send_json({"error": f"Could not read local completed-book data: {e}"}, 500)
             return self.send_json(data or {"error": "Book details are unavailable."}, 200 if data else 404)
         if path not in ("/", "/index.html"):
             return self.send_error(404)
@@ -251,16 +322,61 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_POST(self):
-        if urlparse(self.path).path != "/api/sync":
-            return self.send_error(404)
         host = (self.headers.get("Host") or "").split(":", 1)[0].lower()
         if host not in ("localhost", "127.0.0.1"):
             return self.send_error(403)
         origin = self.headers.get("Origin")
         if not origin or urlparse(origin).hostname not in ("localhost", "127.0.0.1"):
             return self.send_error(403)
-        started, message = launch_scheduled_sync()
-        return self.send_json({"started": started, "message": message}, 202 if started else 409)
+        path = urlparse(self.path).path
+        if path == "/api/sync":
+            started, message = launch_scheduled_sync()
+            return self.send_json({"started": started, "message": message}, 202 if started else 409)
+
+        match = re.fullmatch(r"/api/books/(\d+)/completion", path)
+        if not match:
+            return self.send_error(404)
+        try:
+            content_length = int(self.headers.get("Content-Length", "0"))
+        except ValueError:
+            return self.send_json({"error": "Invalid request length."}, 400)
+        if content_length <= 0 or content_length > 4096:
+            return self.send_json({"error": "Request body must be between 1 and 4096 bytes."}, 400)
+        try:
+            payload = json.loads(self.rfile.read(content_length))
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            return self.send_json({"error": "Request body must be valid JSON."}, 400)
+        if not isinstance(payload, dict) or type(payload.get("completed")) is not bool:
+            return self.send_json({"error": "Request must include a boolean 'completed' value."}, 400)
+
+        book_id = int(match.group(1))
+        try:
+            details = book_data(book_id)
+            if not details:
+                return self.send_json({"error": "Book details are unavailable."}, 404)
+            with _completion_lock:
+                records = load_completions()
+                if payload["completed"]:
+                    completed_date = payload.get("date")
+                    if not isinstance(completed_date, str):
+                        return self.send_json({"error": "Provide the book's completion date."}, 400)
+                    try:
+                        parsed_date = date.fromisoformat(completed_date)
+                    except ValueError:
+                        return self.send_json({"error": "Completion date must use YYYY-MM-DD format."}, 400)
+                    if parsed_date.isoformat() != completed_date:
+                        return self.send_json({"error": "Completion date must use YYYY-MM-DD format."}, 400)
+                    if parsed_date > date.today():
+                        return self.send_json({"error": "Completion date cannot be in the future."}, 400)
+                    if details["firstReadDate"] and parsed_date.isoformat() < details["firstReadDate"]:
+                        return self.send_json({"error": "Completion date cannot be before the first recorded reading day."}, 400)
+                    records[str(book_id)] = completed_date
+                else:
+                    records.pop(str(book_id), None)
+                save_completions(records)
+            return self.send_json(book_data(book_id))
+        except (OSError, ValueError) as e:
+            return self.send_json({"error": f"Could not save local completed-book data: {e}"}, 500)
 
     def log_message(self, fmt, *args):
         print(f"{self.log_date_time_string()} {fmt % args}")
