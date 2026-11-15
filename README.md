@@ -33,6 +33,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\Set-ReadingRoo
 
 This registers a per-user scheduled task that runs the dashboard quietly in the background. Set Firefox's homepage to `http://localhost:8765` to open it when you launch Firefox. The server stays available for your whole Windows sign-in session; it does not monitor Firefox windows. To remove automatic startup, run the same command with `-Action Uninstall`. You can still use `run-dashboard.bat` to start it manually.
 
+After updating the dashboard code, double-click `Restart-ReadingRoomDashboard.bat` to restart the scheduled dashboard and verify that it responds at `http://localhost:8765`. This restart file requires the **Reading Room Dashboard** startup task to be installed; it does not restart a dashboard started manually with `run-dashboard.bat`.
+
 ## What the figures mean
 
 The current KOReader upstream schema uses `book`, `page_stat_data` and a `page_stat` view; `page_stat` rescales page counts to the book's current pagination. This app sums valid positive session durations by local calendar day, and ranks books by recorded session time. “Books” counts books with sessions in the copied database. Read-day streaks are computed from recorded local dates; session time includes any durations KOReader recorded, not a live timer. The app accepts the current database layout and older layouts exposing the `page_stat` table. Unknown layouts produce a message instead of guessed stats. The dashboard also shows historical pages read as distinct book/page records in the saved statistics database. It counts the full available history, independent of session timestamp and duration checks. KOReader normalizes current page statistics to current book pagination.
