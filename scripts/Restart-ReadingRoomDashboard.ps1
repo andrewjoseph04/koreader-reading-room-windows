@@ -1,39 +1,50 @@
 $ErrorActionPreference = 'Stop'
-$TaskName = 'Reading Room Dashboard'
-$Task = Get-ScheduledTask -TaskName $TaskName -ErrorAction SilentlyContinue
+$Project = Split-Path -Parent $PSScriptRoot
+$App = Join-Path $Project 'app.py'
+$Url = 'http://127.0.0.1:8765/'
+$Pythonw = Join-Path $Project '.venv\Scripts\pythonw.exe'
 
-if (-not $Task) {
-    throw "'$TaskName' is not installed. Install it with Set-ReadingRoomStartup.ps1 -Action Install."
-}
-
-if ($Task.State -eq 'Running') {
-    Stop-ScheduledTask -TaskName $TaskName
-}
-
-$StopDeadline = (Get-Date).AddSeconds(30)
-do {
-    Start-Sleep -Milliseconds 500
-    $Task = Get-ScheduledTask -TaskName $TaskName
-} while ($Task.State -ne 'Ready' -and (Get-Date) -lt $StopDeadline)
-
-if ($Task.State -ne 'Ready') {
-    throw "Dashboard task did not stop within 30 seconds (state: $($Task.State))."
-}
-
-Start-ScheduledTask -TaskName $TaskName
-
-$StartDeadline = (Get-Date).AddSeconds(30)
-do {
+function Test-Dashboard {
     try {
-        $Response = Invoke-WebRequest -Uri 'http://127.0.0.1:8765/' -UseBasicParsing -TimeoutSec 2
-        if ($Response.StatusCode -eq 200) {
-            Write-Host 'Reading Room dashboard restarted and is responding at http://localhost:8765.'
-            exit 0
-        }
+        $Request = [System.Net.WebRequest]::Create($Url)
+        $Request.Timeout = 1500
+        $Response = $Request.GetResponse()
+        $Response.Close()
+        return $true
     }
     catch {
+        return $false
+    }
+}
+
+if (-not (Test-Path -LiteralPath $App -PathType Leaf)) {
+    throw "Dashboard application not found: $App"
+}
+
+$Listener = Get-NetTCPConnection -LocalPort 8765 -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1
+if ($Listener) {
+    $Process = Get-CimInstance Win32_Process -Filter "ProcessId=$($Listener.OwningProcess)" -ErrorAction SilentlyContinue
+    if ($Process -and $Process.CommandLine -like '*app.py*') {
+        Stop-Process -Id $Listener.OwningProcess -Force
         Start-Sleep -Milliseconds 500
     }
-} while ((Get-Date) -lt $StartDeadline)
+}
 
-throw 'The dashboard did not respond within 30 seconds. Check the Reading Room Dashboard task in Task Scheduler.'
+if (-not (Test-Path -LiteralPath $Pythonw -PathType Leaf)) {
+    $Pythonw = Join-Path $Project '.venv\Scripts\python.exe'
+}
+if (-not (Test-Path -LiteralPath $Pythonw -PathType Leaf)) {
+    throw "Project Python interpreter not found: $Pythonw"
+}
+
+Start-Process -FilePath $Pythonw -ArgumentList ('"' + $App + '"') -WorkingDirectory $Project -WindowStyle Hidden
+$Deadline = (Get-Date).AddSeconds(30)
+do {
+    if (Test-Dashboard) {
+        Write-Host 'Reading Room dashboard restarted and is responding at http://localhost:8765.'
+        exit 0
+    }
+    Start-Sleep -Milliseconds 500
+} while ((Get-Date) -lt $Deadline)
+
+throw 'The dashboard did not respond within 30 seconds. Check logs\reading-room-launcher.log.'
