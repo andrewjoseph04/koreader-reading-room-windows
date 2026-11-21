@@ -25,15 +25,15 @@ Never point this dashboard at the Kindle's live drive file. Always copy it first
 
 **New tab:** Firefox does not provide a built-in setting for a custom new-tab URL. Install [New Tab Override from Mozilla Add-ons](https://addons.mozilla.org/en-US/firefox/addon/new-tab-override/), open its settings, and set the new-tab URL to `http://localhost:8765`. Check its current compatibility and permissions on the add-on page before installing. You can also bookmark the local page and pin it to the toolbar without an extension.
 
-The dashboard can start automatically when you sign in to Windows. In PowerShell, run:
+Reading Room can start automatically when you open Firefox. A small per-user task waits in the background after sign-in; when Firefox opens, it starts the local dashboard if needed and opens the page in Firefox. The dashboard process remains available until sign-out. In PowerShell, run:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\Set-ReadingRoomStartup.ps1 -Action Install
 ```
 
-This registers a per-user scheduled task that runs the dashboard quietly in the background. Set Firefox's homepage to `http://localhost:8765` to open it when you launch Firefox. The server stays available for your whole Windows sign-in session; it does not monitor Firefox windows. To remove automatic startup, run the same command with `-Action Uninstall`. You can still use `run-dashboard.bat` to start it manually.
+This registers a per-user scheduled task that watches for Firefox and launches the dashboard quietly. The watcher uses the project's `.venv` when available, so it does not require `py.exe` on `PATH`. To remove the Firefox integration, run the same command with `-Action Uninstall`. You can still use `run-dashboard.bat` to start the dashboard manually.
 
-After updating the dashboard code, double-click `Restart-ReadingRoomDashboard.bat` to restart the scheduled dashboard and verify that it responds at `http://localhost:8765`. This restart file requires the **Reading Room Dashboard** startup task to be installed; it does not restart a dashboard started manually with `run-dashboard.bat`.
+After updating the dashboard code, double-click `Restart-ReadingRoomDashboard.bat` while Firefox is open to restart the scheduled integration and verify that it responds at `http://localhost:8765`.
 
 ## What the figures mean
 
