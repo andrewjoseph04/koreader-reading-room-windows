@@ -183,7 +183,7 @@ def book_data(book_id: int):
             (book_id,),
         ).fetchall()
         days = set()
-        grouped_sessions = {}
+        grouped_days = {}
         total = 0
         for timestamp, seconds, page in rows:
             try:
@@ -194,20 +194,23 @@ def book_data(book_id: int):
             total += seconds
             days.add(when.date().isoformat())
             day_key = when.date().isoformat()
-            group = grouped_sessions.setdefault(day_key, {"date": day_key, "seconds": 0, "pages": set(), "sessions": []})
+            group = grouped_days.setdefault(day_key, {"date": day_key, "seconds": 0, "pages": set()})
             group["seconds"] += seconds
-            if page is not None:
+            if page is not None and int(page) > 0:
                 group["pages"].add(page)
-            group["sessions"].append({"time": when.strftime("%I:%M %p").lstrip("0"), "seconds": seconds})
+        pages_read = con.execute(
+            f"SELECT COUNT(DISTINCT page) FROM {table} WHERE id_book=? AND page IS NOT NULL AND page>0",
+            (book_id,),
+        ).fetchone()[0] if "page" in cols else 0
         completion_date = load_completions().get(str(book_id))
         first_read_date = min(days) if days else None
         active_days, elapsed_days = completion_metrics(first_read_date, days, completion_date)
         return {
             "id": book_id, "title": book[0] or "Untitled", "author": book[1] or "",
-            "seconds": total, "days": len(days), "sessionCount": len(rows),
+            "seconds": total, "days": len(days), "pagesRead": pages_read,
             "sessionDays": [
-                {"date": key, "seconds": group["seconds"], "pages": len(group["pages"]), "sessions": group["sessions"]}
-                for key, group in sorted(grouped_sessions.items(), reverse=True)
+                {"date": key, "seconds": group["seconds"], "pages": sorted(group["pages"])}
+                for key, group in sorted(grouped_days.items(), reverse=True)
             ],
             "firstReadDate": first_read_date, "completionDate": completion_date,
             "activeDaysToComplete": active_days, "elapsedDaysToComplete": elapsed_days,
