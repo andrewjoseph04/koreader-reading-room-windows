@@ -125,6 +125,14 @@ def dashboard_data():
             streak += 1
             cursor -= timedelta(days=1)
         all_books = []
+        page_counts = {}
+        if "page" in cols:
+            page_counts = {
+                str(book_id): count
+                for book_id, count in con.execute(
+                    f"SELECT id_book, COUNT(DISTINCT page) FROM {table} WHERE page IS NOT NULL GROUP BY id_book"
+                )
+            }
         for item in by_book.values():
             completed_date = completions.get(str(item["id"]))
             first_read_date = min(item["days"])
@@ -132,6 +140,7 @@ def dashboard_data():
             all_books.append({
                 "id": item["id"], "title": item["title"], "author": item["author"],
                 "seconds": item["seconds"], "days": len(item["days"]),
+                "pagesRead": page_counts.get(str(item["id"]), 0),
                 "completionDate": completed_date, "activeDaysToComplete": active_days_to_complete,
                 "elapsedDaysToComplete": elapsed_days,
             })
@@ -150,6 +159,7 @@ def dashboard_data():
             "totalBooks": len(by_book), "activeDays": len(active_days), "streak": streak,
             "days": [{"date": d, "seconds": daily.get(d, 0)} for d in last30],
             "books": books[:8],
+            "allBooks": all_books,
             "completedBooks": completed_books,
             "lastUpdated": datetime.fromtimestamp(DB_PATH.stat().st_mtime).astimezone().isoformat(timespec="minutes"),
             "sessionCount": len(rows), "sync": sync_summary(),
