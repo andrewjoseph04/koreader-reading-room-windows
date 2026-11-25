@@ -1,5 +1,5 @@
 option batch abort
 option confirm off
-open "Kindle" -rawsettings HostName=__HOST__
+open "Kindle" -hostkey="ssh-ed25519 255 <redacted Kindle SSH host key fingerprint>" -rawsettings HostName=__HOST__
 get "/mnt/us/koreader/settings/statistics.sqlite3*" <project root>\data\.sync-staging\
 exit

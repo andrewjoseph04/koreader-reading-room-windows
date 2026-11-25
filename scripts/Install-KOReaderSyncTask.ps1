@@ -13,7 +13,7 @@ $TaskXml = @"
 <?xml version="1.0" encoding="UTF-16"?>
 <Task version="1.3" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
   <RegistrationInfo>
-    <Description>Downloads and validates KOReader reading statistics over the saved WinSCP KOReader session every 30 minutes.</Description>
+    <Description>Finds the Kindle on the local network, verifies its saved WinSCP identity, and downloads KOReader reading statistics every 30 minutes.</Description>
     <URI>\KOReader Statistics Sync</URI>
   </RegistrationInfo>
   <Principals>
