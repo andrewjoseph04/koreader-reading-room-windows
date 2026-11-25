@@ -2,6 +2,16 @@
 
 A small local dashboard for your Kindle 10th-generation Basic. It reads a **copied** `statistics.sqlite3` database and never writes to it. It uses Python's built-in SQLite and HTTP libraries; no packages or cloud account are needed. It binds only to `127.0.0.1` (this computer).
 
+## Tech stack
+
+- **Backend:** Python 3.10+ and its standard library. `app.py` uses `http.server` for the local web server, `sqlite3` to read KOReader statistics, and JSON files for locally saved completion dates. No third-party Python packages are required.
+- **Frontend:** A single page in `index.html`, built with HTML, CSS, and vanilla JavaScript. It calls the backend's local JSON endpoints with `fetch()`; there is no frontend framework or build step.
+- **Reading data:** KOReader's SQLite `statistics.sqlite3` database. The dashboard opens a copied database in read-only mode and listens only on `127.0.0.1:8765`.
+- **Windows integration:** Batch files launch or restart the dashboard. PowerShell and VBScript scripts support startup with Firefox and scheduled data syncs through Windows Task Scheduler.
+- **Automatic Kindle sync:** PowerShell coordinates WinSCP SFTP transfers, while Python helpers discover the Kindle on a private network and validate, back up, and install the downloaded SQLite database.
+
+In short, the dashboard runs locally on Windows: Python serves data to a plain HTML/CSS/JavaScript page, and Windows scripts handle startup and optional Kindle syncing.
+
 ## 1. Install Python
 
 Install Python 3.10 or newer from [python.org](https://www.python.org/downloads/windows/). In the installer, check **Add python.exe to PATH** (the Windows Python launcher `py` is also supported).
