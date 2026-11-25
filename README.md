@@ -45,6 +45,15 @@ The browser refreshes the dashboard every minute, but the database itself change
 
 Open a book from the dashboard and choose **Mark completed** to save its completion date. The finished-books section shows active reading days (your challenge score) and elapsed calendar days. Completion records are stored locally in `data\completed-books.json`, separate from KOReader's read-only statistics database. You can update or undo a completion from the book details.
 
+To DO/Future Ideas
+
+## Future idea: Sync new books to HighlightAggregator
+
+- Keep the Reading Room and HighlightAggregator repositories separate.
+- After a successful KOReader stats sync, detect newly read books and send each title/author pair to a small Google Apps Script endpoint maintained with HighlightAggregator.
+- Have the endpoint add missing title/author choices to the existing Google Form; do not create a fake form response.
+- Make the transfer idempotent, retain unsent books for retry when Google is unavailable, and keep endpoint credentials out of both repositories.
+
 ## Future idea: vocabulary shelf
 
 KOReader's `lookup_history.lua` records words looked up while reading. A future dashboard feature could use it for an optional, local-only vocabulary shelf: show recent lookups, allow searching and filtering by book or date, and group repeated lookups. A later review list could let you save words to revisit and mark them learned or hide them.
