@@ -333,6 +333,15 @@ class Handler(BaseHTTPRequestHandler):
             except (OSError, ValueError) as e:
                 return self.send_json({"error": f"Could not read local completed-book data: {e}"}, 500)
             return self.send_json(data or {"error": "Book details are unavailable."}, 200 if data else 404)
+        if path == "/assets/reading-room-owl-logo.png":
+            body = (ROOT / "assets" / "reading-room-owl-logo.png").read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "image/png")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
         if path not in ("/", "/index.html"):
             return self.send_error(404)
         body = (ROOT / "index.html").read_bytes()
