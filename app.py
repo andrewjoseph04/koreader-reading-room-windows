@@ -156,7 +156,7 @@ def dashboard_data():
         return {
             "ready": True, "schema": version, "totalSeconds": sum(daily.values()),
             "totalPages": total_pages,
-            "totalBooks": len(by_book), "activeDays": len(active_days), "streak": streak,
+            "totalBooks": len(by_book), "activeDays": len(active_days), "activeDates": active_days, "streak": streak,
             "days": [{"date": d, "seconds": daily.get(d, 0)} for d in last30],
             "books": books[:8],
             "allBooks": all_books,
