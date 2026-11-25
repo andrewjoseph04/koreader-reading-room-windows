@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 
 $Project = 'R:\Projects\koreader-reading-room-windows'
 $Data = Join-Path $Project 'data'
@@ -10,11 +10,36 @@ $Backups = Join-Path $Data 'backups'
 $WinScp = 'C:\Program Files (x86)\WinSCP\WinSCP.com'
 $Python = 'C:\Users\andre\AppData\Local\Programs\Python\Python314\python.exe'
 $WinScpTemplate = Join-Path $PSScriptRoot 'winscp-download.txt'
+$Discoverer = Join-Path $PSScriptRoot 'discover-kindle.py'
 $ConnectionConfig = Join-Path $PSScriptRoot 'kindle-connection.local.json'
 $WinScpScript = Join-Path $Stage 'winscp-download.txt'
 $Validator = Join-Path $PSScriptRoot 'validate-and-install.py'
 $LogDir = Join-Path $Project 'logs'
 $Log = Join-Path $LogDir 'koreader-sync.log'
+$Port = 2222
+
+function Test-KindlePort([string]$Address, [int]$Port) {
+    $Client = [System.Net.Sockets.TcpClient]::new()
+    try {
+        $Task = $Client.ConnectAsync($Address, $Port)
+        return $Task.Wait(1200) -and $Client.Connected
+    }
+    catch { return $false }
+    finally { $Client.Dispose() }
+}
+
+function Invoke-VerifiedTransfer([string[]]$Addresses) {
+    foreach ($Address in $Addresses) {
+        Get-ChildItem -LiteralPath $Stage -Force -ErrorAction SilentlyContinue | Remove-Item -Force
+        $ScriptContent = $WinScpTemplateContent.Replace('__HOST__', $Address)
+        Set-Content -LiteralPath $WinScpScript -Value $ScriptContent -Encoding UTF8
+        Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Attempting verified SFTP connection to $Address."
+        $null = & $WinScp "/script=$WinScpScript" "/log=$LogDir\winscp.log" '/loglevel=1' 2>&1
+        if ($LASTEXITCODE -eq 0) { return $Address }
+        Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] SFTP attempt to $Address failed; checking any other candidates."
+    }
+    return $null
+}
 
 New-Item -ItemType Directory -Force -Path $Stage, $Backups, $LogDir | Out-Null
 Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Starting KOReader sync"
@@ -23,6 +48,7 @@ try {
     if (-not (Test-Path -LiteralPath $WinScp)) { throw "WinSCP console not found: $WinScp" }
     if (-not (Test-Path -LiteralPath $Python)) { throw "Python not found: $Python" }
     if (-not (Test-Path -LiteralPath $WinScpTemplate)) { throw "WinSCP script template not found: $WinScpTemplate" }
+    if (-not (Test-Path -LiteralPath $Discoverer)) { throw "Kindle network discovery helper not found: $Discoverer" }
     if (-not (Test-Path -LiteralPath $ConnectionConfig)) {
         throw "Local Kindle connection config not found: $ConnectionConfig. Copy kindle-connection.example.json to kindle-connection.local.json and configure it."
     }
@@ -36,15 +62,63 @@ try {
     }
 
     Get-ChildItem -LiteralPath $Stage -Force -ErrorAction SilentlyContinue | Remove-Item -Force
-    $WinScpScriptContent = Get-Content -LiteralPath $WinScpTemplate -Raw
-    $WinScpScriptContent = $WinScpScriptContent.Replace('__HOST__', [string]$Connection.Host)
-    Set-Content -LiteralPath $WinScpScript -Value $WinScpScriptContent -Encoding UTF8
+    $WinScpTemplateContent = Get-Content -LiteralPath $WinScpTemplate -Raw
+    $DownloadedFrom = $null
 
-    & $WinScp "/script=$WinScpScript" "/log=$LogDir\winscp.log" '/loglevel=1'
-    if ($LASTEXITCODE -ne 0) { throw "WinSCP download failed (exit code $LASTEXITCODE)" }
+    if (Test-KindlePort -Address ([string]$Connection.Host) -Port $Port) {
+        Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Saved Kindle address responds on port $Port; trying it first."
+        $DownloadedFrom = Invoke-VerifiedTransfer -Addresses @([string]$Connection.Host)
+    }
+    else {
+        Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Saved address is unreachable; discovering Kindle on active private networks."
+    }
+
+    if (-not $DownloadedFrom) {
+        $Networks = @(
+            Get-NetIPAddress -AddressFamily IPv4 -AddressState Preferred -ErrorAction Stop |
+                Where-Object {
+                    $_.IPAddress -match '^(10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.)' -and
+                    $_.PrefixLength -ge 16 -and $_.PrefixLength -le 30
+                } |
+                ForEach-Object { "$($_.IPAddress)/$($_.PrefixLength)" } |
+                Select-Object -Unique
+        )
+        if ($Networks.Count -eq 0) {
+            throw "No active private IPv4 network was found. Connect the laptop and Kindle to the same Wi-Fi or hotspot, then retry."
+        }
+
+        Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Scanning $($Networks.Count) active private network(s) for SSH on port $Port."
+        $DiscoveryOutput = @(& $Python $Discoverer --port $Port --timeout 2.0 @Networks 2>> $Log)
+        if ($LASTEXITCODE -ne 0) {
+            throw "Could not scan the active network for the Kindle. See logs\koreader-sync.log for details."
+        }
+        $Discovered = [System.Collections.Generic.List[string]]::new()
+        foreach ($Address in $DiscoveryOutput) {
+            $CandidateAddress = $null
+            if ([System.Net.IPAddress]::TryParse([string]$Address, [ref]$CandidateAddress) -and
+                $CandidateAddress.AddressFamily -eq [System.Net.Sockets.AddressFamily]::InterNetwork -and
+                [string]$Address -ne [string]$Connection.Host -and
+                -not $Discovered.Contains([string]$Address)) {
+                $Discovered.Add([string]$Address)
+            }
+        }
+        if ($Discovered.Count -eq 0) {
+            throw "No Kindle SSH service was found on the connected private networks. Confirm KOReader's SSH server is running and that the Wi-Fi or hotspot allows devices to communicate with each other."
+        }
+        Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Found $($Discovered.Count) possible SSH endpoint(s); verifying the saved Kindle identity."
+        $DownloadedFrom = Invoke-VerifiedTransfer -Addresses $Discovered.ToArray()
+        if (-not $DownloadedFrom) {
+            throw "SSH endpoints were found, but none matched the saved Kindle identity or accepted the saved credentials. Check logs\winscp.log and the WinSCP Kindle site settings."
+        }
+    }
 
     & $Python $Validator --source (Join-Path $Stage 'statistics.sqlite3') --target (Join-Path $Data 'statistics.sqlite3') --backup-dir $Backups --mirror-target $ObservatoryDatabase --mirror-backup-dir $ObservatoryBackups
     if ($LASTEXITCODE -ne 0) { throw "SQLite validation/install failed (exit code $LASTEXITCODE)" }
+    if ([string]$Connection.Host -ne $DownloadedFrom) {
+        $Connection.Host = $DownloadedFrom
+        $Connection | ConvertTo-Json | Set-Content -LiteralPath $ConnectionConfig -Encoding UTF8
+        Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Saved the discovered Kindle address for the next sync."
+    }
     Add-Content -LiteralPath $Log -Value "[$(Get-Date -Format s)] Sync completed successfully"
 }
 catch {
