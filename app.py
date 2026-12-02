@@ -253,8 +253,9 @@ def read_sync_events():
 
 def sync_summary():
     events = read_sync_events()
-    last_success = next((e["at"] for e in reversed(events) if e["event"] == "Sync completed successfully"), None)
-    latest = events[-1] if events else None
+    events.sort(key=lambda e: e["at"], reverse=True)
+    last_success = next((e["at"] for e in events if e["event"] == "Sync completed successfully"), None)
+    latest = events[0] if events else None
     with _sync_lock:
         request = dict(_sync_request)
     line_count = len(SYNC_LOG.read_text(encoding="utf-8", errors="replace").splitlines()) if SYNC_LOG.is_file() else 0
