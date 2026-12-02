@@ -66,6 +66,19 @@ try {
         $ParsedAddress.AddressFamily -ne [System.Net.Sockets.AddressFamily]::InterNetwork) {
         throw "Invalid Kindle IPv4 address in $ConnectionConfig"
     }
+    Write-SyncLog "[$(Get-Date -Format s)] Saved Kindle target address: $($Connection.Host):$Port."
+
+    $Networks = @(
+        Get-NetIPAddress -AddressFamily IPv4 -AddressState Preferred -ErrorAction Stop |
+            Where-Object {
+                $_.IPAddress -match '^(10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.)' -and
+                $_.PrefixLength -ge 16 -and $_.PrefixLength -le 30
+            } |
+            ForEach-Object { "$($_.IPAddress)/$($_.PrefixLength)" } |
+            Select-Object -Unique
+    )
+    $SystemAddresses = if ($Networks.Count -gt 0) { $Networks -join ', ' } else { 'none detected on active private networks' }
+    Write-SyncLog "[$(Get-Date -Format s)] Current system private IPv4 address(es): $SystemAddresses."
 
     Get-ChildItem -LiteralPath $Stage -Force -ErrorAction SilentlyContinue | Remove-Item -Force
     $WinScpTemplateContent = Get-Content -LiteralPath $WinScpTemplate -Raw
@@ -80,15 +93,6 @@ try {
     }
 
     if (-not $DownloadedFrom) {
-        $Networks = @(
-            Get-NetIPAddress -AddressFamily IPv4 -AddressState Preferred -ErrorAction Stop |
-                Where-Object {
-                    $_.IPAddress -match '^(10\.|192\.168\.|172\.(1[6-9]|2[0-9]|3[01])\.)' -and
-                    $_.PrefixLength -ge 16 -and $_.PrefixLength -le 30
-                } |
-                ForEach-Object { "$($_.IPAddress)/$($_.PrefixLength)" } |
-                Select-Object -Unique
-        )
         if ($Networks.Count -eq 0) {
             throw "No active private IPv4 network was found. Connect the laptop and Kindle to the same Wi-Fi or hotspot, then retry."
         }
@@ -107,6 +111,12 @@ try {
                 -not $Discovered.Contains([string]$Address)) {
                 $Discovered.Add([string]$Address)
             }
+        }
+        if ($Discovered.Count -gt 0) {
+            Write-SyncLog "[$(Get-Date -Format s)] Discovered possible Kindle SSH address(es): $($Discovered -join ', ')."
+        }
+        else {
+            Write-SyncLog "[$(Get-Date -Format s)] Kindle discovery returned no SSH addresses on the current system network(s)."
         }
         if ($Discovered.Count -eq 0) {
             throw "No Kindle SSH service was found on the connected private networks. Confirm KOReader's SSH server is running and that the Wi-Fi or hotspot allows devices to communicate with each other."
