@@ -1,14 +1,12 @@
 ﻿$ErrorActionPreference = 'Stop'
 
-$Project = '<project root>'
+$Project = Split-Path -Parent $PSScriptRoot
 $Data = Join-Path $Project 'data'
-$ObservatoryProject = '<other local project path>\koreader-reading-room-windows\koreader-reading-room-windows'
-$ObservatoryDatabase = Join-Path $ObservatoryProject 'data\statistics.sqlite3'
-$ObservatoryBackups = Join-Path $ObservatoryProject 'data\backups'
 $Stage = Join-Path $Data '.sync-staging'
 $Backups = Join-Path $Data 'backups'
 $WinScp = 'C:\Program Files (x86)\WinSCP\WinSCP.com'
-$Python = '<Python executable path>'
+$Python = (Get-Command py.exe -ErrorAction SilentlyContinue).Source
+if (-not $Python) { $Python = (Get-Command python.exe -ErrorAction Stop).Source }
 $WinScpTemplate = Join-Path $PSScriptRoot 'winscp-download.txt'
 $Discoverer = Join-Path $PSScriptRoot 'discover-kindle.py'
 $ConnectionConfig = Join-Path $PSScriptRoot 'kindle-connection.local.json'
@@ -37,7 +35,8 @@ function Test-KindlePort([string]$Address, [int]$Port) {
 function Invoke-VerifiedTransfer([string[]]$Addresses) {
     foreach ($Address in $Addresses) {
         Get-ChildItem -LiteralPath $Stage -Force -ErrorAction SilentlyContinue | Remove-Item -Force
-        $ScriptContent = $WinScpTemplateContent.Replace('__HOST__', $Address)
+        $StagePath = $Stage
+        $ScriptContent = $WinScpTemplateContent.Replace('__HOST__', $Address).Replace('__HOSTKEY__', [string]$Connection.HostKey).Replace('__STAGE__', $StagePath)
         Set-Content -LiteralPath $WinScpScript -Value $ScriptContent -Encoding UTF8
         Write-SyncLog "[$(Get-Date -Format s)] Attempting verified SFTP connection to $Address."
         $null = & $WinScp "/script=$WinScpScript" "/log=$LogDir\winscp.log" '/loglevel=1' 2>&1
@@ -61,6 +60,9 @@ try {
     if (-not (Test-Path -LiteralPath $Validator)) { throw "Validator not found: $Validator" }
 
     $Connection = Get-Content -LiteralPath $ConnectionConfig -Raw | ConvertFrom-Json
+    if (-not $Connection.HostKey -or [string]$Connection.HostKey -notmatch '^[A-Za-z0-9.+/=_ -]+$') {
+        throw "Set HostKey in $ConnectionConfig to the Kindle SSH fingerprint verified in WinSCP."
+    }
     $ParsedAddress = $null
     if (-not [System.Net.IPAddress]::TryParse([string]$Connection.Host, [ref]$ParsedAddress) -or
         $ParsedAddress.AddressFamily -ne [System.Net.Sockets.AddressFamily]::InterNetwork) {
@@ -128,7 +130,14 @@ try {
         }
     }
 
-    & $Python $Validator --source (Join-Path $Stage 'statistics.sqlite3') --target (Join-Path $Data 'statistics.sqlite3') --backup-dir $Backups --mirror-target $ObservatoryDatabase --mirror-backup-dir $ObservatoryBackups
+    $ValidatorArguments = @('--source', (Join-Path $Stage 'statistics.sqlite3'), '--target', (Join-Path $Data 'statistics.sqlite3'), '--backup-dir', $Backups)
+    if ($Connection.MirrorDatabase) {
+        $ValidatorArguments += @('--mirror-target', [string]$Connection.MirrorDatabase)
+        if ($Connection.MirrorBackupDirectory) {
+            $ValidatorArguments += @('--mirror-backup-dir', [string]$Connection.MirrorBackupDirectory)
+        }
+    }
+    & $Python $Validator @ValidatorArguments
     if ($LASTEXITCODE -ne 0) { throw "SQLite validation/install failed (exit code $LASTEXITCODE)" }
     if ([string]$Connection.Host -ne $DownloadedFrom) {
         $Connection.Host = $DownloadedFrom

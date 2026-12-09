@@ -11,7 +11,7 @@
 
 ## Install the files
 
-Create `<project root>\scripts` and put these files there:
+Keep the `scripts` folder in the project directory. The sync script finds the project root relative to itself, so you can place the project anywhere.
 
 - `Sync-KOReaderStats.ps1`
 - `Sync-KOReaderStats.bat`
@@ -21,15 +21,15 @@ Create `<project root>\scripts` and put these files there:
 - `Install-KOReaderSyncTask.ps1`
 - `kindle-connection.example.json`
 
-The scripts already use the project data folder, WinSCP at `C:\Program Files (x86)\WinSCP\WinSCP.com`, and Python 3.14 at `<Python executable path>`.
+Install WinSCP and Python 3.10 or newer. The script uses the standard WinSCP installation path and the Python launcher (`py.exe`), falling back to `python.exe` on `PATH`.
 
 ## Configure the Kindle connection
 
-Copy `kindle-connection.example.json` to `kindle-connection.local.json` in the same folder. The local file is ignored by Git; set its `Host` to a known Kindle IPv4 address (not the default gateway). This address is tried first for a quick sync; if it is unreachable or cannot be verified, the script searches active private networks and remembers the discovered address after a successful sync.
+Copy `kindle-connection.example.json` to `kindle-connection.local.json` in the same folder. The local file is ignored by Git; set `Host` to a known Kindle IPv4 address (not the default gateway), and set `HostKey` to the SSH host-key fingerprint verified in WinSCP. The address is tried first for a quick sync; if it is unreachable or cannot be verified, the script searches active private networks and remembers the discovered address after a successful sync.
 
-In WinSCP, save the working connection as a site named `Kindle`, with port `2222`, username, and authentication settings configured as usual. The tracked `winscp-download.txt` pins the Kindle host-key fingerprint already verified from a prior trusted connection, so address changes do not trigger an interactive trust prompt. If KOReader's SSH host key is intentionally regenerated, verify the new fingerprint on the Kindle before updating the pin in that template.
+In WinSCP, save the working connection as a site named `Kindle`, with port `2222`, username, and authentication settings configured as usual. Verify the Kindle's SSH host-key fingerprint through a trusted channel and put it in the ignored local config. This pins the device identity while allowing its IP address to change. If KOReader's SSH host key is intentionally regenerated, verify the new fingerprint before updating the local config.
 
-The sync script overrides only the saved site's host address, preserving its authentication and host-key settings. Do not commit `kindle-connection.local.json` or generated connection logs.
+The sync script overrides the saved site's host address and supplies the verified host key from the ignored local config, preserving the site's authentication settings. Do not commit `kindle-connection.local.json`, databases, backups, or generated connection logs. An optional `MirrorDatabase` path in the local config can direct the verified database to a second dashboard; an optional `MirrorBackupDirectory` sets that copy's backup folder.
 
 ## Test and schedule
 

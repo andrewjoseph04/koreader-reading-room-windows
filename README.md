@@ -55,10 +55,6 @@ The browser refreshes the dashboard every minute, but the database itself change
 
 Open a book from the dashboard and choose **Mark completed** to save its completion date. The finished-books section shows active reading days (your challenge score) and elapsed calendar days. Completion records are stored locally in `data\completed-books.json`, separate from KOReader's read-only statistics database. You can update or undo a completion from the book details.
 
-To DO/Future Ideas
-
-- Mask the sample Kindle IP address in `scripts/kindle-connection.example.json` with a non-specific placeholder, and make clear that users must replace it with their Kindle's address.
-
 ## Future idea: Sync new books to HighlightAggregator
 
 - Keep the Reading Room and HighlightAggregator repositories separate.
